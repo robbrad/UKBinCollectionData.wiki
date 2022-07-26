@@ -11,6 +11,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Blackburn Council](#blackburn-council)
 - [Cardiff Council](#cardiff-council)
 - [Cheshire East Council](#cheshire-east-council)
+- [Crawley Borough Council](#crawley-borough-council)
 - [East Devon District Council](#east-devon-district-council)
 - [Huntingdon District Council](#huntingdon-district-council)
 - [Leeds City Council](#leeds-city-council)
@@ -49,6 +50,19 @@ python collect_data.py CheshireEastCouncil "https://online.cheshireeast.gov.uk/M
 Note: 
 Both the UPRN and a one-line address are passed in the URL, which needs to be wrapped in double quotes. The one-line address is made up of the house number, street name and postcode.
 Use the form [here](https://online.cheshireeast.gov.uk/mycollectionday/) to find them, then take the first line and post code and replace all spaces with `%20`.
+
+---
+### Crawley Borough Council
+```commandline
+python collect_data.py https://my.crawley.gov.uk/ -u XXXXXXXX
+```
+Note: Crawley needs both a UPRN and a USRN to work. You can either:
+ - Register with [OS Data Hub](https://osdatahub.os.uk/dashboard) and get an API key to find the USRN for you. You would have to place the API key in your own .env file within the project root,
+or change the variable on line 21, and remove the dependency and reference to `dotenv` on lines 5 and 20.
+ - Find the USRN on [FindMyAddress](https://www.findmyaddress.co.uk/search) or [FindMyStreet](https://www.findmystreet.co.uk/map) and hardcode the value in, again removing the dependency and reference to `dotenv` on lines 5 and 20.
+
+Additional parameters:
+- `-u` - UPRN
 
 ---
 ### East Devon District Council
