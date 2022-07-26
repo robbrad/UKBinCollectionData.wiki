@@ -1,1 +1,124 @@
-Please use the sidebar to navigate the list of councils
+# Council Commands
+This markdown document provides a list of commands and parameters for use with this script.
+
+As a reminder, most scripts only need a module name and a URL to run, but others need more parameters depending on how the data is scraped.
+
+For scripts that need postcodes, these should be provided in double quotes and with a space, e.g.
+`"AA1 2BB"` rather than `AA12BB`.
+
+This document is still a work in progress, don't worry if your council isn't listed - it will be soon!
+
+## Contents
+- [Blackburn Council](#blackburn-council)
+- [Cardiff Council](#cardiff-council)
+- [Cheshire East Council](#cheshire-east-council)
+- [East Devon District Council](#east-devon-district-council)
+- [Huntingdon District Council](#huntingdon-district-council)
+- [Leeds City Council](#leeds-city-council)
+- [North East Lincolnshire Council](#north-east-lincolnshire-council)
+- [Newcastle City Council](#newcastle-city-council)
+- [St Helens Borough Council](#st-helens-borough-council)
+- [Stockport Borough Council](#stockport-borough-council)
+- [Torridge District Council](#torridge-district-council)
+- [Wakefield City Council](#wakefield-city-council)
+- [Warwick District Council](#warwick-district-council)
+
+### Blackburn Council
+```commandline
+python collect_data.py BlackburnCouncil http://google.com -u XXXXXXXX
+```
+Note:
+Due to the way this council's server is configured, BS4 can't be used to parse it, otherwise you get SSL errors. Therefore, use any other URL in the command line - 
+the correct URL is hardcoded into the script anyway.
+
+Additional parameters:
+- `-u` - UPRN
+
+---
+### Cardiff Council
+```commandline
+python collect_data.py CardiffCouncil https://www.cardiff.gov.uk/ENG/resident/Rubbish-and-recycling/When-are-my-bins-collected/Pages/default.aspx -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+---
+### Cheshire East Council
+```commandline
+python collect_data.py CheshireEastCouncil "https://online.cheshireeast.gov.uk/MyCollectionDay/SearchByAjax/GetBartecJobList?uprn=XXXXXXXX&onelineaddress=XXXXXXXX&_=1621149987573"
+```
+Note: 
+Both the UPRN and a one-line address are passed in the URL, which needs to be wrapped in double quotes. The one-line address is made up of the house number, street name and postcode.
+Use the form [here](https://online.cheshireeast.gov.uk/mycollectionday/) to find them, then take the first line and post code and replace all spaces with `%20`.
+
+---
+### East Devon District Council
+```commandline
+python collect_data.py EastDevonDC https://eastdevon.gov.uk/recycling-and-waste/recycling-and-waste-information/when-is-my-bin-collected/future-collections-calendar/?UPRN=XXXXXXXX
+```
+Note: make sure the URL includes `/future-collections-calendar/` for this script to work properly
+
+---
+### Huntingdon District Council
+```commandline
+python collect_data.py HuntingdonDistrictCouncil https://www.huntingdonshire.gov.uk/refuse-calendar/XXXXXXXX
+```
+Note: Replace XXXXXXXX with the UPRN of the property
+
+---
+### Leeds City Council
+```commandline
+python collect_data.py LeedsCityCouncil https://www.leeds.gov.uk/residents/bins-and-recycling/check-your-bin-day -p "XXX XXX" -n XX
+```
+Additional parameters:
+- `-p` - postcode
+- `-n` - house number
+---
+### North East Lincolnshire Council
+```commandline
+python collect_data.py NELincs https://www.nelincs.gov.uk/refuse-collection-schedule/?uprn=XXXXXXXX&view=timeline
+```
+Note:
+Replace XXXXXXXX with UPRN. Also ensure `&view=timeline` is kept on the end.
+
+---
+### Newcastle City Council
+```commandline
+python collect_data.py NewcastleCityCouncil https://community.newcastle.gov.uk/my-neighbourhood/ajax/getBinsNew.php?uprn=XXXXXXXXXXXX
+```
+Note: Replace XXXXXXXX with UPRN.
+
+---
+### St Helens Borough Council
+```commandline
+python collect_data.py StHelensBC https://secure.sthelens.net/website/CollectionDates.nsf/servlet.xsp/NextCollections?refid=XXXXXXXX&source=1
+```
+Note: Replace XXXXXXXX with UPRN.
+
+---
+### Stockport Borough Council
+```commandline
+python collect_data.py StockportBoroughCouncil https://myaccount.stockport.gov.uk/bin-collections/show/XXXXXXXX
+```
+Note: Replace XXXXXXXX with UPRN.
+
+---
+### Torridge District Council
+```commandline
+python collect_data.py TorridgeDistrictCouncil https://www.torridge.gov.uk/collectiondates -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+---
+### Wakefield City Council 
+```commandline
+python collect_data.py WakefieldCityCouncil https://www.wakefield.gov.uk/site/Where-I-Live-Results?uprn=XXXXXXXX
+```
+Note: Replace XXXXXXXX with UPRN.
+
+---
+### Warwick District Council
+```commandline
+python collect_data.py WarwickDistrictCouncil https://estates7.warwickdc.gov.uk/PropertyPortal/Property/Recycling/XXXXXXXX
+```
+Note: Replace XXXXXXXX with UPRN.
