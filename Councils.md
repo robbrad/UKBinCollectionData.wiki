@@ -1,4 +1,3 @@
-# Council Commands
 This markdown document provides a list of commands and parameters for use with this script.
 
 As a reminder, most scripts only need a module name and a URL to run, but others need more parameters depending on how the data is scraped.
