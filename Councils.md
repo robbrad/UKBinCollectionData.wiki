@@ -23,6 +23,8 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Wakefield City Council](#wakefield-city-council)
 - [Warwick District Council](#warwick-district-council)
 
+---
+
 ### Blackburn Council
 ```commandline
 python collect_data.py BlackburnCouncil http://google.com -u XXXXXXXX
