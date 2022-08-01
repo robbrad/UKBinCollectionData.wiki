@@ -15,6 +15,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [East Devon District Council](#east-devon-district-council)
 - [Huntingdon District Council](#huntingdon-district-council)
 - [Leeds City Council](#leeds-city-council)
+- [Mid Sussex District Coucnil](#mid-sussex-district-council)
 - [North East Lincolnshire Council](#north-east-lincolnshire-council)
 - [Newcastle City Council](#newcastle-city-council)
 - [St Helens Borough Council](#st-helens-borough-council)
@@ -89,6 +90,19 @@ Additional parameters:
 - `-p` - postcode
 - `-n` - house number
 ---
+
+### Mid Sussex District Council
+```commandline
+python collect_data.py MidSussexDistrictCouncil https://www.midsussex.gov.uk/waste-recycling/bin-collection/ -p "XXXX XXX" -n "XX XXXXXXXX"
+```
+Additional parameters:
+- `-p` - postcode
+- `-n` - house number
+
+Note: pass the name of the street with the house number parameter, wrapped in double quotes (*I couldn't think of a better way of adding support for this easily, but its needed for form data*)
+
+---
+
 ### North East Lincolnshire Council
 ```commandline
 python collect_data.py NELincs https://www.nelincs.gov.uk/refuse-collection-schedule/?uprn=XXXXXXXX&view=timeline
