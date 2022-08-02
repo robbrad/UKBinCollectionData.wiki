@@ -18,6 +18,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Mid Sussex District Coucnil](#mid-sussex-district-council)
 - [North East Lincolnshire Council](#north-east-lincolnshire-council)
 - [Newcastle City Council](#newcastle-city-council)
+- [South Tyneside Council](#south-tyneside-council)
 - [St Helens Borough Council](#st-helens-borough-council)
 - [Stockport Borough Council](#stockport-borough-council)
 - [Torridge District Council](#torridge-district-council)
@@ -116,6 +117,17 @@ Replace XXXXXXXX with UPRN. Also ensure `&view=timeline` is kept on the end.
 python collect_data.py NewcastleCityCouncil https://community.newcastle.gov.uk/my-neighbourhood/ajax/getBinsNew.php?uprn=XXXXXXXXXXXX
 ```
 Note: Replace XXXXXXXX with UPRN.
+
+---
+### South Tyneside Council
+```commandline
+python collect_data.py SouthTynesideCouncil https://www.southtyneside.gov.uk/article/33352/Bin-collection-dates -p "XXXX XXX" -n XX
+```
+Additional parameters:
+- `-p` - postcode
+- `-n` - house number
+
+Notes: You may get an `InsecureRequestWarning` when this runs, but its a server-side issue
 
 ---
 ### St Helens Borough Council
