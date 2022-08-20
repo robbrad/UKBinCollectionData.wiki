@@ -24,6 +24,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Torridge District Council](#torridge-district-council)
 - [Wakefield City Council](#wakefield-city-council)
 - [Warwick District Council](#warwick-district-council)
+- [Windsor and Maidenhead Council](#windsor-and-maidenhead-council)
 
 ---
 
@@ -163,3 +164,12 @@ Note: Replace XXXXXXXX with UPRN.
 python collect_data.py WarwickDistrictCouncil https://estates7.warwickdc.gov.uk/PropertyPortal/Property/Recycling/XXXXXXXX
 ```
 Note: Replace XXXXXXXX with UPRN.
+
+---
+### Windsor and Maidenhead Council
+```commandline
+python collect_data.py WindsorAndMaidenheadCouncil https://my.rbwm.gov.uk/special/your-collection-dates -p "XXXX XXX" -n XX
+```
+Additional parameters:
+- `-p` - postcode
+- `-n` - house number
