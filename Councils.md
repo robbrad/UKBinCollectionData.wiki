@@ -15,6 +15,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [East Devon District Council](#east-devon-district-council)
 - [Huntingdon District Council](#huntingdon-district-council)
 - [Leeds City Council](#leeds-city-council)
+- [Manchester City Council](#manchester-city-council)
 - [Mid Sussex District Coucnil](#mid-sussex-district-council)
 - [North East Lincolnshire Council](#north-east-lincolnshire-council)
 - [Newcastle City Council](#newcastle-city-council)
@@ -93,6 +94,14 @@ Additional parameters:
 - `-n` - house number
 ---
 
+### Manchester City Council
+```commandline
+python collect_data.py ManchesterCityCouncil https://www.manchester.gov.uk/bincollections -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+---
 ### Mid Sussex District Council
 ```commandline
 python collect_data.py MidSussexDistrictCouncil https://www.midsussex.gov.uk/waste-recycling/bin-collection/ -p "XXXX XXX" -n "XX XXXXXXXX"
