@@ -9,6 +9,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 
 ## Contents
 - [Blackburn Council](#blackburn-council)
+- [Bristol City Council](#bristol-city-council)
 - [Cardiff Council](#cardiff-council)
 - [Cheshire East Council](#cheshire-east-council)
 - [Crawley Borough Council](#crawley-borough-council)
@@ -41,6 +42,15 @@ Additional parameters:
 - `-u` - UPRN
 
 ---
+### Bristol City Council
+```commandline
+python collect_data.py BristolCityCouncil https://bristolcouncil.powerappsportals.com/completedynamicformunauth/?servicetypeid=7dce896c-b3ba-ea11-a812-000d3a7f1cdc -u XXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+---
+
 ### Cardiff Council
 ```commandline
 python collect_data.py CardiffCouncil https://www.cardiff.gov.uk/ENG/resident/Rubbish-and-recycling/When-are-my-bins-collected/Pages/default.aspx -u XXXXXXXX
@@ -136,8 +146,6 @@ python collect_data.py SouthTynesideCouncil https://www.southtyneside.gov.uk/art
 Additional parameters:
 - `-p` - postcode
 - `-n` - house number
-
-Notes: You may get an `InsecureRequestWarning` when this runs, but its a server-side issue
 
 ---
 ### St Helens Borough Council
