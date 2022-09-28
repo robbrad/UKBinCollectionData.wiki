@@ -26,6 +26,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Torridge District Council](#torridge-district-council)
 - [Wakefield City Council](#wakefield-city-council)
 - [Warwick District Council](#warwick-district-council)
+- [Waverley Borough Council](#waverley-borough-council)
 - [Windsor and Maidenhead Council](#windsor-and-maidenhead-council)
 
 ---
@@ -183,6 +184,16 @@ python collect_data.py WarwickDistrictCouncil https://estates7.warwickdc.gov.uk/
 Note: Replace XXXXXXXX with UPRN.
 
 ---
+
+### Waverley Borough Council
+```commandline
+python collect_data.py WaverleyBoroughCouncil https://wav-wrp.whitespacews.com/ -p "XXX XXX" -n XX
+```
+Additional parameters:
+- `-p` - postcode
+- `-n` - this is actually not the house number - it is a unique identifier specific to the council for identifying the property (like a house number but I have no idea why its different). To find it, use the online form to enter your postcode/get your house number. At the end of the URL, there will be something like "&pIndex=1" - that's the number you need (and only the number)
+---
+
 ### Windsor and Maidenhead Council
 ```commandline
 python collect_data.py WindsorAndMaidenheadCouncil https://my.rbwm.gov.uk/special/your-collection-dates -p "XXXX XXX" -n XX
