@@ -43,6 +43,8 @@ the correct URL is hardcoded into the script anyway.
 Additional parameters:
 - `-u` - UPRN
 
+---
+
 ### Bolton Council
 ```commandline
 python collect_data.py BoltonCouncil https://maps.bolton.gov.uk/residents/getdata.aspx?requesttype=LocalInfo&ms=Bolton/MyHouse&group=My%20house%20data%7Cbin_collections_combined&format=json&uid=XXXXXXXX
