@@ -9,6 +9,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 
 ## Contents
 - [Blackburn Council](#blackburn-council)
+- [Bolton Council](#bolton-council)
 - [Bristol City Council](#bristol-city-council)
 - [Cardiff Council](#cardiff-council)
 - [Cheshire East Council](#cheshire-east-council)
@@ -41,6 +42,12 @@ the correct URL is hardcoded into the script anyway.
 
 Additional parameters:
 - `-u` - UPRN
+
+### Bolton Council
+```commandline
+python collect_data.py BoltonCouncil https://maps.bolton.gov.uk/residents/getdata.aspx?requesttype=LocalInfo&ms=Bolton/MyHouse&group=My%20house%20data%7Cbin_collections_combined&format=json&uid=XXXXXXXX
+```
+Note: Replace XXXXXXXX with UPRN.
 
 ---
 ### Bristol City Council
