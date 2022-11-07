@@ -16,6 +16,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Crawley Borough Council](#crawley-borough-council)
 - [Doncaster Council](#doncaster-council)
 - [East Devon District Council](#east-devon-district-council)
+- [Fenland District Council](#fenland-district-council)
 - [Huntingdon District Council](#huntingdon-district-council)
 - [Leeds City Council](#leeds-city-council)
 - [Manchester City Council](#manchester-city-council)
@@ -108,6 +109,14 @@ Additional parameters:
 python collect_data.py EastDevonDC https://eastdevon.gov.uk/recycling-and-waste/recycling-and-waste-information/when-is-my-bin-collected/future-collections-calendar/?UPRN=XXXXXXXX
 ```
 Note: make sure the URL includes `/future-collections-calendar/` for this script to work properly
+
+---
+### Fenland District Council
+```commandline
+python collect_data.py FenlandDistrictCouncil https://www.fenland.gov.uk/article/13114/ -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
 
 ---
 ### Huntingdon District Council
