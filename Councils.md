@@ -14,6 +14,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Cardiff Council](#cardiff-council)
 - [Cheshire East Council](#cheshire-east-council)
 - [Crawley Borough Council](#crawley-borough-council)
+- [Doncaster Council](#doncaster-council)
 - [East Devon District Council](#east-devon-district-council)
 - [Huntingdon District Council](#huntingdon-district-council)
 - [Leeds City Council](#leeds-city-council)
@@ -28,6 +29,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Wakefield City Council](#wakefield-city-council)
 - [Warwick District Council](#warwick-district-council)
 - [Waverley Borough Council](#waverley-borough-council)
+- [Wigan Borough Council](#wigan-borough-council)
 - [Windsor and Maidenhead Council](#windsor-and-maidenhead-council)
 
 ---
@@ -89,6 +91,16 @@ or change the variable on line 21, and remove the dependency and reference to `d
 
 Additional parameters:
 - `-u` - UPRN
+
+---
+
+### Doncaster Council
+```commandline
+python collect_data.py DoncasterCouncil https://www.doncaster.gov.uk/Compass/Entity/Launch/D3/ -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
 
 ---
 ### East Devon District Council
@@ -201,6 +213,16 @@ python collect_data.py WaverleyBoroughCouncil https://wav-wrp.whitespacews.com/ 
 Additional parameters:
 - `-p` - postcode
 - `-n` - this is actually not the house number - it is a unique identifier specific to the council for identifying the property (like a house number but I have no idea why its different). To find it, use the online form to enter your postcode/get your house number. At the end of the URL, there will be something like "&pIndex=1" - that's the number you need (and only the number)
+---
+
+### Wigan Borough Council
+```commandline
+python collect_data.py WiganBoroughCouncil https://apps.wigan.gov.uk/MyNeighbourhood/ -u XXXXXXXXXXXX -p XXXXXX 
+```
+Additional parameters:
+- `-u` - UPRN
+- `-p` - postcode
+
 ---
 
 ### Windsor and Maidenhead Council
