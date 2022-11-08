@@ -24,6 +24,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Mid Sussex District Coucnil](#mid-sussex-district-council)
 - [North East Lincolnshire Council](#north-east-lincolnshire-council)
 - [Newcastle City Council](#newcastle-city-council)
+- [South Ayrshire Council](#south-ayrshire-council)
 - [South Tyneside Council](#south-tyneside-council)
 - [St Helens Borough Council](#st-helens-borough-council)
 - [Stockport Borough Council](#stockport-borough-council)
@@ -182,6 +183,15 @@ Replace XXXXXXXX with UPRN. Also ensure `&view=timeline` is kept on the end.
 python collect_data.py NewcastleCityCouncil https://community.newcastle.gov.uk/my-neighbourhood/ajax/getBinsNew.php?uprn=XXXXXXXXXXXX
 ```
 Note: Replace XXXXXXXX with UPRN.
+
+---
+### South Ayrshire Council
+```commandline
+python collect_data.py SouthAyrshireCouncil https://www.south-ayrshire.gov.uk/ -u XXXXXXXX -p "XXXX XXX"
+```
+Additional parameters:
+- `-u` - UPRN
+- `-p` - postcode
 
 ---
 ### South Tyneside Council
