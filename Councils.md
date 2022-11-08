@@ -8,6 +8,7 @@ For scripts that need postcodes, these should be provided in double quotes and w
 This document is still a work in progress, don't worry if your council isn't listed - it will be soon!
 
 ## Contents
+- [Bexley Council](#bexley-council)
 - [Blackburn Council](#blackburn-council)
 - [Bolton Council](#bolton-council)
 - [Bristol City Council](#bristol-city-council)
@@ -33,6 +34,18 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Wealden District Council](#wealden-district-council)
 - [Wigan Borough Council](#wigan-borough-council)
 - [Windsor and Maidenhead Council](#windsor-and-maidenhead-council)
+
+---
+
+### Bexley Council
+```commandline
+python collect_data.py BexleyCouncil https://www.bexley.gov.uk/ -u "XXXXXXXX@XXXX.XX.XX"
+```
+In order to use this parser, you will need to sign up to [Bexley's @Home app](https://www.bexley.gov.uk/services/rubbish-and-recycling/bexley-home-recycling-app/about-app) (available for [iOS](https://apps.apple.com/gb/app/home-collection-reminder/id1050703690) and [Android](https://play.google.com/store/apps/details?id=com.contender.athome.android)). Complete the setup by entering your email and setting your address with postcode and address line. Once you can see the calendar, you _should_ be good to run the parser. Just include the `-u` argument and include the email you used in quotes.
+
+
+Additional parameters:
+- `-u` - Email (let's pretend its a UPRN)
 
 ---
 
