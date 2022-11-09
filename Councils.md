@@ -23,6 +23,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Manchester City Council](#manchester-city-council)
 - [Mid Sussex District Coucnil](#mid-sussex-district-council)
 - [North East Lincolnshire Council](#north-east-lincolnshire-council)
+- [Newark and Sherwood District Council](#newark-and-sherwood-district-council)
 - [Newcastle City Council](#newcastle-city-council)
 - [South Ayrshire Council](#south-ayrshire-council)
 - [South Tyneside Council](#south-tyneside-council)
@@ -176,6 +177,13 @@ python collect_data.py NELincs https://www.nelincs.gov.uk/refuse-collection-sche
 ```
 Note:
 Replace XXXXXXXX with UPRN. Also ensure `&view=timeline` is kept on the end.
+
+---
+### Newark and Sherwood District Council
+```commandline
+python collect_data.py NewarkAndSherwoodDC http://app.newark-sherwooddc.gov.uk/bincollection/calendar?pid=XXXXXXXX
+```
+Note: Replace XXXXXXXX with UPRN.
 
 ---
 ### Newcastle City Council
