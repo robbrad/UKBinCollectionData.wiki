@@ -27,6 +27,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Newark and Sherwood District Council](#newark-and-sherwood-district-council)
 - [Newcastle City Council](#newcastle-city-council)
 - [South Ayrshire Council](#south-ayrshire-council)
+- [South Oxfordshire Council](#south-oxfordshire-council)
 - [South Tyneside Council](#south-tyneside-council)
 - [St Helens Borough Council](#st-helens-borough-council)
 - [Stockport Borough Council](#stockport-borough-council)
@@ -211,6 +212,14 @@ python collect_data.py SouthAyrshireCouncil https://www.south-ayrshire.gov.uk/ -
 Additional parameters:
 - `-u` - UPRN
 - `-p` - postcode
+
+---
+### South Oxfordshire Council
+```commandline
+python collect_data.py SouthOxfordshireCouncil https://www.southoxon.gov.uk/south-oxfordshire-district-council/recycling-rubbish-and-waste/when-is-your-collection-day/ -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
 
 ---
 ### South Tyneside Council
