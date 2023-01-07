@@ -254,9 +254,10 @@ Additional parameters:
 ---
 ### Wakefield City Council 
 ```commandline
-python collect_data.py WakefieldCityCouncil https://www.wakefield.gov.uk/site/Where-I-Live-Results?uprn=XXXXXXXX
+python collect_data.py WakefieldCityCouncil https://www.wakefield.gov.uk/site/Where-I-Live-Results?uprn=XXXXXXXX -u XXXXXXXX
 ```
-Note: Replace XXXXXXXX with UPRN.
+Additional parameters:
+- `-u` - UPRN (needed in both the URL and `-u` argument
 
 ---
 ### Warwick District Council
