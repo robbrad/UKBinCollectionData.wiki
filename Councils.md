@@ -26,12 +26,14 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [North East Lincolnshire Council](#north-east-lincolnshire-council)
 - [Newark and Sherwood District Council](#newark-and-sherwood-district-council)
 - [Newcastle City Council](#newcastle-city-council)
+- [North Tyneside Council](#north-tyneside-council)
 - [South Ayrshire Council](#south-ayrshire-council)
 - [South Oxfordshire Council](#south-oxfordshire-council)
 - [South Tyneside Council](#south-tyneside-council)
 - [St Helens Borough Council](#st-helens-borough-council)
 - [Stockport Borough Council](#stockport-borough-council)
 - [Torridge District Council](#torridge-district-council)
+- [Vale of Glamorgan Council](#vale-of-glamorgan-council)
 - [Wakefield City Council](#wakefield-city-council)
 - [Warwick District Council](#warwick-district-council)
 - [Waverley Borough Council](#waverley-borough-council)
@@ -67,10 +69,6 @@ Additional parameters:
 ```commandline
 python collect_data.py BlackburnCouncil http://google.com -u XXXXXXXX
 ```
-Note:
-Due to the way this council's server is configured, BS4 can't be used to parse it, otherwise you get SSL errors. Therefore, use any other URL in the command line - 
-the correct URL is hardcoded into the script anyway.
-
 Additional parameters:
 - `-u` - UPRN
 
@@ -198,6 +196,7 @@ python collect_data.py NewarkAndSherwoodDC http://app.newark-sherwooddc.gov.uk/b
 Note: Replace XXXXXXXX with UPRN.
 
 ---
+
 ### Newcastle City Council
 ```commandline
 python collect_data.py NewcastleCityCouncil https://community.newcastle.gov.uk/my-neighbourhood/ajax/getBinsNew.php?uprn=XXXXXXXXXXXX
@@ -205,6 +204,17 @@ python collect_data.py NewcastleCityCouncil https://community.newcastle.gov.uk/m
 Note: Replace XXXXXXXX with UPRN.
 
 ---
+
+### North Tyneside Council
+```commandline
+python collect_data.py NorthTynesideCouncil https://my.northtyneside.gov.uk/category/81/bin-collection-dates -p "XXXX XXX" -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+- `-p` - postcode
+
+---
+
 ### South Ayrshire Council
 ```commandline
 python collect_data.py SouthAyrshireCouncil https://www.south-ayrshire.gov.uk/ -u XXXXXXXX -p "XXXX XXX"
@@ -252,6 +262,17 @@ python collect_data.py TorridgeDistrictCouncil https://www.torridge.gov.uk/colle
 Additional parameters:
 - `-u` - UPRN
 ---
+
+### Vale of Glamorgan Council
+```commandline
+python collect_data.py ValeofGlamorganCouncil https://www.valeofglamorgan.gov.uk/en/living/Recycling-and-Waste/ -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+---
+
+
 ### Wakefield City Council 
 ```commandline
 python collect_data.py WakefieldCityCouncil https://www.wakefield.gov.uk/site/Where-I-Live-Results?uprn=XXXXXXXX -u XXXXXXXX
