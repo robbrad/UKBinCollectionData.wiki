@@ -32,6 +32,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [South Tyneside Council](#south-tyneside-council)
 - [St Helens Borough Council](#st-helens-borough-council)
 - [Stockport Borough Council](#stockport-borough-council)
+- [Tonbridge and Malling Borough Council](#tonbridge-and-malling-borough-council)
 - [Torridge District Council](#torridge-district-council)
 - [Vale of Glamorgan Council](#vale-of-glamorgan-council)
 - [Wakefield City Council](#wakefield-city-council)
@@ -255,6 +256,17 @@ python collect_data.py StockportBoroughCouncil https://myaccount.stockport.gov.u
 Note: Replace XXXXXXXX with UPRN.
 
 ---
+
+### Tonbridge and Malling Borough Council
+```commandline
+python collect_data.py TonbridgeAndMallingBC https://www.tmbc.gov.uk/ -u XXXXXXXXXX -p "XXXX XXX"
+```
+Additional parameters:
+- `-u` - UPRN
+- `-p` - postcode
+
+---
+
 ### Torridge District Council
 ```commandline
 python collect_data.py TorridgeDistrictCouncil https://www.torridge.gov.uk/collectiondates -u XXXXXXXX
