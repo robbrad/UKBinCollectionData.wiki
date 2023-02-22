@@ -110,7 +110,7 @@ Use the form [here](https://online.cheshireeast.gov.uk/mycollectionday/) to find
 ---
 ### Crawley Borough Council
 ```commandline
-python collect_data.py https://my.crawley.gov.uk/ -u XXXXXXXX
+python collect_data.py CrawleyBoroughCouncil https://my.crawley.gov.uk/ -u XXXXXXXX
 ```
 Note: Crawley needs both a UPRN and a USRN to work. You can either:
  - Register with [OS Data Hub](https://osdatahub.os.uk/dashboard) and get an API key to find the USRN for you. You would have to place the API key in your own .env file within the project root,
