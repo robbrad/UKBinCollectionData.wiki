@@ -72,6 +72,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Warwick District Council](#warwick-district-council)
 - [Waverley Borough Council](#waverley-borough-council)
 - [Wealden District Council](#wealden-district-council)
+- [Welhat Council](#welhat-council)
 - [Wigan Borough Council](#wigan-borough-council)
 - [Windsor and Maidenhead Council](#windsor-and-maidenhead-council)
 - [York Council](#york-council)
@@ -682,6 +683,16 @@ python collect_data.py WealdenDistrictCouncil https://www.wealden.gov.uk/recycli
 ```
 Additional parameters:
 - `-u` - UPRN
+
+---
+
+### Welhat Council
+```commandline
+python collect_data.py WelhatCouncil https://www.welhat.gov.uk/xfp/form/214 -u XXXXXXXX -p "XXXX XXX"
+```
+Additional parameters:
+- `-u` - UPRN
+- `-p` - postcode
 
 ---
 
