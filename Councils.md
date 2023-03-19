@@ -173,12 +173,10 @@ Note: Replace XXXXXXXX with UPRN keeping "cbc" before it.
 
 ### Chelmsford City Council
 ```commandline
-python collect_data.py ChelmsfordCityCouncil https://mychelmsford.secure.force.com/WasteServices/WM_WasteViewProperty?id=XXXXXXXX -u XXXXXXXX
+python collect_data.py ChelmsfordCityCouncil https://www.chelmsford.gov.uk/myhome/XXXXXX
 ```
-Additional parameters:
-- `-u` - UPRN
 
-Note: Replace XXXXXXXX with UPRN.
+Note: Follow the instructions [here](https://www.chelmsford.gov.uk/myhome/) until you get the page listing your "Address", "Ward" etc then copy the URL and replace the URL in the command.
 
 ---
 
