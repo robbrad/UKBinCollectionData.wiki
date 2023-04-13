@@ -28,6 +28,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Durham Council](#durham-council)
 - [East Cambridgeshire Council](#east-cambridgeshire-council)
 - [East Devon District Council](#east-devon-district-council)
+- [Eastleigh Borough Council](#eastleigh-borough-council)
 - [East Northamptonshire Council](#east-northamptonshire-council)
 - [East Riding Council](#east-riding-council)
 - [Erewash Borough Council](#erewash-borough-council)
@@ -260,6 +261,15 @@ python collect_data.py EastDevonDC https://eastdevon.gov.uk/recycling-and-waste/
 ```
 
 Note: Replace XXXXXXXX with UPRN.
+
+---
+
+### Eastleigh Borough Council
+```commandline
+python collect_data.py EastleighBoroughCouncil https://www.eastleigh.gov.uk/waste-bins-and-recycling/collection-dates/your-waste-bin-and-recycling-collections?uprn= -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
 
 ---
 
