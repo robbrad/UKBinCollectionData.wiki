@@ -53,6 +53,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [North Lincolnshire Council](#north-lincolnshire-council)
 - [North Somerset Council](#north-somerset-council)
 - [North Tyneside Council](#north-tyneside-council)
+- [Northumberland Council](#northumberland-council)
 - [Rochdale Council](#rochdale-council)
 - [Salford City Council](#salford-city-council)
 - [Sheffield City Council](#sheffield-city-council)
@@ -499,6 +500,16 @@ python collect_data.py NorthTynesideCouncil https://my.northtyneside.gov.uk/cate
 Additional parameters:
 - `-u` - UPRN
 - `-p` - postcode
+
+---
+
+### Northumberland Council
+```commandline
+python collect_data.py NorthumberlandCouncil https://www.northumberland.gov.uk/Waste/Bins/Bin-Calendars.aspx -p "XXXX XXX" -n XX
+```
+Additional parameters:
+- `-p` - postcode
+- `-n` - house number
 
 ---
 
