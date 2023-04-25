@@ -58,6 +58,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Sheffield City Council](#sheffield-city-council)
 - [Somerset Council](#somerset-council)
 - [South Ayrshire Council](#south-ayrshire-council)
+- [South Cambridgeshire Council](#south-cambridgeshire-council)
 - [South Lanarkshire Council](#south-lanarkshire-council)
 - [South Norfolk Council](#south-norfolk-council)
 - [South Oxfordshire Council](#south-oxfordshire-council)
@@ -546,6 +547,16 @@ python collect_data.py SouthAyrshireCouncil https://www.south-ayrshire.gov.uk/ -
 Additional parameters:
 - `-u` - UPRN
 - `-p` - postcode
+
+---
+
+### South Cambridgeshire Council
+```commandline
+python collect_data.py SouthCambridgeshireCouncil https://www.scambs.gov.uk/recycling-and-bins/find-your-household-bin-collection-day/ -p "XXXX XXX" -n XX
+```
+Additional parameters:
+- `-p` - postcode
+- `-n` - house number
 
 ---
 
