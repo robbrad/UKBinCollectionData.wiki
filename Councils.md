@@ -81,6 +81,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Wigan Borough Council](#wigan-borough-council)
 - [Wiltshire Council](#wiltshire-council)
 - [Windsor and Maidenhead Council](#windsor-and-maidenhead-council)
+- [Woking Borough Council/Joint Waste Solutions](#woking-borough-council/joint-waste-solutions)
 - [York Council](#york-council)
 
 ---
@@ -774,6 +775,18 @@ python collect_data.py WindsorAndMaidenheadCouncil https://my.rbwm.gov.uk/specia
 Additional parameters:
 - `-p` - postcode
 - `-n` - house number
+
+---
+
+### Woking Borough Council/Joint Waste Solutions
+```commandline
+python collect_data.py WokingBoroughCouncil https://asjwsw-wrpwokingmunicipal-live.whitespacews.com/ -p "XXXX XXX" -n XX
+```
+Additional parameters:
+- `-p` - postcode
+- `-n` - house number
+
+Note: Works with all collection areas that use Joint Waste Solutions. Just use the correct URL.
 
 ---
 
