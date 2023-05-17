@@ -79,6 +79,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Wealden District Council](#wealden-district-council)
 - [Welhat Council](#welhat-council)
 - [Wigan Borough Council](#wigan-borough-council)
+- [Wiltshire Council](#wiltshire-council)
 - [Windsor and Maidenhead Council](#windsor-and-maidenhead-council)
 - [York Council](#york-council)
 
@@ -753,6 +754,15 @@ python collect_data.py WiganBoroughCouncil https://apps.wigan.gov.uk/MyNeighbour
 ```
 Additional parameters:
 - `-u` - UPRN
+- `-p` - postcode
+
+---
+
+### Wiltshire Council
+```commandline
+python collect_data.py WiltshireCouncil https://ilambassadorformsprod.azurewebsites.net/wastecollectiondays/index -p "XXXX XXX"
+```
+Additional parameters:
 - `-p` - postcode
 
 ---
