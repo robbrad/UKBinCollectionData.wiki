@@ -56,6 +56,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [North Tyneside Council](#north-tyneside-council)
 - [Northumberland Council](#northumberland-council)
 - [Rochdale Council](#rochdale-council)
+- [Rushmoor Council](#rushmoor-council)
 - [Salford City Council](#salford-city-council)
 - [Sheffield City Council](#sheffield-city-council)
 - [Somerset Council](#somerset-council)
@@ -534,6 +535,15 @@ python collect_data.py RochdaleCouncil https://webforms.rochdale.gov.uk/BinCalen
 Additional parameters:
 - `-u` - UPRN
 - `-p` - postcode
+
+---
+
+### Rushmoor Council
+```commandline
+python collect_data.py RushmoorCouncil https://www.rushmoor.gov.uk/recycling-rubbish-and-environment/bins-and-recycling/download-or-print-your-bin-collection-calendar/?uprn=XXXXXXXXXX&weeks=16
+```
+
+Note: Replace XXXXXXXXXX in URL with your own UPRN.
 
 ---
 
