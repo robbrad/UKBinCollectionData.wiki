@@ -123,10 +123,12 @@ Additional parameters:
 
 ### Bolton Council
 ```commandline
-python collect_data.py BoltonCouncil https://maps.bolton.gov.uk/residents/getdata.aspx?requesttype=LocalInfo&ms=Bolton/MyHouse&group=My%20house%20data%7Cbin_collections_combined&format=json&uid=XXXXXXXX
+python collect_data.py BoltonCouncil https://www.bolton.gov.uk/next-bin-collection -u XXXXXXXX
 ```
+Additional parameters:
+- `-u` - UPRN
 
-Note: Replace XXXXXXXX with UPRN.
+Note: To get the UPRN, you will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN, and the Bolton Council [website](https://www.bolton.gov.uk/next-bin-collection) to find the full address. See [here](https://github.com/robbrad/UKBinCollectionData/issues/272) for more information.
 
 ---
 
