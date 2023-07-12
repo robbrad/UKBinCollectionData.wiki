@@ -53,6 +53,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [North Kesteven District Council](#north-kesteven-district-council)
 - [North Lanarkshire Council](#north-lanarkshire-council)
 - [North Lincolnshire Council](#north-lincolnshire-council)
+- [North Norfolk District Council](#north-norfolk-district-council)
 - [North Somerset Council](#north-somerset-council)
 - [North Tyneside Council](#north-tyneside-council)
 - [Northumberland Council](#northumberland-council)
@@ -508,6 +509,19 @@ python collect_data.py NorthLincolnshireCouncil https://www.northlincs.gov.uk/bi
 ```
 Additional parameters:
 - `-u` - UPRN
+
+---
+
+### North Norfolk District Council
+```commandline
+python collect_data.py NorthNorfolkDistrictCouncil https://www.north-norfolk.gov.uk/ -s -p "XXXX XXX" -n XX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+
+Note: Pass the name of the street with the house number parameter, wrapped in double quotes
 
 ---
 
