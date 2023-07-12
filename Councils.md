@@ -60,6 +60,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Northumberland Council](#northumberland-council)
 - [Preston City Council](#preston-city-council)
 - [Rochdale Council](#rochdale-council)
+- [Rushcliffe Borough Council](#rushcliffe-borough-council)
 - [Rushmoor Council](#rushmoor-council)
 - [Salford City Council](#salford-city-council)
 - [Sheffield City Council](#sheffield-city-council)
@@ -582,6 +583,17 @@ Additional parameters:
 python collect_data.py RochdaleCouncil https://webforms.rochdale.gov.uk/BinCalendar -u XXXXXXXX -p "XXXX XXX"
 ```
 Additional parameters:
+- `-u` - UPRN
+- `-p` - postcode
+
+---
+
+### Rushcliffe Borough Council
+```commandline
+python collect_data.py RushcliffeBoroughCouncil https://www.rushcliffe.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX"
+```
+Additional parameters:
+- `-s` - skip get URL
 - `-u` - UPRN
 - `-p` - postcode
 
