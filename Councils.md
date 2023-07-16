@@ -244,13 +244,14 @@ Note: Pass the name of the street with the house number parameter, wrapped in do
 
 ### Crawley Borough Council
 ```commandline
-python collect_data.py CrawleyBoroughCouncil https://my.crawley.gov.uk/
+python collect_data.py CrawleyBoroughCouncil https://my.crawley.gov.uk/ -s -u XXXXXXXX -usrn XXXXXXXX
 ```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-us` - USRN
 
-Note: Crawley needs both a UPRN and a USRN to work. You can either:
-- Register with [OS Data Hub](https://osdatahub.os.uk/dashboard) and get an API key to find the USRN for you. You would have to place the API key in your own .env file within the project root,
-  or change the variable on line 21, and remove the dependency and reference to `dotenv` on lines 5 and 20.
-- Find the USRN on [FindMyAddress](https://www.findmyaddress.co.uk/search) or [FindMyStreet](https://www.findmystreet.co.uk/map) and hardcode the value in, again removing the dependency and reference to `dotenv` on lines 5 and 20.
+Note: Crawley needs to be passed both a UPRN and a USRN to work. Find these on [FindMyAddress](https://www.findmyaddress.co.uk/search) or [FindMyStreet](https://www.findmystreet.co.uk/map).
 
 ---
 
