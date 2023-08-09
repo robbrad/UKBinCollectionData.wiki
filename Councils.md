@@ -10,6 +10,7 @@ For scripts that need postcodes, these should be provided in double quotes and w
 This document is still a work in progress, don't worry if your council isn't listed - it will be soon!
 
 ## Contents
+- [Aylesbury Vale Council (Buckinghamshire)](#aylesbury-vale-council-(buckinghamshire))
 - [Basingstoke Council](#basingstoke-council)
 - [BCP Council](#bcp-council)
 - [Bexley Council](#bexley-council)
@@ -90,6 +91,18 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Windsor and Maidenhead Council](#windsor-and-maidenhead-council)
 - [Woking Borough Council/Joint Waste Solutions](#woking-borough-council/joint-waste-solutions)
 - [York Council](#york-council)
+
+---
+
+### Aylesbury Vale Council (Buckinghamshire)
+```commandline
+python collect_data.py AylesburyValeCouncil http://avdcbins.web-labs.co.uk/RefuseApi.asmx -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+Note: To get the UPRN, you will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
