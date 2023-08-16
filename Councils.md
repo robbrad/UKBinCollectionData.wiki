@@ -38,6 +38,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Erewash Borough Council](#erewash-borough-council)
 - [Fenland District Council](#fenland-district-council)
 - [Glasgow City Council](#glasgow-city-council)
+- [Guildford Council](#guildford-council)
 - [High Peak Council](#high-peak-council)
 - [Huntingdon District Council](#huntingdon-district-council)
 - [Kingston Upon Thames Council](#kingston-upon-thames-council)
@@ -385,6 +386,18 @@ python collect_data.py GlasgowCityCouncil https://www.glasgow.gov.uk/forms/refus
 ```
 
 Note: Replace XXXXXXXX with UPRN.
+
+---
+
+### Guildford Council
+```commandline
+python collect_data.py GuildfordCouncil https://my.guildford.gov.uk/customers/s/sfsites/aura?r=15&other.BinScheduleDisplayCmp.GetBinSchedules=1 -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+Note: If the bin day is 'today' then the collectionDate will only show today's date if before 7AM, else the date will be in 'previousCollectionDate'. To get the UPRN, you will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
