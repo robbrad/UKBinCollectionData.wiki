@@ -104,7 +104,7 @@ Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
 
-Note: To get the UPRN, you will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+Note: To get the UPRN, you will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN. Returns all published collections in the past, present, future
 
 ---
 
