@@ -874,13 +874,12 @@ Additional parameters:
 
 ### Wakefield City Council
 ```commandline
-python collect_data.py WakefieldCityCouncil https://www.wakefield.gov.uk/site/Where-I-Live-Results?uprn=XXXXXXXX -s -u XXXXXXXX
+python collect_data.py WakefieldCityCouncil https://www.wakefield.gov.uk/where-i-live/?uprn=XXXXXXXXXXX&a=XXXXXXXXXXX&usrn=XXXXXXXXXXX&e=XXXXXXXXXXX&n=XXXXXXXXXXX&p=XXXXXXXXXXX -s
 ```
 Additional parameters:
 - `-s` - skip get URL
-- `-u` - UPRN
 
-Note: Replace XXXXXXXX with UPRN and also pass in -u parameter
+Note: Follow the instructions [here](https://www.wakefield.gov.uk/where-i-live/) until you get the page that includes a "Bin Collections" section then copy the URL and replace the URL in the command.
 
 ---
 
