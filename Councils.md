@@ -12,6 +12,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 ## Contents
 - [Aylesbury Vale Council (Buckinghamshire)](#aylesbury-vale-council-(buckinghamshire))
 - [Basingstoke Council](#basingstoke-council)
+- [Bath and North East Somerset Council](#bath-and-north-east-somerset-council)
 - [BCP Council](#bcp-council)
 - [Bexley Council](#bexley-council)
 - [Blackburn Council](#blackburn-council)
@@ -112,6 +113,16 @@ Note: To get the UPRN, you will need to use [FindMyAddress](https://www.findmyad
 ### Basingstoke Council
 ```commandline
 python collect_data.py BasingstokeCouncil https://www.basingstoke.gov.uk/bincollection -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+---
+
+### Bath and North East Somerset Council
+```commandline
+python collect_data.py BathAndNorthEastSomersetCouncil https://www.bathnes.gov.uk/webforms/waste/collectionday/ -s -u XXXXXXXX
 ```
 Additional parameters:
 - `-s` - skip get URL
