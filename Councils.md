@@ -65,6 +65,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [North Tyneside Council](#north-tyneside-council)
 - [Northumberland Council](#northumberland-council)
 - [Preston City Council](#preston-city-council)
+- [Reigate and Banstead Borough Council](#reigate-and-banstead-borough-council)
 - [Rochdale Council](#rochdale-council)
 - [Rushcliffe Borough Council](#rushcliffe-borough-council)
 - [Rushmoor Council](#rushmoor-council)
@@ -676,6 +677,18 @@ Additional parameters:
 - `-s` - skip get URL
 - `-p` - postcode
 - `-n` - house number
+
+---
+
+### Reigate and Banstead Borough Council
+```commandline
+python collect_data.py ReigateAndBansteadBoroughCouncil https://www.reigate-banstead.gov.uk/ -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search)
 
 ---
 
