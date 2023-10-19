@@ -37,6 +37,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Eastleigh Borough Council](#eastleigh-borough-council)
 - [East Northamptonshire Council](#east-northamptonshire-council)
 - [East Riding Council](#east-riding-council)
+- [East Suffolk Council](#east-suffolk-council)
 - [Erewash Borough Council](#erewash-borough-council)
 - [Fenland District Council](#fenland-district-council)
 - [Glasgow City Council](#glasgow-city-council)
@@ -388,6 +389,19 @@ python collect_data.py EastRidingCouncil https://wasterecyclingapi.eastriding.go
 Additional parameters:
 - `-s` - skip get URL
 - `-p` - postcode
+
+---
+
+### East Suffolk Council
+```commandline
+python collect_data.py EastSuffolkCouncil https://my.eastsuffolk.gov.uk/service/Bin_collection_dates_finder -s -u XXXXXXXX -p "XXXX XXX"
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+
+Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search)
 
 ---
 
