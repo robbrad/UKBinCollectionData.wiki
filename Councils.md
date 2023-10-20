@@ -27,6 +27,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Cheshire East Council](#cheshire-east-council)
 - [Buckinghamshire Council (Chiltern, South Bucks, Wycombe)](#buckinghamshire-council-(chiltern,-south-bucks,-wycombe))
 - [Bury Council](#bury-council)
+- [Cannock Chase District Council](#cannock-chase-district-council)
 - [Crawley Borough Council](#crawley-borough-council)
 - [Croydon Council](#croydon-council)
 - [Derbyshire Dales District Council](#derbyshire-dales-district-council)
@@ -285,6 +286,19 @@ Additional parameters:
 - `-n` - house number
 
 Note: Pass the postcode and house number in their respective arguments, both wrapped in quotes.
+
+---
+
+### Cannock Chase District Council
+```commandline
+python collect_data.py CannockChaseDistrictCouncil https://www.cannockchasedc.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX"
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+
+Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search)
 
 ---
 
