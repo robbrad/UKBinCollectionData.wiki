@@ -36,11 +36,13 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [East Cambridgeshire Council](#east-cambridgeshire-council)
 - [East Devon District Council](#east-devon-district-council)
 - [Eastleigh Borough Council](#eastleigh-borough-council)
+- [East Lindsey District Council](#east-lindsey-district-council)
 - [East Northamptonshire Council](#east-northamptonshire-council)
 - [East Riding Council](#east-riding-council)
 - [East Suffolk Council](#east-suffolk-council)
 - [Erewash Borough Council](#erewash-borough-council)
 - [Fenland District Council](#fenland-district-council)
+- [Gateshead Council](#gateshead-council)
 - [Glasgow City Council](#glasgow-city-council)
 - [Guildford Council](#guildford-council)
 - [Harrogate Borough Council](#harrogate-borough-council)
@@ -83,6 +85,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [South Norfolk Council](#south-norfolk-council)
 - [South Oxfordshire Council](#south-oxfordshire-council)
 - [South Tyneside Council](#south-tyneside-council)
+- [Staffordshire Moorlands District Council](#staffordshire-moorlands-district-council)
 - [St Helens Borough Council](#st-helens-borough-council)
 - [Stockport Borough Council](#stockport-borough-council)
 - [Stratford Upon Avon Council](#stratford-upon-avon-council)
@@ -97,6 +100,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Waverley Borough Council](#waverley-borough-council)
 - [Wealden District Council](#wealden-district-council)
 - [Welhat Council](#welhat-council)
+- [West Lothian Council](#west-lothian-council)
 - [Wigan Borough Council](#wigan-borough-council)
 - [Wiltshire Council](#wiltshire-council)
 - [Windsor and Maidenhead Council](#windsor-and-maidenhead-council)
@@ -386,6 +390,19 @@ Additional parameters:
 
 ---
 
+### East Lindsey District Council
+```commandline
+python collect_data.py EastLindseyDistrictCouncil https://www.e-lindsey.gov.uk/ -s -p "XXXX XXX" -n XX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+
+Note: Pass the house name/number in the house number parameter, wrapped in double quotes
+
+---
+
 ### East Northamptonshire Council
 ```commandline
 python collect_data.py EastNorthamptonshireCouncil https://kbccollectiveapi-coll-api.e4ff.pro-eu-west-1.openshiftapps.com/wc-info/ -s -u XXXXXXXX
@@ -436,6 +453,19 @@ python collect_data.py FenlandDistrictCouncil https://www.fenland.gov.uk/article
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
+
+---
+
+### Gateshead Council
+```commandline
+python collect_data.py GatesheadCouncil https://www.gateshead.gov.uk/ -s -p "XXXX XXX" -n XX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+
+Note: Pass the house name/number in the house number parameter, wrapped in double quotes
 
 ---
 
@@ -883,6 +913,19 @@ Additional parameters:
 
 ---
 
+### Staffordshire Moorlands District Council
+```commandline
+python collect_data.py StaffordshireMoorlandsDistrictCouncil https://www.staffsmoorlands.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX"
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+
+Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search)
+
+---
+
 ### St Helens Borough Council
 ```commandline
 python collect_data.py StHelensBC https://www.sthelens.gov.uk/ -s -u XXXXXXXX
@@ -1026,6 +1069,19 @@ Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
 - `-p` - postcode
+
+---
+
+### West Lothian Council
+```commandline
+python collect_data.py WestLothianCouncil https://www.westlothian.gov.uk/ -s -p "XXXX XXX" -n XX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+
+Note: Pass the house name/number in the house number parameter, wrapped in double quotes
 
 ---
 
