@@ -20,14 +20,14 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Bristol City Council](#bristol-city-council)
 - [Bromley Borough Council](#bromley-borough-council)
 - [Broxtowe Borough Council](#broxtowe-borough-council)
+- [Buckinghamshire Council (Chiltern, South Bucks, Wycombe)](#buckinghamshire-council-(chiltern,-south-bucks,-wycombe))
+- [Bury Council](#bury-council)
+- [Cannock Chase District Council](#cannock-chase-district-council)
 - [Cardiff Council](#cardiff-council)
 - [Castlepoint District Council](#castlepoint-district-council)
 - [Charnwood Borough Council](#charnwood-borough-council)
 - [Chelmsford City Council](#chelmsford-city-council)
 - [Cheshire East Council](#cheshire-east-council)
-- [Buckinghamshire Council (Chiltern, South Bucks, Wycombe)](#buckinghamshire-council-(chiltern,-south-bucks,-wycombe))
-- [Bury Council](#bury-council)
-- [Cannock Chase District Council](#cannock-chase-district-council)
 - [Crawley Borough Council](#crawley-borough-council)
 - [Croydon Council](#croydon-council)
 - [Derbyshire Dales District Council](#derbyshire-dales-district-council)
@@ -219,6 +219,45 @@ Additional parameters:
 
 ---
 
+### Buckinghamshire Council (Chiltern, South Bucks, Wycombe)
+```commandline
+python collect_data.py BuckinghamshireCouncil https://chiltern.gov.uk/collection-dates -s -p "XXXX XXX" -n XX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+
+Note: Pass the name of the street with the house number parameter, wrapped in double quotes
+
+---
+
+### Bury Council
+```commandline
+python collect_data.py BuryCouncil https://www.bury.gov.uk/waste-and-recycling/bin-collection-days-and-alerts -s -p "XXXX XXX" -n XX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+
+Note: Pass the postcode and house number in their respective arguments, both wrapped in quotes.
+
+---
+
+### Cannock Chase District Council
+```commandline
+python collect_data.py CannockChaseDistrictCouncil https://www.cannockchasedc.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX"
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+
+Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search)
+
+---
+
 ### Cardiff Council
 ```commandline
 python collect_data.py CardiffCouncil https://www.cardiff.gov.uk/ENG/resident/Rubbish-and-recycling/When-are-my-bins-collected/Pages/default.aspx -s -u XXXXXXXX
@@ -264,45 +303,6 @@ python collect_data.py CheshireEastCouncil https://online.cheshireeast.gov.uk/My
 
 Note: Both the UPRN and a one-line address are passed in the URL, which needs to be wrapped in double quotes. The one-line address is made up of the house number, street name and postcode.
 Use the form [here](https://online.cheshireeast.gov.uk/mycollectionday/) to find them, then take the first line and post code and replace all spaces with `%20`.
-
----
-
-### Buckinghamshire Council (Chiltern, South Bucks, Wycombe)
-```commandline
-python collect_data.py BuckinghamshireCouncil https://chiltern.gov.uk/collection-dates -s -p "XXXX XXX" -n XX
-```
-Additional parameters:
-- `-s` - skip get URL
-- `-p` - postcode
-- `-n` - house number
-
-Note: Pass the name of the street with the house number parameter, wrapped in double quotes
-
----
-
-### Bury Council
-```commandline
-python collect_data.py BuryCouncil https://www.bury.gov.uk/waste-and-recycling/bin-collection-days-and-alerts -s -p "XXXX XXX" -n XX
-```
-Additional parameters:
-- `-s` - skip get URL
-- `-p` - postcode
-- `-n` - house number
-
-Note: Pass the postcode and house number in their respective arguments, both wrapped in quotes.
-
----
-
-### Cannock Chase District Council
-```commandline
-python collect_data.py CannockChaseDistrictCouncil https://www.cannockchasedc.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX"
-```
-Additional parameters:
-- `-s` - skip get URL
-- `-u` - UPRN
-- `-p` - postcode
-
-Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search)
 
 ---
 
