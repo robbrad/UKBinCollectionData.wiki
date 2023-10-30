@@ -11,9 +11,9 @@ This document is still a work in progress, don't worry if your council isn't lis
 
 ## Contents
 - [Aylesbury Vale Council (Buckinghamshire)](#aylesbury-vale-council-(buckinghamshire))
+- [BCP Council](#bcp-council)
 - [Basingstoke Council](#basingstoke-council)
 - [Bath and North East Somerset Council](#bath-and-north-east-somerset-council)
-- [BCP Council](#bcp-council)
 - [Bexley Council](#bexley-council)
 - [Blackburn Council](#blackburn-council)
 - [Bolton Council](#bolton-council)
@@ -22,6 +22,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Broxtowe Borough Council](#broxtowe-borough-council)
 - [Buckinghamshire Council (Chiltern, South Bucks, Wycombe)](#buckinghamshire-council-(chiltern,-south-bucks,-wycombe))
 - [Bury Council](#bury-council)
+- [Calderdale Council](#calderdale-council)
 - [Cannock Chase District Council](#cannock-chase-district-council)
 - [Cardiff Council](#cardiff-council)
 - [Castlepoint District Council](#castlepoint-district-council)
@@ -35,11 +36,11 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Durham Council](#durham-council)
 - [East Cambridgeshire Council](#east-cambridgeshire-council)
 - [East Devon District Council](#east-devon-district-council)
-- [Eastleigh Borough Council](#eastleigh-borough-council)
 - [East Lindsey District Council](#east-lindsey-district-council)
 - [East Northamptonshire Council](#east-northamptonshire-council)
 - [East Riding Council](#east-riding-council)
 - [East Suffolk Council](#east-suffolk-council)
+- [Eastleigh Borough Council](#eastleigh-borough-council)
 - [Erewash Borough Council](#erewash-borough-council)
 - [Fenland District Council](#fenland-district-council)
 - [Gateshead Council](#gateshead-council)
@@ -85,8 +86,8 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [South Norfolk Council](#south-norfolk-council)
 - [South Oxfordshire Council](#south-oxfordshire-council)
 - [South Tyneside Council](#south-tyneside-council)
-- [Staffordshire Moorlands District Council](#staffordshire-moorlands-district-council)
 - [St Helens Borough Council](#st-helens-borough-council)
+- [Staffordshire Moorlands District Council](#staffordshire-moorlands-district-council)
 - [Stockport Borough Council](#stockport-borough-council)
 - [Stratford Upon Avon Council](#stratford-upon-avon-council)
 - [Swale Borough Council](#swale-borough-council)
@@ -121,6 +122,16 @@ Note: To get the UPRN, you will need to use [FindMyAddress](https://www.findmyad
 
 ---
 
+### BCP Council
+```commandline
+python collect_data.py BCPCouncil https://online.bcpcouncil.gov.uk/bindaylookup/ -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+---
+
 ### Basingstoke Council
 ```commandline
 python collect_data.py BasingstokeCouncil https://www.basingstoke.gov.uk/bincollection -s -u XXXXXXXX
@@ -134,16 +145,6 @@ Additional parameters:
 ### Bath and North East Somerset Council
 ```commandline
 python collect_data.py BathAndNorthEastSomersetCouncil https://www.bathnes.gov.uk/webforms/waste/collectionday/ -s -u XXXXXXXX
-```
-Additional parameters:
-- `-s` - skip get URL
-- `-u` - UPRN
-
----
-
-### BCP Council
-```commandline
-python collect_data.py BCPCouncil https://online.bcpcouncil.gov.uk/bindaylookup/ -s -u XXXXXXXX
 ```
 Additional parameters:
 - `-s` - skip get URL
@@ -242,6 +243,17 @@ Additional parameters:
 - `-n` - house number
 
 Note: Pass the postcode and house number in their respective arguments, both wrapped in quotes.
+
+---
+
+### Calderdale Council
+```commandline
+python collect_data.py CalderdaleCouncil https://www.calderdale.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX"
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
 
 ---
 
@@ -380,16 +392,6 @@ Note: Replace XXXXXXXX with UPRN.
 
 ---
 
-### Eastleigh Borough Council
-```commandline
-python collect_data.py EastleighBoroughCouncil https://www.eastleigh.gov.uk/waste-bins-and-recycling/collection-dates/your-waste-bin-and-recycling-collections?uprn= -s -u XXXXXXXX
-```
-Additional parameters:
-- `-s` - skip get URL
-- `-u` - UPRN
-
----
-
 ### East Lindsey District Council
 ```commandline
 python collect_data.py EastLindseyDistrictCouncil https://www.e-lindsey.gov.uk/ -s -p "XXXX XXX" -n XX
@@ -433,6 +435,16 @@ Additional parameters:
 - `-p` - postcode
 
 Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search)
+
+---
+
+### Eastleigh Borough Council
+```commandline
+python collect_data.py EastleighBoroughCouncil https://www.eastleigh.gov.uk/waste-bins-and-recycling/collection-dates/your-waste-bin-and-recycling-collections?uprn= -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
 
 ---
 
@@ -913,6 +925,16 @@ Additional parameters:
 
 ---
 
+### St Helens Borough Council
+```commandline
+python collect_data.py StHelensBC https://www.sthelens.gov.uk/ -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+---
+
 ### Staffordshire Moorlands District Council
 ```commandline
 python collect_data.py StaffordshireMoorlandsDistrictCouncil https://www.staffsmoorlands.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX"
@@ -923,16 +945,6 @@ Additional parameters:
 - `-p` - postcode
 
 Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search)
-
----
-
-### St Helens Borough Council
-```commandline
-python collect_data.py StHelensBC https://www.sthelens.gov.uk/ -s -u XXXXXXXX
-```
-Additional parameters:
-- `-s` - skip get URL
-- `-u` - UPRN
 
 ---
 
