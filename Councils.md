@@ -38,7 +38,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [East Cambridgeshire Council](#east-cambridgeshire-council)
 - [East Devon District Council](#east-devon-district-council)
 - [East Lindsey District Council](#east-lindsey-district-council)
-- [East Northamptonshire Council](#east-northamptonshire-council)
+- [North Northamptonshire Council](#north-northamptonshire-council)
 - [East Riding Council](#east-riding-council)
 - [East Suffolk Council](#east-suffolk-council)
 - [Eastleigh Borough Council](#eastleigh-borough-council)
@@ -418,9 +418,9 @@ Note: Pass the house name/number in the house number parameter, wrapped in doubl
 
 ---
 
-### East Northamptonshire Council
+### North Northamptonshire Council
 ```commandline
-python collect_data.py EastNorthamptonshireCouncil https://kbccollectiveapi-coll-api.e4ff.pro-eu-west-1.openshiftapps.com/wc-info/ -s -u XXXXXXXX
+python collect_data.py NorthNorthamptonshireCouncil https://cms.northnorthants.gov.uk/bin-collection-search/calendarevents/100031021318/2023-10-17/2023-10-01 -s -u XXXXXXXX
 ```
 Additional parameters:
 - `-s` - skip get URL
