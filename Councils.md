@@ -38,7 +38,6 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [East Cambridgeshire Council](#east-cambridgeshire-council)
 - [East Devon District Council](#east-devon-district-council)
 - [East Lindsey District Council](#east-lindsey-district-council)
-- [North Northamptonshire Council](#north-northamptonshire-council)
 - [East Riding Council](#east-riding-council)
 - [East Suffolk Council](#east-suffolk-council)
 - [Eastleigh Borough Council](#eastleigh-borough-council)
@@ -69,6 +68,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [North Lanarkshire Council](#north-lanarkshire-council)
 - [North Lincolnshire Council](#north-lincolnshire-council)
 - [North Norfolk District Council](#north-norfolk-district-council)
+- [North Northamptonshire Council](#north-northamptonshire-council)
 - [North Somerset Council](#north-somerset-council)
 - [North Tyneside Council](#north-tyneside-council)
 - [Northumberland Council](#northumberland-council)
@@ -418,16 +418,6 @@ Note: Pass the house name/number in the house number parameter, wrapped in doubl
 
 ---
 
-### North Northamptonshire Council
-```commandline
-python collect_data.py NorthNorthamptonshireCouncil https://cms.northnorthants.gov.uk/bin-collection-search/calendarevents/100031021318/2023-10-17/2023-10-01 -s -u XXXXXXXX
-```
-Additional parameters:
-- `-s` - skip get URL
-- `-u` - UPRN
-
----
-
 ### East Riding Council
 ```commandline
 python collect_data.py EastRidingCouncil https://wasterecyclingapi.eastriding.gov.uk -s -p "XXXX XXX"
@@ -744,6 +734,16 @@ Additional parameters:
 - `-n` - house number
 
 Note: Pass the name of the street with the house number parameter, wrapped in double quotes
+
+---
+
+### North Northamptonshire Council
+```commandline
+python collect_data.py NorthNorthamptonshireCouncil https://cms.northnorthants.gov.uk/bin-collection-search/calendarevents/100031021318/2023-10-17/2023-10-01 -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
 
 ---
 
