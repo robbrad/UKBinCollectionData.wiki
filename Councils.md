@@ -53,6 +53,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Lancaster City Council](#lancaster-city-council)
 - [Leeds City Council](#leeds-city-council)
 - [Lisburn and Castlereagh City Council](#lisburn-and-castlereagh-city-council)
+- [Liverpool City Council](#liverpool-city-council)
 - [London Borough Hounslow](#london-borough-hounslow)
 - [Maldon District Council](#maldon-district-council)
 - [Malvern Hills District Council](#malvern-hills-district-council)
@@ -585,6 +586,15 @@ Additional parameters:
 - `-s` - skip get URL
 - `-p` - postcode
 - `-n` - house number
+
+---
+
+### Liverpool City Council
+```commandline
+python collect_data.py LiverpoolCityCouncil https://liverpool.gov.uk/Bins/BinDatesTable?UPRN=XXXXXXXX
+```
+
+Note: Replace XXXXXXXX with your property's UPRN.
 
 ---
 
