@@ -41,6 +41,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [East Riding Council](#east-riding-council)
 - [East Suffolk Council](#east-suffolk-council)
 - [Eastleigh Borough Council](#eastleigh-borough-council)
+- [Environment First](#environment-first)
 - [Erewash Borough Council](#erewash-borough-council)
 - [Fenland District Council](#fenland-district-council)
 - [Gateshead Council](#gateshead-council)
@@ -457,6 +458,16 @@ python collect_data.py EastleighBoroughCouncil https://www.eastleigh.gov.uk/wast
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
+
+---
+
+### Environment First
+```commandline
+python collect_data.py EnvironmentFirst https://environmentfirst.co.uk/house.php?uprn=XXXXXXXXXX
+```
+
+Note: For properties with collections managed by Environment First, such as Lewes and Eastbourne.
+Replace the XXXXXXXXXXX with the UPRN of your property - you can use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find this.
 
 ---
 
