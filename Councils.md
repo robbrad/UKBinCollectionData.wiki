@@ -34,6 +34,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Croydon Council](#croydon-council)
 - [Derbyshire Dales District Council](#derbyshire-dales-district-council)
 - [Doncaster Council](#doncaster-council)
+- [Dorset Council](#dorset-council)
 - [Durham Council](#durham-council)
 - [East Cambridgeshire Council](#east-cambridgeshire-council)
 - [East Devon District Council](#east-devon-district-council)
@@ -383,6 +384,15 @@ python collect_data.py DoncasterCouncil https://www.doncaster.gov.uk/Compass/Ent
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
+
+---
+
+### Dorset Council
+```commandline
+python collect_data.py DorsetCouncil https://gi.dorsetcouncil.gov.uk/mapping/mylocal/viewresults/XXXXXXXX
+```
+
+Note: Replace XXXXXXXX with UPRN.
 
 ---
 
