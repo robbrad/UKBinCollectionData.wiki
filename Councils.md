@@ -79,6 +79,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Reigate and Banstead Borough Council](#reigate-and-banstead-borough-council)
 - [Rhondda Cynon Taff Council](#rhondda-cynon-taff-council)
 - [Rochdale Council](#rochdale-council)
+- [Rugby Borough Council](#rugby-borough-council)
 - [Rushcliffe Borough Council](#rushcliffe-borough-council)
 - [Rushmoor Council](#rushmoor-council)
 - [Salford City Council](#salford-city-council)
@@ -868,6 +869,17 @@ Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.
 ### Rochdale Council
 ```commandline
 python collect_data.py RochdaleCouncil https://webforms.rochdale.gov.uk/BinCalendar -s -u XXXXXXXX -p "XXXX XXX"
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+
+---
+
+### Rugby Borough Council
+```commandline
+python collect_data.py RugbyBoroughCouncil https://www.rugby.gov.uk/check-your-next-bin-day -s -u XXXXXXXX -p "XXXX XXX"
 ```
 Additional parameters:
 - `-s` - skip get URL
