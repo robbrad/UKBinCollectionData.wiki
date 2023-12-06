@@ -72,6 +72,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [North Kesteven District Council](#north-kesteven-district-council)
 - [North Lanarkshire Council](#north-lanarkshire-council)
 - [North Lincolnshire Council](#north-lincolnshire-council)
+- [NorthWest Leicestershire Council](#northwest-leicestershire-council)
 - [North Norfolk District Council](#north-norfolk-district-council)
 - [North Northamptonshire Council](#north-northamptonshire-council)
 - [North Somerset Council](#north-somerset-council)
@@ -793,6 +794,18 @@ python collect_data.py NorthLincolnshireCouncil https://www.northlincs.gov.uk/bi
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
+
+---
+
+### NorthWest Leicestershire Council
+```commandline
+python collect_data.py NorthWestLeicestershire https://nwleics-self.achieveservice.com/en/AchieveForms/?form_uri=sandbox-publish://AF-Process-bde93819-fa47-4bba-b094-bef375dbef0c/AF-Stage-b4ac5d55-7fb7-4c40-809f-4d1856399bed/definition.json&redirectlink=/en&cancelRedirectLink=/en&noLoginPrompt=1 -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 ---
 
