@@ -68,11 +68,12 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Neath Port Talbot Council](#neath-port-talbot-council)
 - [Newark and Sherwood District Council](#newark-and-sherwood-district-council)
 - [Newcastle City Council](#newcastle-city-council)
+- [North East Derbyshire District Council](#north-east-derbyshire-district-council)
 - [North East Lincolnshire Council](#north-east-lincolnshire-council)
 - [North Kesteven District Council](#north-kesteven-district-council)
 - [North Lanarkshire Council](#north-lanarkshire-council)
 - [North Lincolnshire Council](#north-lincolnshire-council)
-- [NorthWest Leicestershire Council](#northwest-leicestershire-council)
+- [North West Leicestershire Council](#north-west-leicestershire-council)
 - [North Norfolk District Council](#north-norfolk-district-council)
 - [North Northamptonshire Council](#north-northamptonshire-council)
 - [North Somerset Council](#north-somerset-council)
@@ -757,6 +758,18 @@ Note: Replace XXXXXXXX with UPRN.
 
 ---
 
+### North East Derbyshire District Council
+```commandline
+python collect_data.py NorthEastDerbyshireDistrictCouncil https://myselfservice.ne-derbyshire.gov.uk/service/Check_your_Bin_Day -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+---
+
 ### North East Lincolnshire Council
 ```commandline
 python collect_data.py NorthEastLincs https://www.nelincs.gov.uk/refuse-collection-schedule/?view=timeline&uprn=XXXXXXXX -s -u XXXXXXXX
@@ -797,7 +810,7 @@ Additional parameters:
 
 ---
 
-### NorthWest Leicestershire Council
+### North West Leicestershire Council
 ```commandline
 python collect_data.py NorthWestLeicestershire https://nwleics-self.achieveservice.com/en/AchieveForms/?form_uri=sandbox-publish://AF-Process-bde93819-fa47-4bba-b094-bef375dbef0c/AF-Stage-b4ac5d55-7fb7-4c40-809f-4d1856399bed/definition.json&redirectlink=/en&cancelRedirectLink=/en&noLoginPrompt=1 -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
 ```
