@@ -15,6 +15,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [BCP Council](#bcp-council)
 - [Basingstoke Council](#basingstoke-council)
 - [Bath and North East Somerset Council](#bath-and-north-east-somerset-council)
+- [Bedfordshire Council](#bedfordshire-council)
 - [Bexley Council](#bexley-council)
 - [Blackburn Council](#blackburn-council)
 - [Bolton Council](#bolton-council)
@@ -174,6 +175,17 @@ python collect_data.py BathAndNorthEastSomersetCouncil https://www.bathnes.gov.u
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
+
+---
+
+### Bedfordshire Council
+```commandline
+python collect_data.py BedfordshireCouncil https://www.centralbedfordshire.gov.uk/info/163/bins_and_waste_collections_-_check_bin_collection_day -s
+```
+Additional parameters:
+- `-s` - skip get URL
+
+Note: In order to use this parser, you must provide a valid postcode and a uprn retrieved from the councils website for your specific address
 
 ---
 
