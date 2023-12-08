@@ -180,10 +180,12 @@ Additional parameters:
 
 ### Bedfordshire Council
 ```commandline
-python collect_data.py BedfordshireCouncil https://www.centralbedfordshire.gov.uk/info/163/bins_and_waste_collections_-_check_bin_collection_day -s
+python collect_data.py BedfordshireCouncil https://www.centralbedfordshire.gov.uk/info/163/bins_and_waste_collections_-_check_bin_collection_day -s -u XXXXXXXX -p "XXXX XXX"
 ```
 Additional parameters:
 - `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
 
 Note: In order to use this parser, you must provide a valid postcode and a uprn retrieved from the councils website for your specific address
 
