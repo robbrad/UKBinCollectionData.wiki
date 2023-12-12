@@ -90,6 +90,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Salford City Council](#salford-city-council)
 - [Sevenoaks District Council](#sevenoaks-district-council)
 - [Sheffield City Council](#sheffield-city-council)
+- [Shropshire Council](#shropshire-council)
 - [Somerset Council](#somerset-council)
 - [South Ayrshire Council](#south-ayrshire-council)
 - [South Cambridgeshire Council](#south-cambridgeshire-council)
@@ -1004,6 +1005,15 @@ python collect_data.py SheffieldCityCouncil https://wasteservices.sheffield.gov.
 ```
 
 Note: Follow the instructions [here](https://wasteservices.sheffield.gov.uk/) until you get the "Your bin collection dates and services" page then copy the URL and replace the URL in the command.
+
+---
+
+### Shropshire Council
+```commandline
+python collect_data.py ShropshireCouncil https://bins.shropshire.gov.uk/property/XXXXXXXXXXX
+```
+
+Note: Follow the instructions [here](https://bins.shropshire.gov.uk/) until you get the page showing your bin collection dates then copy the URL and replace the URL in the command.
 
 ---
 
