@@ -47,6 +47,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Environment First](#environment-first)
 - [Erewash Borough Council](#erewash-borough-council)
 - [Fenland District Council](#fenland-district-council)
+- [Forest of Dean District Council](#forest-of-dean-district-council)
 - [Gateshead Council](#gateshead-council)
 - [Glasgow City Council](#glasgow-city-council)
 - [Guildford Council](#guildford-council)
@@ -533,6 +534,20 @@ python collect_data.py FenlandDistrictCouncil https://www.fenland.gov.uk/article
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
+
+---
+
+### Forest of Dean District Council
+```commandline
+python collect_data.py ForestOfDeanDistrictCouncil https://community.fdean.gov.uk/s/waste-collection-enquiry -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the full address in the house number and postcode in
 
 ---
 
