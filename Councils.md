@@ -212,11 +212,12 @@ Just pass the email you used in quotes in the UPRN parameter.
 
 ### Blackburn Council
 ```commandline
-python collect_data.py BlackburnCouncil https://www.blackburn.gov.uk -s -u XXXXXXXX
+python collect_data.py BlackburnCouncil https://www.blackburn.gov.uk -s -u XXXXXXXX -w http://HOST:PORT/
 ```
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 ---
 
