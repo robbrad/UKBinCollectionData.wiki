@@ -1033,10 +1033,10 @@ Additional parameters:
 
 ### Rushmoor Council
 ```commandline
-python collect_data.py RushmoorCouncil https://www.rushmoor.gov.uk/Umbraco/Api/BinLookUpWorkAround/Get?selectedAddress=100060545034
+python collect_data.py RushmoorCouncil https://www.rushmoor.gov.uk/Umbraco/Api/BinLookUpWorkAround/Get?selectedAddress=XXXXXXXX
 ```
 
-Note: Replace selectedAddress number in URL with your own UPRN.
+Note: Replace XXXXXXXXXX with your UPRN, which you can find using [FindMyAddress](https://www.findmyaddress.co.uk/search).
 
 ---
 
