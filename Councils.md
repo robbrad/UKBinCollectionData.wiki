@@ -479,11 +479,15 @@ Note: Pass the house name/number in the house number parameter, wrapped in doubl
 
 ### East Riding Council
 ```commandline
-python collect_data.py EastRidingCouncil https://wasterecyclingapi.eastriding.gov.uk -s -p "XXXX XXX"
+python collect_data.py EastRidingCouncil https://wasterecyclingapi.eastriding.gov.uk -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
 Additional parameters:
 - `-s` - skip get URL
 - `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Put the full address as it displays on the council website dropdown when you do the check manually
 
 ---
 
