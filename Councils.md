@@ -53,6 +53,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Glasgow City Council](#glasgow-city-council)
 - [Guildford Council](#guildford-council)
 - [Halton Borough Council](#halton-borough-council)
+- [Haringey Council](#haringey-council)
 - [Harrogate Borough Council](#harrogate-borough-council)
 - [High Peak Council](#high-peak-council)
 - [Huntingdon District Council](#huntingdon-district-council)
@@ -628,6 +629,18 @@ Additional parameters:
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Pass the House number and post code
+
+---
+
+### Haringey Council
+```commandline
+python collect_data.py HaringeyCouncil  https://wastecollections.haringey.gov.uk/property -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+Note: Pass the UPRN which can be found at https://wastecollections.haringey.gov.uk/property/{uprn}.
 
 ---
 
