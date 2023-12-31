@@ -19,6 +19,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Bexley Council](#bexley-council)
 - [Blackburn Council](#blackburn-council)
 - [Bolton Council](#bolton-council)
+- [Brighton and Hove City Council](#brighton-and-hove-city-council)
 - [Bristol City Council](#bristol-city-council)
 - [Bromley Borough Council](#bromley-borough-council)
 - [Broxtowe Borough Council](#broxtowe-borough-council)
@@ -63,6 +64,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Lisburn and Castlereagh City Council](#lisburn-and-castlereagh-city-council)
 - [Liverpool City Council](#liverpool-city-council)
 - [London Borough Hounslow](#london-borough-hounslow)
+- [London Borough Redbridge](#london-borough-redbridge)
 - [Maldon District Council](#maldon-district-council)
 - [Malvern Hills District Council](#malvern-hills-district-council)
 - [Manchester City Council](#manchester-city-council)
@@ -245,6 +247,21 @@ Note: To get the UPRN, you will need to use [FindMyAddress](https://www.findmyad
 
 ---
 
+### Brighton and Hove City Council
+```commandline
+python collect_data.py BrightonandHoveCityCouncil https://cityclean.brighton-hove.gov.uk/link/collections -s -u XXXXXXXX -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Use the full address as it appears on the drop down on the site when you search by postcode
+
+---
+
 ### Bristol City Council
 ```commandline
 python collect_data.py BristolCityCouncil https://bristolcouncil.powerappsportals.com/completedynamicformunauth/?servicetypeid=7dce896c-b3ba-ea11-a812-000d3a7f1cdc -s -u XXXXXXXX
@@ -362,10 +379,14 @@ Note: Replace XXXXXXXX with UPRN keeping "cbc" before it.
 
 ### Chelmsford City Council
 ```commandline
-python collect_data.py ChelmsfordCityCouncil https://www.chelmsford.gov.uk/myhome/XXXXXX
+python collect_data.py ChelmsfordCityCouncil https://www.chelmsford.gov.uk/myhome/ -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
+Additional parameters:
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Follow the instructions [here](https://www.chelmsford.gov.uk/myhome/) until you get the page listing your "Address", "Ward" etc then copy the URL and replace the URL in the command.
+Note: Follow the instructions [here](https://www.chelmsford.gov.uk/myhome/) until you get the page listing your "Address" then copy the entire address text and use that in the house number field.
 
 ---
 
@@ -739,6 +760,19 @@ python collect_data.py LondonBoroughHounslow https://www.hounslow.gov.uk/homepag
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
+
+---
+
+### London Borough Redbridge
+```commandline
+python collect_data.py LondonBoroughRedbridge https://my.redbridge.gov.uk/RecycleRefuse -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+```
+Additional parameters:
+- `-u` - UPRN
+- `-p` - postcode
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Follow the instructions [here](https://my.redbridge.gov.uk/RecycleRefuse) until you get the page listing your "Address" then copy the entire address text and use that in the house number field.
 
 ---
 
