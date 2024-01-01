@@ -104,6 +104,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Somerset Council](#somerset-council)
 - [South Ayrshire Council](#south-ayrshire-council)
 - [South Cambridgeshire Council](#south-cambridgeshire-council)
+- [South Gloucestershire Council](#south-gloucestershire-council)
 - [South Lanarkshire Council](#south-lanarkshire-council)
 - [South Norfolk Council](#south-norfolk-council)
 - [South Oxfordshire Council](#south-oxfordshire-council)
@@ -1201,6 +1202,16 @@ Additional parameters:
 - `-s` - skip get URL
 - `-p` - postcode
 - `-n` - house number
+
+---
+
+### South Gloucestershire Council
+```commandline
+python collect_data.py SouthGloucestershireCouncil https://beta.southglos.gov.uk/waste-and-recycling-collection-date -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
 
 ---
 
