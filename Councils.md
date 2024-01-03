@@ -120,6 +120,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Torbay Council](#torbay-council)
 - [Torridge District Council](#torridge-district-council)
 - [Vale of Glamorgan Council](#vale-of-glamorgan-council)
+- [Vale of White Horse Council](#vale-of-white-horse-council)
 - [Wakefield City Council](#wakefield-city-council)
 - [Warwick District Council](#warwick-district-council)
 - [Waverley Borough Council](#waverley-borough-council)
@@ -1365,6 +1366,15 @@ python collect_data.py ValeofGlamorganCouncil https://www.valeofglamorgan.gov.uk
 ```
 Additional parameters:
 - `-s` - skip get URL
+- `-u` - UPRN
+
+---
+
+### Vale of White Horse Council
+```commandline
+python collect_data.py ValeofWhiteHorseCouncil https://eform.whitehorsedc.gov.uk/ebase/BINZONE_DESKTOP.eb -u XXXXXXXX
+```
+Additional parameters:
 - `-u` - UPRN
 
 ---
