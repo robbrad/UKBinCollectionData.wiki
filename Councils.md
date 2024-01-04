@@ -13,6 +13,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Aylesbury Vale Council (Buckinghamshire)](#aylesbury-vale-council-(buckinghamshire))
 - [Barnsley Metropolitan Borough Council](#barnsley-metropolitan-borough-council)
 - [BCP Council](#bcp-council)
+- [Barnet Council](#barnet-council)
 - [Basingstoke Council](#basingstoke-council)
 - [Bath and North East Somerset Council](#bath-and-north-east-somerset-council)
 - [Bedfordshire Council](#bedfordshire-council)
@@ -170,6 +171,18 @@ python collect_data.py BCPCouncil https://online.bcpcouncil.gov.uk/bindaylookup/
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
+
+---
+
+### Barnet Council
+```commandline
+python collect_data.py BarnetCouncil  -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 ---
 
