@@ -176,7 +176,7 @@ Additional parameters:
 
 ### Barnet Council
 ```commandline
-python collect_data.py BarnetCouncil  -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py BarnetCouncil https://www.barnet.gov.uk/recycling-and-waste/bin-collections/find-your-bin-collection-day -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
 Additional parameters:
 - `-s` - skip get URL
