@@ -115,6 +115,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [South Tyneside Council](#south-tyneside-council)
 - [St Helens Borough Council](#st-helens-borough-council)
 - [Staffordshire Moorlands District Council](#staffordshire-moorlands-district-council)
+- [St Albans City and District Council](#st-albans-city-and-district-council)
 - [Stockport Borough Council](#stockport-borough-council)
 - [Stoke-on-Trent City Council](#stoke-on-trent-city-council)
 - [Stratford Upon Avon Council](#stratford-upon-avon-council)
@@ -1329,6 +1330,16 @@ Additional parameters:
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search)
+
+---
+
+### St Albans City and District Council
+```commandline
+python collect_data.py StAlbansCityAndDistrictCouncil https://gis.stalbans.gov.uk/NoticeBoard9/VeoliaProxy.NoticeBoard.asmx/GetServicesByUprnAndNoticeBoard -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
 
 ---
 
