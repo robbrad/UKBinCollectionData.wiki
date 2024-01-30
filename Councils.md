@@ -88,7 +88,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [North Somerset Council](#north-somerset-council)
 - [North Tyneside Council](#north-tyneside-council)
 - [North West Leicestershire Council](#north-west-leicestershire-council)
-- [NorthYorkshire](#northyorkshire)
+- [North Yorkshire Council](#northyorkshire)
 - [Northumberland Council](#northumberland-council)
 - [Nottingham City Council](#nottingham-city-council)
 - [Oldham Council](#oldham-council)
@@ -1042,7 +1042,7 @@ Additional parameters:
 
 ---
 
-### NorthYorkshire
+### North Yorkshire Council
 ```commandline
 python collect_data.py NorthYorkshire https://www.northyorks.gov.uk/bin-calendar/lookup -s -u XXXXXXXX
 ```
