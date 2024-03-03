@@ -78,6 +78,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Neath Port Talbot Council](#neath-port-talbot-council)
 - [Newark and Sherwood District Council](#newark-and-sherwood-district-council)
 - [Newcastle City Council](#newcastle-city-council)
+- [Newham Council](#newham-council)
 - [Newport City Council](#newport-city-council)
 - [North East Derbyshire District Council](#north-east-derbyshire-district-council)
 - [North East Lincolnshire Council](#north-east-lincolnshire-council)
@@ -932,6 +933,17 @@ python collect_data.py NewcastleCityCouncil https://community.newcastle.gov.uk/m
 ```
 
 Note: Replace XXXXXXXX with UPRN.
+
+---
+
+### Newham Council
+```commandline
+python collect_data.py NewhamCouncil https://bincollection.newham.gov.uk/Details/Index/XXXXXXXXXXX -s
+```
+Additional parameters:
+- `-s` - skip get URL
+
+Note: Follow the instructions [here](https://bincollection.newham.gov.uk/) until you get the "Rubbish and Recycling Collections" page then copy the URL and replace the URL in the command.
 
 ---
 
