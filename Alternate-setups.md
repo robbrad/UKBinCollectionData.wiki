@@ -1,3 +1,5 @@
+Want to use this project out of HACS? See below for other ways of setting up.
+
 # Running in a terminal
 1. Clone or download the repo
 1. Make sure you have a valid install of at least Python 3.8 (and you can run it from anywhere)
