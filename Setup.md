@@ -8,4 +8,4 @@
 1. Run the correct parser for [your council](https://github.com/robbrad/UKBinCollectionData/wiki/Councils)
 
 # Running on a Raspberry Pi
-See [here](https://github.com/robbrad/UKBinCollectionData/issues/563)
+Please see the instructions [here](https://github.com/robbrad/UKBinCollectionData/issues/563#issuecomment-1936250340).
