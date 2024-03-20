@@ -1,4 +1,4 @@
-Want to use this project out of HACS? See below for other ways of setting up.
+Want to use this project out of HACS? See below for other ways of setting up:
 
 # Running in a terminal
 1. Clone or download the repo
