@@ -10,12 +10,14 @@ For scripts that need postcodes, these should be provided in double quotes and w
 This document is still a work in progress, don't worry if your council isn't listed - it will be soon!
 
 ## Contents
+- [Adur and Worthing Councils](#adur-and-worthing-councils)
 - [Aylesbury Vale Council (Buckinghamshire)](#aylesbury-vale-council-(buckinghamshire))
 - [BCP Council](#bcp-council)
 - [Barnet Council](#barnet-council)
 - [Barnsley Metropolitan Borough Council](#barnsley-metropolitan-borough-council)
 - [Basingstoke Council](#basingstoke-council)
 - [Bath and North East Somerset Council](#bath-and-north-east-somerset-council)
+- [Bedford Borough Council](#bedford-borough-council)
 - [Bedfordshire Council](#bedfordshire-council)
 - [Bexley Council](#bexley-council)
 - [Blackburn Council](#blackburn-council)
@@ -40,6 +42,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Derbyshire Dales District Council](#derbyshire-dales-district-council)
 - [Doncaster Council](#doncaster-council)
 - [Dorset Council](#dorset-council)
+- [Dover District Council](#dover-district-council)
 - [Durham Council](#durham-council)
 - [East Cambridgeshire Council](#east-cambridgeshire-council)
 - [East Devon District Council](#east-devon-district-council)
@@ -59,8 +62,10 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Haringey Council](#haringey-council)
 - [Harrogate Borough Council](#harrogate-borough-council)
 - [High Peak Council](#high-peak-council)
+- [Hull City Council](#hull-city-council)
 - [Huntingdon District Council](#huntingdon-district-council)
 - [Kingston Upon Thames Council](#kingston-upon-thames-council)
+- [Kirklees Council](#kirklees-council)
 - [Lancaster City Council](#lancaster-city-council)
 - [Leeds City Council](#leeds-city-council)
 - [Lisburn and Castlereagh City Council](#lisburn-and-castlereagh-city-council)
@@ -70,6 +75,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Maldon District Council](#maldon-district-council)
 - [Malvern Hills District Council](#malvern-hills-district-council)
 - [Manchester City Council](#manchester-city-council)
+- [Mansfield District Council](#mansfield-district-council)
 - [Merton Council](#merton-council)
 - [Mid and East Antrim Borough Council](#mid-and-east-antrim-borough-council)
 - [Mid Sussex District Council](#mid-sussex-district-council)
@@ -100,6 +106,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Reigate and Banstead Borough Council](#reigate-and-banstead-borough-council)
 - [Rhondda Cynon Taff Council](#rhondda-cynon-taff-council)
 - [Rochdale Council](#rochdale-council)
+- [Rochford Council](#rochford-council)
 - [Rugby Borough Council](#rugby-borough-council)
 - [Rushcliffe Borough Council](#rushcliffe-borough-council)
 - [Rushmoor Council](#rushmoor-council)
@@ -107,6 +114,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Sevenoaks District Council](#sevenoaks-district-council)
 - [Sheffield City Council](#sheffield-city-council)
 - [Shropshire Council](#shropshire-council)
+- [Solihull Council](#solihull-council)
 - [Somerset Council](#somerset-council)
 - [South Ayrshire Council](#south-ayrshire-council)
 - [South Cambridgeshire Council](#south-cambridgeshire-council)
@@ -123,6 +131,8 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Stratford Upon Avon Council](#stratford-upon-avon-council)
 - [Swale Borough Council](#swale-borough-council)
 - [Tameside Metropolitan Borough Council](#tameside-metropolitan-borough-council)
+- [Tandridge District Council](#tandridge-district-council)
+- [Telford and Wrekin Co-operative Council](#telford-and-wrekin-co-operative-council)
 - [Test Valley Borough Council](#test-valley-borough-council)
 - [Tonbridge and Malling Borough Council](#tonbridge-and-malling-borough-council)
 - [Torbay Council](#torbay-council)
@@ -136,12 +146,23 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Welhat Council](#welhat-council)
 - [West Lindsey District Council](#west-lindsey-district-council)
 - [West Lothian Council](#west-lothian-council)
+- [West Northamptonshire Council](#west-northamptonshire-council)
 - [West Suffolk Council](#west-suffolk-council)
 - [Wigan Borough Council](#wigan-borough-council)
 - [Wiltshire Council](#wiltshire-council)
 - [Windsor and Maidenhead Council](#windsor-and-maidenhead-council)
 - [Woking Borough Council/Joint Waste Solutions](#woking-borough-council/joint-waste-solutions)
+- [Wyre Council](#wyre-council)
 - [York Council](#york-council)
+
+---
+
+### Adur and Worthing Councils
+```commandline
+python collect_data.py AdurAndWorthingCouncils https://www.adur-worthing.gov.uk/bin-day/?brlu-selected-address=XXXXXXXX
+```
+
+Note: Replace XXXXXXXX with UPRN. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
@@ -153,7 +174,7 @@ Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
 
-Note: To get the UPRN, you will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN. Returns all published collections in the past, present, future.
+Note: To get the UPRN, please use [FindMyAddress](https://www.findmyaddress.co.uk/search). Returns all published collections in the past, present, future.
 
 ---
 
@@ -205,6 +226,16 @@ Additional parameters:
 ### Bath and North East Somerset Council
 ```commandline
 python collect_data.py BathAndNorthEastSomersetCouncil https://www.bathnes.gov.uk/webforms/waste/collectionday/ -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+---
+
+### Bedford Borough Council
+```commandline
+python collect_data.py BedfordBoroughCouncil https://www.bedford.gov.uk/bins-and-recycling/household-bins-and-recycling/check-your-bin-day -s -u XXXXXXXX
 ```
 Additional parameters:
 - `-s` - skip get URL
@@ -504,6 +535,15 @@ Note: Replace XXXXXXXX with UPRN.
 
 ---
 
+### Dover District Council
+```commandline
+python collect_data.py DoverDistrictCouncil https://collections.dover.gov.uk/property/XXXXXXXXXXX
+```
+
+Note: Replace XXXXXXXXXXXX with your UPRN. To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search).
+
+---
+
 ### Durham Council
 ```commandline
 python collect_data.py DurhamCouncil https://www.durham.gov.uk/bincollections?uprn= -s -u XXXXXXXX
@@ -731,6 +771,16 @@ Note: Pass the name of the street with the house number parameter, wrapped in do
 
 ---
 
+### Hull City Council
+```commandline
+python collect_data.py HullCityCouncil https://www.hull.gov.uk/bins-and-recycling/bin-collections/bin-collection-day-checker -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+---
+
 ### Huntingdon District Council
 ```commandline
 python collect_data.py HuntingdonDistrictCouncil https://www.huntingdonshire.gov.uk/refuse-calendar/XXXXXXXX
@@ -746,6 +796,19 @@ python collect_data.py KingstonUponThamesCouncil https://waste-services.kingston
 ```
 
 Note: Follow the instructions [here](https://waste-services.kingston.gov.uk/waste) until the "Your bin days" page then copy the URL and replace the URL in the command.
+
+---
+
+### Kirklees Council
+```commandline
+python collect_data.py KirkleesCouncil https://www.kirklees.gov.uk/beta/your-property-bins-recycling/your-bins -s -u XXXXXXXX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Find your UPRN at https://www.kirklees.gov.uk/beta/your-property-bins-recycling/your-bins/ . Fill in the form and find the link to the calendar. In that link there is a UPRN parameter.
 
 ---
 
@@ -839,6 +902,16 @@ Additional parameters:
 ### Manchester City Council
 ```commandline
 python collect_data.py ManchesterCityCouncil https://www.manchester.gov.uk/bincollections -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+---
+
+### Mansfield District Council
+```commandline
+python collect_data.py MansfieldDistrictCouncil https://www.mansfield.gov.uk/xfp/form/1327 -s -u XXXXXXXX
 ```
 Additional parameters:
 - `-s` - skip get URL
@@ -1178,6 +1251,15 @@ Additional parameters:
 
 ---
 
+### Rochford Council
+```commandline
+python collect_data.py RochfordCouncil https://www.rochford.gov.uk/online-bin-collections-calendar
+```
+
+Note: No extra parameters are required. Dates presented should be read as 'week commencing'.
+
+---
+
 ### Rugby Borough Council
 ```commandline
 python collect_data.py RugbyBoroughCouncil https://www.rugby.gov.uk/check-your-next-bin-day -s -u XXXXXXXX -p "XXXX XXX"
@@ -1249,6 +1331,15 @@ python collect_data.py ShropshireCouncil https://bins.shropshire.gov.uk/property
 ```
 
 Note: Follow the instructions [here](https://bins.shropshire.gov.uk/) until you get the page showing your bin collection dates then copy the URL and replace the URL in the command.
+
+---
+
+### Solihull Council
+```commandline
+python collect_data.py SolihullCouncil https://digital.solihull.gov.uk/BinCollectionCalendar/Calendar.aspx?UPRN=XXXXXXXX
+```
+
+Note: Replace XXXXXXXX with UPRN. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
@@ -1418,6 +1509,26 @@ Additional parameters:
 
 ---
 
+### Tandridge District Council
+```commandline
+python collect_data.py TandridgeDistrictCouncil https://tdcws01.tandridge.gov.uk/TDCWebAppsPublic/tfaBranded/408?utm_source=pressrelease&utm_medium=smposts&utm_campaign=check_my_bin_day -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+---
+
+### Telford and Wrekin Co-operative Council
+```commandline
+python collect_data.py TelfordAndWrekinCouncil https://dac.telford.gov.uk/bindayfinder/ -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+---
+
 ### Test Valley Borough Council
 ```commandline
 python collect_data.py TestValleyBoroughCouncil https://testvalley.gov.uk/wasteandrecycling/when-are-my-bins-collected -s -u XXXXXXXX -p "XXXX XXX"
@@ -1563,6 +1674,16 @@ Note: Pass the house name/number in the house number parameter, wrapped in doubl
 
 ---
 
+### West Northamptonshire Council
+```commandline
+python collect_data.py WestNorthamptonshireCouncil https://www.northampton.gov.uk/info/200084/bins-waste-and-recycling/1602/check-your-collection-day -s -p "XXXX XXX"
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+
+---
+
 ### West Suffolk Council
 ```commandline
 python collect_data.py WestSuffolkCouncil https://westsuffolk-self.achieveservice.com/service/WSS_EX_Inf_Bin_Collection_Postcode_Lookup -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
@@ -1620,6 +1741,21 @@ Additional parameters:
 - `-n` - house number
 
 Note: Works with all collection areas that use Joint Waste Solutions. Just use the correct URL.
+
+---
+
+### Wyre Council
+```commandline
+python collect_data.py WyreCouncil https://www.wyre.gov.uk/bins-rubbish-recycling -s -u XXXXXXXX -p "XXXX XXX"
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+
+Note: To get the UPRN, you will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search).
+
+Postcode should be put in double quotes with a space in the middle.
 
 ---
 
