@@ -124,12 +124,13 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [South Norfolk Council](#south-norfolk-council)
 - [South Oxfordshire Council](#south-oxfordshire-council)
 - [South Tyneside Council](#south-tyneside-council)
-- [St Albans City and District Council](#st-albans-city-and-district-council)
 - [St Helens Borough Council](#st-helens-borough-council)
 - [Staffordshire Moorlands District Council](#staffordshire-moorlands-district-council)
+- [St Albans City and District Council](#st-albans-city-and-district-council)
 - [Stockport Borough Council](#stockport-borough-council)
 - [Stoke-on-Trent City Council](#stoke-on-trent-city-council)
 - [Stratford Upon Avon Council](#stratford-upon-avon-council)
+- [Sunderland City Council](#sunderland-city-council)
 - [Swale Borough Council](#swale-borough-council)
 - [Tameside Metropolitan Borough Council](#tameside-metropolitan-borough-council)
 - [Tandridge District Council](#tandridge-district-council)
@@ -155,7 +156,6 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Woking Borough Council/Joint Waste Solutions](#woking-borough-council/joint-waste-solutions)
 - [Wyre Council](#wyre-council)
 - [York Council](#york-council)
-- [test_council](#test_council)
 
 ---
 
@@ -1439,16 +1439,6 @@ Additional parameters:
 
 ---
 
-### St Albans City and District Council
-```commandline
-python collect_data.py StAlbansCityAndDistrictCouncil https://gis.stalbans.gov.uk/NoticeBoard9/VeoliaProxy.NoticeBoard.asmx/GetServicesByUprnAndNoticeBoard -s -u XXXXXXXX
-```
-Additional parameters:
-- `-s` - skip get URL
-- `-u` - UPRN
-
----
-
 ### St Helens Borough Council
 ```commandline
 python collect_data.py StHelensBC https://www.sthelens.gov.uk/ -s -u XXXXXXXX
@@ -1470,6 +1460,16 @@ Additional parameters:
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search)
+
+---
+
+### St Albans City and District Council
+```commandline
+python collect_data.py StAlbansCityAndDistrictCouncil https://gis.stalbans.gov.uk/NoticeBoard9/VeoliaProxy.NoticeBoard.asmx/GetServicesByUprnAndNoticeBoard -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
 
 ---
 
@@ -1498,6 +1498,20 @@ python collect_data.py StratfordUponAvonCouncil https://www.stratford.gov.uk/was
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
+
+---
+
+### Sunderland City Council
+```commandline
+python collect_data.py SunderlandCityCouncil https://webapps.sunderland.gov.uk/WEBAPPS/WSS/Sunderland_Portal/Forms/bindaychecker.aspx -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: The postcode should be wrapped in double quotes and with a space in the middle. The house number doesn't need quotes.
 
 ---
 
@@ -1779,15 +1793,3 @@ python collect_data.py YorkCouncil https://waste-api.york.gov.uk/api/Collections
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
-
----
-
-### test_council
-```commandline
-python collect_data.py test_council TEST_URL -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
-```
-Additional parameters:
-- `-s` - skip get URL
-- `-u` - UPRN
-- `-p` - postcode
-- `-w` - remote Selenium web driver URL (required for Home Assistant)
