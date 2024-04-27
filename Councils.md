@@ -68,6 +68,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Huntingdon District Council](#huntingdon-district-council)
 - [Kingston Upon Thames Council](#kingston-upon-thames-council)
 - [Kirklees Council](#kirklees-council)
+- [Knowsley Metropolitan Borough Council](#knowsley-metropolitan-borough-council)
 - [Lancaster City Council](#lancaster-city-council)
 - [Leeds City Council](#leeds-city-council)
 - [Lisburn and Castlereagh City Council](#lisburn-and-castlereagh-city-council)
@@ -835,6 +836,20 @@ Additional parameters:
 - `-p` - postcode
 - `-n` - house number
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+---
+
+### Knowsley Metropolitan Borough Council
+```commandline
+python collect_data.py KnowsleyMBCouncil https://knowsleytransaction.mendixcloud.com/link/youarebeingredirected?target=bincollectioninformation -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the postcode in the postcode parameter, wrapped in double quotes and with a space.
 
 ---
 
