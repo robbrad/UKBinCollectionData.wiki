@@ -148,6 +148,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Waverley Borough Council](#waverley-borough-council)
 - [Wealden District Council](#wealden-district-council)
 - [Welhat Council](#welhat-council)
+- [West Berkshire Council](#west-berkshire-council)
 - [West Lindsey District Council](#west-lindsey-district-council)
 - [West Lothian Council](#west-lothian-council)
 - [West Northamptonshire Council](#west-northamptonshire-council)
@@ -1699,6 +1700,20 @@ Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
 - `-p` - postcode
+
+---
+
+### West Berkshire Council
+```commandline
+python collect_data.py WestBerkshireCouncil https://www.westberks.gov.uk/binday -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the house name/number in the house number parameter, wrapped in double quotes and the postcode in the postcode parameter
 
 ---
 
