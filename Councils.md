@@ -36,6 +36,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Charnwood Borough Council](#charnwood-borough-council)
 - [Chelmsford City Council](#chelmsford-city-council)
 - [Cheshire East Council](#cheshire-east-council)
+- [Cheshire West and Chester Council](#cheshire-west-and-chester-council)
 - [Chorley Council](#chorley-council)
 - [Conwy County Borough Council](#conwy-county-borough-council)
 - [Crawley Borough Council](#crawley-borough-council)
@@ -465,6 +466,18 @@ python collect_data.py CheshireEastCouncil https://online.cheshireeast.gov.uk/My
 
 Note: Both the UPRN and a one-line address are passed in the URL, which needs to be wrapped in double quotes. The one-line address is made up of the house number, street name and postcode.
 Use the form [here](https://online.cheshireeast.gov.uk/mycollectionday/) to find them, then take the first line and post code and replace all spaces with `%20`.
+
+---
+
+### Cheshire West and Chester Council
+```commandline
+python collect_data.py CheshireWestAndChesterCouncil https://www.cheshirewestandchester.gov.uk/residents/waste-and-recycling/your-bin-collection/collection-day -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 ---
 
