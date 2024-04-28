@@ -108,6 +108,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Preston City Council](#preston-city-council)
 - [Reading Borough Council](#reading-borough-council)
 - [Reigate and Banstead Borough Council](#reigate-and-banstead-borough-council)
+- [Renfrewshire Council](#renfrewshire-council)
 - [Rhondda Cynon Taff Council](#rhondda-cynon-taff-council)
 - [Rochdale Council](#rochdale-council)
 - [Rochford Council](#rochford-council)
@@ -127,9 +128,9 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [South Norfolk Council](#south-norfolk-council)
 - [South Oxfordshire Council](#south-oxfordshire-council)
 - [South Tyneside Council](#south-tyneside-council)
+- [St Albans City and District Council](#st-albans-city-and-district-council)
 - [St Helens Borough Council](#st-helens-borough-council)
 - [Staffordshire Moorlands District Council](#staffordshire-moorlands-district-council)
-- [St Albans City and District Council](#st-albans-city-and-district-council)
 - [Stockport Borough Council](#stockport-borough-council)
 - [Stoke-on-Trent City Council](#stoke-on-trent-city-council)
 - [Stratford Upon Avon Council](#stratford-upon-avon-council)
@@ -1283,6 +1284,20 @@ Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.
 
 ---
 
+### Renfrewshire Council
+```commandline
+python collect_data.py RenfrewshireCouncil https://www.renfrewshire.gov.uk/article/2320/Check-your-bin-collection-day -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the house name/number in the house number parameter, wrapped in double quotes
+
+---
+
 ### Rhondda Cynon Taff Council
 ```commandline
 python collect_data.py RhonddaCynonTaffCouncil https://www.rctcbc.gov.uk/EN/Resident/RecyclingandWaste/RecyclingandWasteCollectionDays.aspx -s -u XXXXXXXX
@@ -1481,6 +1496,16 @@ Additional parameters:
 
 ---
 
+### St Albans City and District Council
+```commandline
+python collect_data.py StAlbansCityAndDistrictCouncil https://gis.stalbans.gov.uk/NoticeBoard9/VeoliaProxy.NoticeBoard.asmx/GetServicesByUprnAndNoticeBoard -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+---
+
 ### St Helens Borough Council
 ```commandline
 python collect_data.py StHelensBC https://www.sthelens.gov.uk/ -s -u XXXXXXXX
@@ -1502,16 +1527,6 @@ Additional parameters:
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search)
-
----
-
-### St Albans City and District Council
-```commandline
-python collect_data.py StAlbansCityAndDistrictCouncil https://gis.stalbans.gov.uk/NoticeBoard9/VeoliaProxy.NoticeBoard.asmx/GetServicesByUprnAndNoticeBoard -s -u XXXXXXXX
-```
-Additional parameters:
-- `-s` - skip get URL
-- `-u` - UPRN
 
 ---
 
