@@ -21,6 +21,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Bedford Borough Council](#bedford-borough-council)
 - [Bedfordshire Council](#bedfordshire-council)
 - [Bexley Council](#bexley-council)
+- [Birmingham City Council](#birmingham-city-council)
 - [Blackburn Council](#blackburn-council)
 - [Bolton Council](#bolton-council)
 - [Bradford MDC](#bradford-mdc)
@@ -291,6 +292,16 @@ Complete the setup by entering your email and setting your address with postcode
 Once you can see the calendar, you _should_ be good to run the parser.
 Just pass the email you used in quotes in the UPRN parameter.
 
+
+---
+
+### Birmingham City Council
+```commandline
+python collect_data.py BirminghamCityCouncil https://www.birmingham.gov.uk/xfp/form/619 -u XXXXXXXX -p "XXXX XXX"
+```
+Additional parameters:
+- `-u` - UPRN
+- `-p` - postcode
 
 ---
 
@@ -1722,10 +1733,9 @@ Additional parameters:
 
 ### Welhat Council
 ```commandline
-python collect_data.py WelhatCouncil https://www.welhat.gov.uk/xfp/form/214 -s -u XXXXXXXX -p "XXXX XXX"
+python collect_data.py WelhatCouncil https://www.welhat.gov.uk/xfp/form/214 -u XXXXXXXX -p "XXXX XXX"
 ```
 Additional parameters:
-- `-s` - skip get URL
 - `-u` - UPRN
 - `-p` - postcode
 
