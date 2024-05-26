@@ -57,6 +57,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Eastleigh Borough Council](#eastleigh-borough-council)
 - [Environment First](#environment-first)
 - [Erewash Borough Council](#erewash-borough-council)
+- [Fareham Borough Council](#fareham-borough-council)
 - [Fenland District Council](#fenland-district-council)
 - [Forest of Dean District Council](#forest-of-dean-district-council)
 - [Gateshead Council](#gateshead-council)
@@ -708,6 +709,16 @@ python collect_data.py ErewashBoroughCouncil https://map.erewash.gov.uk/ishareli
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
+
+---
+
+### Fareham Borough Council
+```commandline
+python collect_data.py FarehamBoroughCouncil https://www.fareham.gov.uk/internetlookups/search_data.aspx?type=JSON&list=DomesticBinCollections&Road=&Postcode=PO14%204NR -s -p "XXXX XXX"
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
 
 ---
 
