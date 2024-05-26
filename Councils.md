@@ -24,6 +24,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Birmingham City Council](#birmingham-city-council)
 - [Blackburn Council](#blackburn-council)
 - [Bolton Council](#bolton-council)
+- [Bracknell Forest Council](#bracknell-forest-council)
 - [Bradford MDC](#bradford-mdc)
 - [Brighton and Hove City Council](#brighton-and-hove-city-council)
 - [Bristol City Council](#bristol-city-council)
@@ -327,6 +328,16 @@ Additional parameters:
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: To get the UPRN, you will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search). Previously required single field that was UPRN and full address, now requires UPRN and postcode as separate fields.
+
+---
+
+### Bracknell Forest Council
+```commandline
+python collect_data.py BracknellForestCouncil https://selfservice.mybfc.bracknell-forest.gov.uk/w/webpage/waste-collection-days -s -p "XXXX XXX"
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
 
 ---
 
