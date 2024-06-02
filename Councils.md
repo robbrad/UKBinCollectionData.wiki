@@ -93,6 +93,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Milton Keynes City Council](#milton-keynes-city-council)
 - [Mole Valley District Council](#mole-valley-district-council)
 - [Neath Port Talbot Council](#neath-port-talbot-council)
+- [New Forest Council](#new-forest-council)
 - [Newark and Sherwood District Council](#newark-and-sherwood-district-council)
 - [Newcastle City Council](#newcastle-city-council)
 - [Newham Council](#newham-council)
@@ -138,6 +139,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [South Tyneside Council](#south-tyneside-council)
 - [St Albans City and District Council](#st-albans-city-and-district-council)
 - [St Helens Borough Council](#st-helens-borough-council)
+- [StaffordBoroughCouncil](#staffordboroughcouncil)
 - [Staffordshire Moorlands District Council](#staffordshire-moorlands-district-council)
 - [Stockport Borough Council](#stockport-borough-council)
 - [Stoke-on-Trent City Council](#stoke-on-trent-city-council)
@@ -145,14 +147,17 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Stroud District Council](#stroud-district-council)
 - [Sunderland City Council](#sunderland-city-council)
 - [Swale Borough Council](#swale-borough-council)
+- [SwanseaCouncil](#swanseacouncil)
 - [Tameside Metropolitan Borough Council](#tameside-metropolitan-borough-council)
 - [Tandridge District Council](#tandridge-district-council)
 - [Telford and Wrekin Co-operative Council](#telford-and-wrekin-co-operative-council)
 - [Tendring District Council](#tendring-district-council)
 - [Test Valley Borough Council](#test-valley-borough-council)
+- [Three Rivers District Council](#three-rivers-district-council)
 - [Tonbridge and Malling Borough Council](#tonbridge-and-malling-borough-council)
 - [Torbay Council](#torbay-council)
 - [Torridge District Council](#torridge-district-council)
+- [UttlesfordDistrictCouncil](#uttlesforddistrictcouncil)
 - [Vale of Glamorgan Council](#vale-of-glamorgan-council)
 - [Vale of White Horse Council](#vale-of-white-horse-council)
 - [Wakefield City Council](#wakefield-city-council)
@@ -1135,6 +1140,18 @@ Additional parameters:
 
 ---
 
+### New Forest Council
+```commandline
+python collect_data.py NewForestCouncil https://forms.newforest.gov.uk/id/FIND_MY_COLLECTION -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+---
+
 ### Newark and Sherwood District Council
 ```commandline
 python collect_data.py NewarkAndSherwoodDC http://app.newark-sherwooddc.gov.uk/bincollection/calendar?pid=XXXXXXXX
@@ -1615,6 +1632,17 @@ Additional parameters:
 
 ---
 
+### StaffordBoroughCouncil
+```commandline
+python collect_data.py StaffordBoroughCouncil https://www.staffordbc.gov.uk/address/100032203010 -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: The URL needs to be https://www.staffordbc.gov.uk/address/<Your_UPRN>
+
+---
+
 ### Staffordshire Moorlands District Council
 ```commandline
 python collect_data.py StaffordshireMoorlandsDistrictCouncil https://www.staffsmoorlands.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
@@ -1694,6 +1722,17 @@ Additional parameters:
 
 ---
 
+### SwanseaCouncil
+```commandline
+python collect_data.py SwanseaCouncil https://www1.swansea.gov.uk/recyclingsearch/ -s -u XXXXXXXX -p "XXXX XXX"
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+
+---
+
 ### Tameside Metropolitan Borough Council
 ```commandline
 python collect_data.py TamesideMBCouncil http://lite.tameside.gov.uk/BinCollections/CollectionService.svc/GetBinCollection -s -u XXXXXXXX
@@ -1747,6 +1786,18 @@ Additional parameters:
 
 ---
 
+### Three Rivers District Council
+```commandline
+python collect_data.py ThreeRiversDistrictCouncil https://my.threerivers.gov.uk/en/AchieveForms/?mode=fill&consentMessage=yes&form_uri=sandbox-publish://AF-Process-52df96e3-992a-4b39-bba3-06cfaabcb42b/AF-Stage-01ee28aa-1584-442c-8d1f-119b6e27114a/definition.json&process=1&process_uri=sandbox-processes://AF-Process-52df96e3-992a-4b39-bba3-06cfaabcb42b&process_id=AF-Process-52df96e3-992a-4b39-bba3-06cfaabcb42b&noLoginPrompt=1 -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+---
+
 ### Tonbridge and Malling Borough Council
 ```commandline
 python collect_data.py TonbridgeAndMallingBC https://www.tmbc.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX"
@@ -1775,6 +1826,19 @@ python collect_data.py TorridgeDistrictCouncil https://collections-torridge.azur
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
+
+---
+
+### UttlesfordDistrictCouncil
+```commandline
+python collect_data.py UttlesfordDistrictCouncil https://bins.uttlesford.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 ---
 
