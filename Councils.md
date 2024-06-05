@@ -175,6 +175,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Wiltshire Council](#wiltshire-council)
 - [Windsor and Maidenhead Council](#windsor-and-maidenhead-council)
 - [Woking Borough Council/Joint Waste Solutions](#woking-borough-council/joint-waste-solutions)
+- [WychavonDistrictCouncil](#wychavondistrictcouncil)
 - [Wyre Council](#wyre-council)
 - [York Council](#york-council)
 
@@ -2037,6 +2038,18 @@ Additional parameters:
 - `-n` - house number
 
 Note: Works with all collection areas that use Joint Waste Solutions. Just use the correct URL.
+
+---
+
+### WychavonDistrictCouncil
+```commandline
+python collect_data.py WychavonDistrictCouncil https://selfservice.wychavon.gov.uk/wdcroundlookup/wdc_search.jsp -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 ---
 
