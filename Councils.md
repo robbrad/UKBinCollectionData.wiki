@@ -634,10 +634,11 @@ Additional parameters:
 
 ### Dorset Council
 ```commandline
-python collect_data.py DorsetCouncil https://gi.dorsetcouncil.gov.uk/mapping/mylocal/viewresults/XXXXXXXX
+python collect_data.py DorsetCouncil https://www.dorsetcouncil.gov.uk/ -s -u XXXXXXXX
 ```
-
-Note: Replace XXXXXXXX with UPRN.
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
 
 ---
 
