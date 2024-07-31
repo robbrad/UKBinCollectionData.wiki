@@ -43,6 +43,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [ChichesterDistrictCouncil](#chichesterdistrictcouncil)
 - [Chorley Council](#chorley-council)
 - [Conwy County Borough Council](#conwy-county-borough-council)
+- [Cornwall Council](#cornwall-council)
 - [Crawley Borough Council](#crawley-borough-council)
 - [Croydon Council](#croydon-council)
 - [DartfordBoroughCouncil](#dartfordboroughcouncil)
@@ -572,6 +573,18 @@ Additional parameters:
 - `-p` - postcode
 
 Note: Conwy County Borough Council is a straight up uprn in the url eg &uprn=XXXXXXXXXXXXX .
+
+---
+
+### Cornwall Council
+```commandline
+python collect_data.py CornwallCouncil https://www.cornwall.gov.uk/my-area/ -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+Note: Use https://uprn.uk/ to find your UPRN.
 
 ---
 
