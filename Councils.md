@@ -20,6 +20,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Bath and North East Somerset Council](#bath-and-north-east-somerset-council)
 - [Bedford Borough Council](#bedford-borough-council)
 - [Bedfordshire Council](#bedfordshire-council)
+- [BelfastCityCouncil](#belfastcitycouncil)
 - [Bexley Council](#bexley-council)
 - [Birmingham City Council](#birmingham-city-council)
 - [Blackburn Council](#blackburn-council)
@@ -291,6 +292,17 @@ Additional parameters:
 - `-p` - postcode
 
 Note: In order to use this parser, you must provide a valid postcode and a uprn retrieved from the councils website for your specific address
+
+---
+
+### BelfastCityCouncil
+```commandline
+python collect_data.py BelfastCityCouncil https://online.belfastcity.gov.uk/find-bin-collection-day/Default.aspx -s -u XXXXXXXX -p "XXXX XXX"
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
 
 ---
 
