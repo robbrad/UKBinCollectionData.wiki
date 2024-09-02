@@ -861,7 +861,7 @@ Note: Use [this site](https://www.gbcbincalendars.co.uk/) to find the collection
 
 ### Glasgow City Council
 ```commandline
-python collect_data.py GlasgowCityCouncil https://www.glasgow.gov.uk/forms/refuseandrecyclingcalendar/PrintCalendar.aspx?UPRN=XXXXXXXX
+python collect_data.py GlasgowCityCouncil https://onlineservices.glasgow.gov.uk/forms/RefuseAndRecyclingWebApplication/CollectionsCalendar.aspx?UPRN=XXXXXXXX
 ```
 
 Note: Replace XXXXXXXX with UPRN.
