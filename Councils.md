@@ -123,6 +123,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Rhondda Cynon Taff Council](#rhondda-cynon-taff-council)
 - [Rochdale Council](#rochdale-council)
 - [Rochford Council](#rochford-council)
+- [RotherhamCouncil](#rotherhamcouncil)
 - [Rugby Borough Council](#rugby-borough-council)
 - [Rushcliffe Borough Council](#rushcliffe-borough-council)
 - [Rushmoor Council](#rushmoor-council)
@@ -1472,6 +1473,15 @@ python collect_data.py RochfordCouncil https://www.rochford.gov.uk/online-bin-co
 ```
 
 Note: No extra parameters are required. Dates presented should be read as 'week commencing'.
+
+---
+
+### RotherhamCouncil
+```commandline
+python collect_data.py RotherhamCouncil https://www.rotherham.gov.uk/bin-collections\?address\=100050866000\&submit\=Submit -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
 
 ---
 
