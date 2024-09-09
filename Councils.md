@@ -69,6 +69,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Gateshead Council](#gateshead-council)
 - [Gedling Borough Council](#gedling-borough-council)
 - [Glasgow City Council](#glasgow-city-council)
+- [Gloucester City Council](#gloucester-city-council)
 - [Guildford Council](#guildford-council)
 - [Halton Borough Council](#halton-borough-council)
 - [Haringey Council](#haringey-council)
@@ -866,6 +867,18 @@ python collect_data.py GlasgowCityCouncil https://onlineservices.glasgow.gov.uk/
 ```
 
 Note: Replace XXXXXXXX with UPRN.
+
+---
+
+### Gloucester City Council
+```commandline
+python collect_data.py GloucesterCityCouncil https://gloucester-self.achieveservice.com/service/Bins___Check_your_bin_day -s -u XXXXXXXX -p "XXXX XXX" -n XX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+- `-n` - house number
 
 ---
 
