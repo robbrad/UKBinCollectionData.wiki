@@ -78,6 +78,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [HounslowCouncil](#hounslowcouncil)
 - [Hull City Council](#hull-city-council)
 - [Huntingdon District Council](#huntingdon-district-council)
+- [Islington Council](#islington-council)
 - [Kingston Upon Thames Council](#kingston-upon-thames-council)
 - [Kirklees Council](#kirklees-council)
 - [Knowsley Metropolitan Borough Council](#knowsley-metropolitan-borough-council)
@@ -976,6 +977,17 @@ Additional parameters:
 ```commandline
 python collect_data.py HuntingdonDistrictCouncil https://www.huntingdonshire.gov.uk/refuse-calendar/XXXXXXXX
 ```
+
+Note: Replace XXXXXXXX with UPRN.
+
+---
+
+### Islington Council
+```commandline
+python collect_data.py IslingtonCouncil https://www.islington.gov.uk/your-area?Postcode=unused&Uprn=XXXXXXXX -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
 
 Note: Replace XXXXXXXX with UPRN.
 
