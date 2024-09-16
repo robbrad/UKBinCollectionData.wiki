@@ -53,6 +53,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Dorset Council](#dorset-council)
 - [Dover District Council](#dover-district-council)
 - [Durham Council](#durham-council)
+- [Ealing Council](#ealing-council)
 - [East Cambridgeshire Council](#east-cambridgeshire-council)
 - [East Devon District Council](#east-devon-district-council)
 - [East Lindsey District Council](#east-lindsey-district-council)
@@ -683,6 +684,16 @@ Note: Replace XXXXXXXXXXXX with your UPRN. To get the UPRN, you can use [FindMyA
 ### Durham Council
 ```commandline
 python collect_data.py DurhamCouncil https://www.durham.gov.uk/bincollections?uprn= -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+---
+
+### Ealing Council
+```commandline
+python collect_data.py EalingCouncil https://www.ealing.gov.uk/site/custom_scripts/WasteCollectionWS/home/FindCollection -s -u XXXXXXXX
 ```
 Additional parameters:
 - `-s` - skip get URL
