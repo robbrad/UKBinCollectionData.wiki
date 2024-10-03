@@ -57,6 +57,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [East Cambridgeshire Council](#east-cambridgeshire-council)
 - [East Devon District Council](#east-devon-district-council)
 - [East Lindsey District Council](#east-lindsey-district-council)
+- [East Renfrewshire Council](#east-renfrewshire-council)
 - [East Riding Council](#east-riding-council)
 - [East Suffolk Council](#east-suffolk-council)
 - [Eastleigh Borough Council](#eastleigh-borough-council)
@@ -723,6 +724,20 @@ Note: Replace XXXXXXXX with UPRN.
 ### East Lindsey District Council
 ```commandline
 python collect_data.py EastLindseyDistrictCouncil https://www.e-lindsey.gov.uk/ -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the house name/number in the house number parameter, wrapped in double quotes
+
+---
+
+### East Renfrewshire Council
+```commandline
+python collect_data.py EastRenfrewshireCouncil https://eastrenfrewshire.gov.uk/ -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
 Additional parameters:
 - `-s` - skip get URL
