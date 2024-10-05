@@ -2121,12 +2121,12 @@ Additional parameters:
 
 ### Windsor and Maidenhead Council
 ```commandline
-python collect_data.py WindsorAndMaidenheadCouncil https://my.rbwm.gov.uk/special/find-your-collection-dates -s -p "XXXX XXX" -n XX
+python collect_data.py WindsorAndMaidenheadCouncil https://forms.rbwm.gov.uk/bincollections?uprn= -s -u XXXXXXXX -w http://HOST:PORT/
 ```
 Additional parameters:
 - `-s` - skip get URL
-- `-p` - postcode
-- `-n` - house number
+- `-u` - UPRN
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 ---
 
