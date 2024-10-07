@@ -368,11 +368,12 @@ Note: To get the UPRN, you will need to use [FindMyAddress](https://www.findmyad
 
 ### Bracknell Forest Council
 ```commandline
-python collect_data.py BracknellForestCouncil https://selfservice.mybfc.bracknell-forest.gov.uk/w/webpage/waste-collection-days -s -p "XXXX XXX"
+python collect_data.py BracknellForestCouncil https://selfservice.mybfc.bracknell-forest.gov.uk/w/webpage/waste-collection-days -s -p "XXXX XXX" -n XX
 ```
 Additional parameters:
 - `-s` - skip get URL
 - `-p` - postcode
+- `-n` - house number
 
 ---
 
