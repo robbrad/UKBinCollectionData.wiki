@@ -43,6 +43,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Cheshire West and Chester Council](#cheshire-west-and-chester-council)
 - [ChichesterDistrictCouncil](#chichesterdistrictcouncil)
 - [Chorley Council](#chorley-council)
+- [Colchester City Council](#colchester-city-council)
 - [Conwy County Borough Council](#conwy-county-borough-council)
 - [Cornwall Council](#cornwall-council)
 - [Crawley Borough Council](#crawley-borough-council)
@@ -579,6 +580,20 @@ Additional parameters:
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Chorley needs to be passed both a Postcode & UPRN in the format of UPRNXXXXXX to work. Find this on [FindMyAddress](https://www.findmyaddress.co.uk/search)
+
+---
+
+### Colchester City Council
+```commandline
+python collect_data.py ColchesterCityCouncil https://www.colchester.gov.uk/your-recycling-calendar -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the house name/number in the house number parameter, wrapped in double quotes
 
 ---
 
