@@ -16,6 +16,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [BCP Council](#bcp-council)
 - [Barnet Council](#barnet-council)
 - [Barnsley Metropolitan Borough Council](#barnsley-metropolitan-borough-council)
+- [Basildon Council](#basildon-council)
 - [Basingstoke Council](#basingstoke-council)
 - [Bath and North East Somerset Council](#bath-and-north-east-somerset-council)
 - [Bedford Borough Council](#bedford-borough-council)
@@ -255,6 +256,16 @@ Additional parameters:
 - `-p` - postcode
 
 Note: To get the UPRN, you will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search).
+
+---
+
+### Basildon Council
+```commandline
+python collect_data.py BasildonCouncil https://basildonportal.azurewebsites.net/api/getPropertyRefuseInformation -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
 
 ---
 
