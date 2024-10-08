@@ -186,6 +186,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Winchester City Council](#winchester-city-council)
 - [Windsor and Maidenhead Council](#windsor-and-maidenhead-council)
 - [Woking Borough Council/Joint Waste Solutions](#woking-borough-council/joint-waste-solutions)
+- [Wokingham Borough Council](#wokingham-borough-council)
 - [WychavonDistrictCouncil](#wychavondistrictcouncil)
 - [Wyre Council](#wyre-council)
 - [York Council](#york-council)
@@ -2182,6 +2183,17 @@ Additional parameters:
 - `-n` - house number
 
 Note: Works with all collection areas that use Joint Waste Solutions. Just use the correct URL.
+
+---
+
+### Wokingham Borough Council
+```commandline
+python collect_data.py WokinghamBoroughCouncil https://www.wokingham.gov.uk/rubbish-and-recycling/waste-collection/find-your-bin-collection-day -s -p "XXXX XXX" -n XX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
 
 ---
 
