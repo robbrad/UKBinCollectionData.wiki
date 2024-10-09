@@ -91,6 +91,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Leeds City Council](#leeds-city-council)
 - [Lisburn and Castlereagh City Council](#lisburn-and-castlereagh-city-council)
 - [Liverpool City Council](#liverpool-city-council)
+- [London Borough Ealing](#london-borough-ealing)
 - [London Borough Hounslow](#london-borough-hounslow)
 - [London Borough Lambeth](#london-borough-lambeth)
 - [London Borough Redbridge](#london-borough-redbridge)
@@ -1139,6 +1140,16 @@ python collect_data.py LiverpoolCityCouncil https://liverpool.gov.uk/Bins/BinDat
 ```
 
 Note: Replace XXXXXXXX with your property's UPRN.
+
+---
+
+### London Borough Ealing
+```commandline
+python collect_data.py LondonBoroughEaling https://www.ealing.gov.uk/site/custom_scripts/WasteCollectionWS/home/FindCollection -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
 
 ---
 
