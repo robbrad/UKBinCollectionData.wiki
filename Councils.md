@@ -69,6 +69,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Environment First](#environment-first)
 - [Epping Forest District Council](#epping-forest-district-council)
 - [Erewash Borough Council](#erewash-borough-council)
+- [Falkirk Council](#falkirk-council)
 - [Fareham Borough Council](#fareham-borough-council)
 - [Fenland District Council](#fenland-district-council)
 - [Forest of Dean District Council](#forest-of-dean-district-council)
@@ -94,6 +95,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Lisburn and Castlereagh City Council](#lisburn-and-castlereagh-city-council)
 - [Liverpool City Council](#liverpool-city-council)
 - [London Borough Ealing](#london-borough-ealing)
+- [London Borough Harrow](#london-borough-harrow)
 - [London Borough Hounslow](#london-borough-hounslow)
 - [London Borough Lambeth](#london-borough-lambeth)
 - [London Borough Redbridge](#london-borough-redbridge)
@@ -112,6 +114,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Newcastle City Council](#newcastle-city-council)
 - [Newham Council](#newham-council)
 - [Newport City Council](#newport-city-council)
+- [North Ayrshire Council](#north-ayrshire-council)
 - [North East Derbyshire District Council](#north-east-derbyshire-district-council)
 - [North East Lincolnshire Council](#north-east-lincolnshire-council)
 - [North Kesteven District Council](#north-kesteven-district-council)
@@ -887,6 +890,17 @@ Additional parameters:
 
 ---
 
+### Falkirk Council
+```commandline
+python collect_data.py FalkirkCouncil https://www.falkirk.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
 ### Fareham Borough Council
 ```commandline
 python collect_data.py FarehamBoroughCouncil https://www.fareham.gov.uk/internetlookups/search_data.aspx?type=JSON&list=DomesticBinCollections&Road=&Postcode=PO14%204NR -s -p "XXXX XXX"
@@ -1179,6 +1193,17 @@ Additional parameters:
 
 ---
 
+### London Borough Harrow
+```commandline
+python collect_data.py LondonBoroughHarrow https://www.harrow.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
 ### London Borough Hounslow
 ```commandline
 python collect_data.py LondonBoroughHounslow https://www.hounslow.gov.uk/homepage/86/recycling_and_waste_collection_day_finder -s -u XXXXXXXX
@@ -1373,6 +1398,17 @@ Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
 - `-p` - postcode
+
+---
+
+### North Ayrshire Council
+```commandline
+python collect_data.py NorthAyrshireCouncil https://www.north-ayrshire.gov.uk/ -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
