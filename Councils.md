@@ -64,6 +64,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [East Riding Council](#east-riding-council)
 - [East Suffolk Council](#east-suffolk-council)
 - [Eastleigh Borough Council](#eastleigh-borough-council)
+- [Elmbridge Borough Council](#elmbridge-borough-council)
 - [Enfield Council](#enfield-council)
 - [Environment First](#environment-first)
 - [Epping Forest District Council](#epping-forest-district-council)
@@ -79,6 +80,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Halton Borough Council](#halton-borough-council)
 - [Haringey Council](#haringey-council)
 - [Harrogate Borough Council](#harrogate-borough-council)
+- [Highland Council](#highland-council)
 - [High Peak Council](#high-peak-council)
 - [HounslowCouncil](#hounslowcouncil)
 - [Hull City Council](#hull-city-council)
@@ -144,12 +146,14 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Somerset Council](#somerset-council)
 - [South Ayrshire Council](#south-ayrshire-council)
 - [South Cambridgeshire Council](#south-cambridgeshire-council)
+- [South Derbyshire District Council](#south-derbyshire-district-council)
 - [South Gloucestershire Council](#south-gloucestershire-council)
 - [SouthKestevenDistrictCouncil](#southkestevendistrictcouncil)
 - [South Lanarkshire Council](#south-lanarkshire-council)
 - [South Norfolk Council](#south-norfolk-council)
 - [South Oxfordshire Council](#south-oxfordshire-council)
 - [South Tyneside Council](#south-tyneside-council)
+- [Southwark Council](#southwark-council)
 - [St Albans City and District Council](#st-albans-city-and-district-council)
 - [St Helens Borough Council](#st-helens-borough-council)
 - [StaffordBoroughCouncil](#staffordboroughcouncil)
@@ -831,6 +835,17 @@ Additional parameters:
 
 ---
 
+### Elmbridge Borough Council
+```commandline
+python collect_data.py ElmbridgeBoroughCouncil https://www.elmbridge.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
 ### Enfield Council
 ```commandline
 python collect_data.py EnfieldCouncil https://www.enfield.gov.uk/services/rubbish-and-recycling/find-my-collection-day -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
@@ -1004,6 +1019,17 @@ Additional parameters:
 - `-u` - UPRN
 
 Note: Pass the UPRN which can be found at https://secure.harrogate.gov.uk/inmyarea URL doesn't need to be passed.
+
+---
+
+### Highland Council
+```commandline
+python collect_data.py HighlandCouncil https://www.highland.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
@@ -1717,6 +1743,17 @@ Additional parameters:
 
 ---
 
+### South Derbyshire District Council
+```commandline
+python collect_data.py SouthDerbyshireDistrictCouncil https://maps.southderbyshire.gov.uk/iShareLIVE.web//getdata.aspx?RequestType=LocalInfo&ms=mapsources/MyHouse&format=JSONP&group=Recycling%20Bins%20and%20Waste|Next%20Bin%20Collections&uid=XXXXXXXX -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: Replace XXXXXXXX with UPRN. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
 ### South Gloucestershire Council
 ```commandline
 python collect_data.py SouthGloucestershireCouncil https://beta.southglos.gov.uk/waste-and-recycling-collection-date -s -u XXXXXXXX
@@ -1776,6 +1813,17 @@ Additional parameters:
 - `-s` - skip get URL
 - `-p` - postcode
 - `-n` - house number
+
+---
+
+### Southwark Council
+```commandline
+python collect_data.py SouthwarkCouncil https://www.southwark.gov.uk/bins/lookup/XXXXXXXX -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: Replace XXXXXXXX with UPRN. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
