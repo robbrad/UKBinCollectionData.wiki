@@ -1545,7 +1545,7 @@ Additional parameters:
 
 ### Nottingham City Council
 ```commandline
-python collect_data.py NottinghamCityCouncil https://geoserver.nottinghamcity.gov.uk/myproperty/handler/proxy.ashx?https://geoserver.nottinghamcity.gov.uk/bincollections2/api/collection/100031540180 -s -u XXXXXXXX
+python collect_data.py NottinghamCityCouncil https://geoserver.nottinghamcity.gov.uk/bincollections2/api/collection/100031540180 -s -u XXXXXXXX
 ```
 Additional parameters:
 - `-s` - skip get URL
