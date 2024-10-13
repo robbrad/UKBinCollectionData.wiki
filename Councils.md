@@ -11,6 +11,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 
 ## Contents
 - [Adur and Worthing Councils](#adur-and-worthing-councils)
+- [Armagh Banbridge Craigavon Council](#armagh-banbridge-craigavon-council)
 - [Arun Council](#arun-council)
 - [Aylesbury Vale Council (Buckinghamshire)](#aylesbury-vale-council-(buckinghamshire))
 - [BCP Council](#bcp-council)
@@ -92,6 +93,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Knowsley Metropolitan Borough Council](#knowsley-metropolitan-borough-council)
 - [Lancaster City Council](#lancaster-city-council)
 - [Leeds City Council](#leeds-city-council)
+- [Lichfield District Council](#lichfield-district-council)
 - [Lisburn and Castlereagh City Council](#lisburn-and-castlereagh-city-council)
 - [Liverpool City Council](#liverpool-city-council)
 - [London Borough Ealing](#london-borough-ealing)
@@ -181,6 +183,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Vale of Glamorgan Council](#vale-of-glamorgan-council)
 - [Vale of White Horse Council](#vale-of-white-horse-council)
 - [Wakefield City Council](#wakefield-city-council)
+- [Walsall Council](#walsall-council)
 - [Waltham Forest](#waltham-forest)
 - [Warwick District Council](#warwick-district-council)
 - [Waverley Borough Council](#waverley-borough-council)
@@ -189,12 +192,14 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [West Berkshire Council](#west-berkshire-council)
 - [West Lindsey District Council](#west-lindsey-district-council)
 - [West Lothian Council](#west-lothian-council)
+- [West Morland And Furness Council](#west-morland-and-furness-council)
 - [West Northamptonshire Council](#west-northamptonshire-council)
 - [West Suffolk Council](#west-suffolk-council)
 - [Wigan Borough Council](#wigan-borough-council)
 - [Wiltshire Council](#wiltshire-council)
 - [Winchester City Council](#winchester-city-council)
 - [Windsor and Maidenhead Council](#windsor-and-maidenhead-council)
+- [Wirral Council](#wirral-council)
 - [Woking Borough Council/Joint Waste Solutions](#woking-borough-council/joint-waste-solutions)
 - [Wokingham Borough Council](#wokingham-borough-council)
 - [WychavonDistrictCouncil](#wychavondistrictcouncil)
@@ -209,6 +214,17 @@ python collect_data.py AdurAndWorthingCouncils https://www.adur-worthing.gov.uk/
 ```
 
 Note: Replace XXXXXXXX with UPRN. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
+### Armagh Banbridge Craigavon Council
+```commandline
+python collect_data.py ArmaghBanbridgeCraigavonCouncil https://www.armaghbanbridgecraigavon.gov.uk/ -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
@@ -1160,6 +1176,17 @@ Additional parameters:
 - `-p` - postcode
 - `-n` - house number
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+---
+
+### Lichfield District Council
+```commandline
+python collect_data.py LichfieldDistrictCouncil https://www.lichfielddc.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
@@ -2125,6 +2152,17 @@ Note: Follow the instructions [here](https://www.wakefield.gov.uk/where-i-live/)
 
 ---
 
+### Walsall Council
+```commandline
+python collect_data.py WalsallCouncil https://cag.walsall.gov.uk/ -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
 ### Waltham Forest
 ```commandline
 python collect_data.py WalthamForest https://portal.walthamforest.gov.uk/AchieveForms/?mode=fill&consentMessage=yes&form_uri=sandbox-publish://AF-Process-d62ccdd2-3de9-48eb-a229-8e20cbdd6393/AF-Stage-8bf39bf9-5391-4c24-857f-0dc2025c67f4/definition.json&process=1&process_uri=sandbox-processes://AF-Process-d62ccdd2-3de9-48eb-a229-8e20cbdd6393&process_id=AF-Process-d62ccdd2-3de9-48eb-a229-8e20cbdd6393 -s -u XXXXXXXX -p "XXXX XXX" -n XX -w http://HOST:PORT/
@@ -2224,6 +2262,17 @@ Note: Pass the house name/number in the house number parameter, wrapped in doubl
 
 ---
 
+### West Morland And Furness Council
+```commandline
+python collect_data.py WestMorlandAndFurness https://www.westmorlandandfurness.gov.uk/ -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
 ### West Northamptonshire Council
 ```commandline
 python collect_data.py WestNorthamptonshireCouncil https://www.northampton.gov.uk/info/200084/bins-waste-and-recycling/1602/check-your-collection-day -s -p "XXXX XXX"
@@ -2289,6 +2338,17 @@ Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+---
+
+### Wirral Council
+```commandline
+python collect_data.py WirralCouncil https://www.wirral.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: Please use the UPRN field to enter your street name and suburb separated by a comma, for example 'Vernon Avenue,Seacombe'
 
 ---
 
