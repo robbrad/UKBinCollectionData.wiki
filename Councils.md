@@ -94,6 +94,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Lancaster City Council](#lancaster-city-council)
 - [Leeds City Council](#leeds-city-council)
 - [Lichfield District Council](#lichfield-district-council)
+- [Tunbridge Wells Council](#tunbridge-wells-council)
 - [Lisburn and Castlereagh City Council](#lisburn-and-castlereagh-city-council)
 - [Liverpool City Council](#liverpool-city-council)
 - [London Borough Ealing](#london-borough-ealing)
@@ -131,6 +132,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Northumberland Council](#northumberland-council)
 - [Nottingham City Council](#nottingham-city-council)
 - [Oldham Council](#oldham-council)
+- [Perth and Kinross Council](#perth-and-kinross-council)
 - [Portsmouth City Council](#portsmouth-city-council)
 - [Preston City Council](#preston-city-council)
 - [Reading Borough Council](#reading-borough-council)
@@ -179,6 +181,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Tonbridge and Malling Borough Council](#tonbridge-and-malling-borough-council)
 - [Torbay Council](#torbay-council)
 - [Torridge District Council](#torridge-district-council)
+- [Tunbridge Wells Council](#tunbridge-wells-council)
 - [UttlesfordDistrictCouncil](#uttlesforddistrictcouncil)
 - [Vale of Glamorgan Council](#vale-of-glamorgan-council)
 - [Vale of White Horse Council](#vale-of-white-horse-council)
@@ -1190,6 +1193,18 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 
 ---
 
+### Tunbridge Wells Council
+```commandline
+python collect_data.py LincolnCouncil https://lincoln.gov.uk -u XXXXXXXX -p "XXXX XXX"
+```
+Additional parameters:
+- `-u` - UPRN
+- `-p` - postcode
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
 ### Lisburn and Castlereagh City Council
 ```commandline
 python collect_data.py LisburnCastlereaghCityCouncil https://lisburn.isl-fusion.com -s -p "XXXX XXX" -n XX
@@ -1586,6 +1601,17 @@ python collect_data.py OldhamCouncil https://portal.oldham.gov.uk/bincollectiond
 ```
 
 Note: Replace UPRN in URL with your own UPRN.
+
+---
+
+### Perth and Kinross Council
+```commandline
+python collect_data.py PerthAndKinrossCouncil https://www.pkc.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
@@ -2105,6 +2131,17 @@ python collect_data.py TorridgeDistrictCouncil https://collections-torridge.azur
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
+
+---
+
+### Tunbridge Wells Council
+```commandline
+python collect_data.py TunbridgeWellsCouncil https://tunbridgewells.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
