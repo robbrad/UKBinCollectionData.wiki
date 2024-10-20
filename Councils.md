@@ -10,6 +10,7 @@ For scripts that need postcodes, these should be provided in double quotes and w
 This document is still a work in progress, don't worry if your council isn't listed - it will be soon!
 
 ## Contents
+- [Aberdeenshire Council](#aberdeenshire-council)
 - [Adur and Worthing Councils](#adur-and-worthing-councils)
 - [Armagh Banbridge Craigavon Council](#armagh-banbridge-craigavon-council)
 - [Arun Council](#arun-council)
@@ -37,6 +38,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Bury Council](#bury-council)
 - [Calderdale Council](#calderdale-council)
 - [Cannock Chase District Council](#cannock-chase-district-council)
+- [Canterbury City Council](#canterbury-city-council)
 - [Cardiff Council](#cardiff-council)
 - [Castlepoint District Council](#castlepoint-district-council)
 - [Charnwood Borough Council](#charnwood-borough-council)
@@ -103,6 +105,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [London Borough Hounslow](#london-borough-hounslow)
 - [London Borough Lambeth](#london-borough-lambeth)
 - [London Borough Redbridge](#london-borough-redbridge)
+- [Luton Borough Council](#luton-borough-council)
 - [Maldon District Council](#maldon-district-council)
 - [Malvern Hills District Council](#malvern-hills-district-council)
 - [Manchester City Council](#manchester-city-council)
@@ -177,6 +180,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Sunderland City Council](#sunderland-city-council)
 - [Swale Borough Council](#swale-borough-council)
 - [SwanseaCouncil](#swanseacouncil)
+- [Swindon Borough Council](#swindon-borough-council)
 - [Tameside Metropolitan Borough Council](#tameside-metropolitan-borough-council)
 - [Tandridge District Council](#tandridge-district-council)
 - [Telford and Wrekin Co-operative Council](#telford-and-wrekin-co-operative-council)
@@ -202,6 +206,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [West Lothian Council](#west-lothian-council)
 - [West Morland And Furness Council](#west-morland-and-furness-council)
 - [West Northamptonshire Council](#west-northamptonshire-council)
+- [West Oxfordshire District Council](#west-oxfordshire-district-council)
 - [West Suffolk Council](#west-suffolk-council)
 - [Wigan Borough Council](#wigan-borough-council)
 - [Wiltshire Council](#wiltshire-council)
@@ -213,6 +218,17 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [WychavonDistrictCouncil](#wychavondistrictcouncil)
 - [Wyre Council](#wyre-council)
 - [York Council](#york-council)
+
+---
+
+### Aberdeenshire Council
+```commandline
+python collect_data.py AberdeenshireCouncil https://online.aberdeenshire.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
@@ -533,6 +549,17 @@ Additional parameters:
 - `-p` - postcode
 
 Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search)
+
+---
+
+### Canterbury City Council
+```commandline
+python collect_data.py CanterburyCityCouncil https://www.canterbury.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
@@ -1292,6 +1319,17 @@ Additional parameters:
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Follow the instructions [here](https://my.redbridge.gov.uk/RecycleRefuse) until you get the page listing your "Address" then copy the entire address text and use that in the house number field.
+
+---
+
+### Luton Borough Council
+```commandline
+python collect_data.py LutonBoroughCouncil https://myforms.luton.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
@@ -2096,6 +2134,17 @@ Additional parameters:
 
 ---
 
+### Swindon Borough Council
+```commandline
+python collect_data.py SwindonBoroughCouncil https://www.swindon.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
 ### Tameside Metropolitan Borough Council
 ```commandline
 python collect_data.py TamesideMBCouncil http://lite.tameside.gov.uk/BinCollections/CollectionService.svc/GetBinCollection -s -u XXXXXXXX
@@ -2376,6 +2425,20 @@ python collect_data.py WestNorthamptonshireCouncil https://www.northampton.gov.u
 Additional parameters:
 - `-s` - skip get URL
 - `-p` - postcode
+
+---
+
+### West Oxfordshire District Council
+```commandline
+python collect_data.py WestOxfordshireDistrictCouncil https://community.westoxon.gov.uk/s/waste-collection-enquiry -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the full address in the house number and postcode in
 
 ---
 
