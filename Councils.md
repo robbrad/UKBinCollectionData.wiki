@@ -48,6 +48,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Chelmsford City Council](#chelmsford-city-council)
 - [Cheshire East Council](#cheshire-east-council)
 - [Cheshire West and Chester Council](#cheshire-west-and-chester-council)
+- [Chesterfield Borough Council](#chesterfield-borough-council)
 - [ChichesterDistrictCouncil](#chichesterdistrictcouncil)
 - [Chorley Council](#chorley-council)
 - [Colchester City Council](#colchester-city-council)
@@ -675,6 +676,16 @@ Additional parameters:
 - `-p` - postcode
 - `-n` - house number
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+---
+
+### Chesterfield Borough Council
+```commandline
+python collect_data.py ChesterfieldBoroughCouncil https://www.cheshirewestandchester.gov.uk/residents/waste-and-recycling/your-bin-collection/collection-day -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
 
 ---
 
