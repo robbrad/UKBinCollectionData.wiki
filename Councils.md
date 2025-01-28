@@ -156,6 +156,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Malvern Hills District Council](#malvern-hills-district-council)
 - [Manchester City Council](#manchester-city-council)
 - [Mansfield District Council](#mansfield-district-council)
+- [MedwayCouncil](#medwaycouncil)
 - [Merton Council](#merton-council)
 - [Mid and East Antrim Borough Council](#mid-and-east-antrim-borough-council)
 - [Mid Devon Council](#mid-devon-council)
@@ -2054,6 +2055,18 @@ Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyadd
 ### Mansfield District Council
 ```commandline
 python collect_data.py MansfieldDistrictCouncil https://www.mansfield.gov.uk/xfp/form/1327 -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+
+---
+
+### MedwayCouncil
+```commandline
+python collect_data.py MedwayCouncil https://www.medway.gov.uk/homepage/45/check_your_waste_collection_day -s -u XXXXXXXX
 ```
 Additional parameters:
 - `-s` - skip get URL
