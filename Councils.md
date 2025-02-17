@@ -13,6 +13,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Aberdeen City Council](#aberdeen-city-council)
 - [Aberdeenshire Council](#aberdeenshire-council)
 - [Adur and Worthing Councils](#adur-and-worthing-councils)
+- [Amber Valley Borough Council](#amber-valley-borough-council)
 - [Antrim & Newtonabbey Council](#antrim-&-newtonabbey-council)
 - [Ards and North Down Council](#ards-and-north-down-council)
 - [Argyll and Bute Council](#argyll-and-bute-council)
@@ -36,6 +37,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Blaby District Council](#blaby-district-council)
 - [Blackburn Council](#blackburn-council)
 - [Blaenau Gwent County Borough Council](#blaenau-gwent-county-borough-council)
+- [Bolsover Council](#bolsover-council)
 - [Bolton Council](#bolton-council)
 - [Boston Borough Council](#boston-borough-council)
 - [Bracknell Forest Council](#bracknell-forest-council)
@@ -61,6 +63,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Charnwood Borough Council](#charnwood-borough-council)
 - [Chelmsford City Council](#chelmsford-city-council)
 - [Cheltenham Borough Council](#cheltenham-borough-council)
+- [Cherwell District Council](#cherwell-district-council)
 - [Cheshire East Council](#cheshire-east-council)
 - [Cheshire West and Chester Council](#cheshire-west-and-chester-council)
 - [Chesterfield Borough Council](#chesterfield-borough-council)
@@ -104,6 +107,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Enfield Council](#enfield-council)
 - [Environment First](#environment-first)
 - [Epping Forest District Council](#epping-forest-district-council)
+- [Epsom and Ewell Borough Council](#epsom-and-ewell-borough-council)
 - [Erewash Borough Council](#erewash-borough-council)
 - [Exeter City Council](#exeter-city-council)
 - [Falkirk Council](#falkirk-council)
@@ -206,6 +210,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Powys Council](#powys-council)
 - [Preston City Council](#preston-city-council)
 - [Reading Borough Council](#reading-borough-council)
+- [Redcar and Cleveland Council](#redcar-and-cleveland-council)
 - [Redditch Borough Council](#redditch-borough-council)
 - [Reigate and Banstead Borough Council](#reigate-and-banstead-borough-council)
 - [Renfrewshire Council](#renfrewshire-council)
@@ -216,6 +221,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Rotherham Council](#rotherham-council)
 - [Royal Borough of Greenwich](#royal-borough-of-greenwich)
 - [Rugby Borough Council](#rugby-borough-council)
+- [Runnymede Borough Council](#runnymede-borough-council)
 - [Rushcliffe Borough Council](#rushcliffe-borough-council)
 - [Rushmoor Council](#rushmoor-council)
 - [Salford City Council](#salford-city-council)
@@ -333,6 +339,17 @@ python collect_data.py AdurAndWorthingCouncils https://www.adur-worthing.gov.uk/
 ```
 
 Note: Replace XXXXXXXX with your UPRN. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find it.
+
+---
+
+### Amber Valley Borough Council
+```commandline
+python collect_data.py AmberValleyBoroughCouncil https://ambervalley.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
@@ -618,6 +635,17 @@ Additional parameters:
 - `-u` - UPRN
 - `-p` - postcode
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
+### Bolsover Council
+```commandline
+python collect_data.py BolsoverCouncil https://bolsover.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
 
 Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
@@ -933,6 +961,17 @@ Note: Pass the UPRN. You will need to use [FindMyAddress](https://www.findmyaddr
 
 ---
 
+### Cherwell District Council
+```commandline
+python collect_data.py CherwellDistrictCouncil https://www.cherwell.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find your UPRN.
+
+---
+
 ### Cheshire East Council
 ```commandline
 python collect_data.py CheshireEastCouncil https://online.cheshireeast.gov.uk/MyCollectionDay/SearchByAjax/GetBartecJobList?uprn=XXXXXXXX&onelineaddress=XXXXXXXX&_=1689413260149
@@ -1010,13 +1049,12 @@ Note: Pass the house name/number in the house number parameter, wrapped in doubl
 
 ### Conwy County Borough Council
 ```commandline
-python collect_data.py ConwyCountyBorough https://www.conwy.gov.uk/Contensis-Forms/erf/collection-result-soap-xmas.asp?ilangid=1&uprn=100100429249 -u XXXXXXXX -p "XXXX XXX"
+python collect_data.py ConwyCountyBorough https://www.conwy.gov.uk -u XXXXXXXX
 ```
 Additional parameters:
 - `-u` - UPRN
-- `-p` - postcode
 
-Note: Conwy County Borough Council uses a straight UPRN in the URL, e.g., `&uprn=XXXXXXXXXXXXX`.
+Note: Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find your UPRN.
 
 ---
 
@@ -1164,13 +1202,12 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 
 ### Derbyshire Dales District Council
 ```commandline
-python collect_data.py DerbyshireDalesDistrictCouncil https://www.derbyshiredales.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py DerbyshireDalesDistrictCouncil https://www.derbyshiredales.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX"
 ```
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
 - `-p` - postcode
-- `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Pass the UPRN and postcode. To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search).
 
@@ -1447,6 +1484,17 @@ Additional parameters:
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Replace the postcode in the URL with your own.
+
+---
+
+### Epsom and Ewell Borough Council
+```commandline
+python collect_data.py EpsomandEwellBoroughCouncil https://www.epsom-ewell.gov.uk -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find your UPRN.
 
 ---
 
@@ -2666,6 +2714,19 @@ Note: Replace XXXXXXXX with your property's UPRN.
 
 ---
 
+### Redcar and Cleveland Council
+```commandline
+python collect_data.py RedcarandClevelandCouncil https://www.redcar-cleveland.gov.uk -s -p "XXXX XXX" -n XX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+
+Note: Pass the house name/number and postcode in their respective parameters
+
+---
+
 ### Redditch Borough Council
 ```commandline
 python collect_data.py RedditchBoroughCouncil https://redditchbc.gov.uk -u XXXXXXXX
@@ -2783,6 +2844,18 @@ Additional parameters:
 - `-p` - postcode
 
 Note: Provide your UPRN and postcode. You can find your UPRN using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+
+---
+
+### Runnymede Borough Council
+```commandline
+python collect_data.py RunnymedeBoroughCouncil https://www.runnymede.gov.uk/ -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ---
 
