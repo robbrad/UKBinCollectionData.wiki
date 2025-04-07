@@ -61,6 +61,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Cardiff Council](#cardiff-council)
 - [Carmarthenshire County Council](#carmarthenshire-county-council)
 - [Castlepoint District Council](#castlepoint-district-council)
+- [Ceredigion County Council](#ceredigion-county-council)
 - [Charnwood Borough Council](#charnwood-borough-council)
 - [Chelmsford City Council](#chelmsford-city-council)
 - [Cheltenham Borough Council](#cheltenham-borough-council)
@@ -190,6 +191,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Newham Council](#newham-council)
 - [Newport City Council](#newport-city-council)
 - [North Ayrshire Council](#north-ayrshire-council)
+- [North Devon County Council](#north-devon-county-council)
 - [North East Derbyshire District Council](#north-east-derbyshire-district-council)
 - [North East Lincolnshire Council](#north-east-lincolnshire-council)
 - [North Hertfordshire District Council](#north-hertfordshire-district-council)
@@ -243,6 +245,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [South Derbyshire District Council](#south-derbyshire-district-council)
 - [South Gloucestershire Council](#south-gloucestershire-council)
 - [South Hams District Council](#south-hams-district-council)
+- [South Holland District Council](#south-holland-district-council)
 - [South Kesteven District Council](#south-kesteven-district-council)
 - [South Lanarkshire Council](#south-lanarkshire-council)
 - [South Norfolk Council](#south-norfolk-council)
@@ -940,6 +943,19 @@ Additional parameters:
 - `-u` - UPRN
 
 Note: For this council, 'uprn' is actually a 4-digit code for your street. Go [here](https://apps.castlepoint.gov.uk/cpapps/index.cfm?fa=wastecalendar) and inspect the source of the dropdown box to find the 4-digit number for your street.
+
+---
+
+### Ceredigion County Council
+```commandline
+python collect_data.py CeredigionCountyCouncil https://www.ceredigion.gov.uk/resident/bins-recycling/ -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: House Number is the full address as it appears on the drop-down on the site when you search by postcode. This parser requires a Selenium webdriver.
 
 ---
 
@@ -2480,6 +2496,21 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 
 ---
 
+### North Devon County Council
+```commandline
+python collect_data.py NorthDevonCountyCouncil https://my.northdevon.gov.uk/service/WasteRecyclingCollectionCalendar -s -u XXXXXXXX -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the house number and postcode in their respective parameters. This parser requires a Selenium webdriver.
+
+---
+
 ### North East Derbyshire District Council
 ```commandline
 python collect_data.py NorthEastDerbyshireDistrictCouncil https://myselfservice.ne-derbyshire.gov.uk/service/Check_your_Bin_Day -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
@@ -3104,6 +3135,21 @@ Additional parameters:
 - `-u` - UPRN
 
 Note: Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find your UPRN.
+
+---
+
+### South Holland District Council
+```commandline
+python collect_data.py SouthHollandDistrictCouncil https://www.sholland.gov.uk/mycollections -s -u XXXXXXXX -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the UPRN and postcode in their respective parameters. This parser requires a Selenium webdriver.
 
 ---
 
