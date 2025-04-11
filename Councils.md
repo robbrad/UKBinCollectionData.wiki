@@ -47,6 +47,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Brent Council](#brent-council)
 - [Brighton and Hove City Council](#brighton-and-hove-city-council)
 - [Bristol City Council](#bristol-city-council)
+- [Broadland District Council](#broadland-district-council)
 - [Bromley Borough Council](#bromley-borough-council)
 - [Bromsgrove District Council](#bromsgrove-district-council)
 - [Broxbourne Council](#broxbourne-council)
@@ -175,9 +176,9 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Merton Council](#merton-council)
 - [Mid and East Antrim Borough Council](#mid-and-east-antrim-borough-council)
 - [Mid Devon Council](#mid-devon-council)
-- [Middlesbrough Council](#middlesbrough-council)
 - [Mid Suffolk District Council](#mid-suffolk-district-council)
 - [Mid Sussex District Council](#mid-sussex-district-council)
+- [Middlesbrough Council](#middlesbrough-council)
 - [Midlothian Council](#midlothian-council)
 - [Milton Keynes City Council](#milton-keynes-city-council)
 - [Mole Valley District Council](#mole-valley-district-council)
@@ -239,7 +240,6 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Shropshire Council](#shropshire-council)
 - [Solihull Council](#solihull-council)
 - [Somerset Council](#somerset-council)
-- [Southampton City Council](#southampton-city-council)
 - [South Ayrshire Council](#south-ayrshire-council)
 - [South Cambridgeshire Council](#south-cambridgeshire-council)
 - [South Derbyshire District Council](#south-derbyshire-district-council)
@@ -253,6 +253,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [South Ribble Council](#south-ribble-council)
 - [South Staffordshire District Council](#south-staffordshire-district-council)
 - [South Tyneside Council](#south-tyneside-council)
+- [Southampton City Council](#southampton-city-council)
 - [Southwark Council](#southwark-council)
 - [Spelthorne Borough Council](#spelthorne-borough-council)
 - [St Albans City and District Council](#st-albans-city-and-district-council)
@@ -773,6 +774,20 @@ Additional parameters:
 - `-u` - UPRN
 
 Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
+### Broadland District Council
+```commandline
+python collect_data.py BroadlandDistrictCouncil https://area.southnorfolkandbroadland.gov.uk/FindAddress -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Use the full address as it appears on the drop-down on the site when you search by postcode.
 
 ---
 
@@ -2304,19 +2319,6 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 
 ---
 
-### Middlesbrough Council
-```commandline
-python collect_data.py MiddlesbroughCouncil https://www.midsussex.gov.uk/waste-recycling/bin-collection/ -s -n XX -w http://HOST:PORT/
-```
-Additional parameters:
-- `-s` - skip get URL
-- `-n` - house number
-- `-w` - remote Selenium web driver URL (required for Home Assistant)
-
-Note: Pass the entire address without postcode as it appears when you type it on the website. This parser requires a Selenium webdriver.
-
----
-
 ### Mid Suffolk District Council
 ```commandline
 python collect_data.py MidSuffolkDistrictCouncil https://www.midsuffolk.gov.uk -s -u XXXXXXXX -p "XXXX XXX" -n XX
@@ -2342,6 +2344,19 @@ Additional parameters:
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Pass the name of the street with the house number parameter, wrapped in double quotes. This parser requires a Selenium webdriver.
+
+---
+
+### Middlesbrough Council
+```commandline
+python collect_data.py MiddlesbroughCouncil https://www.midsussex.gov.uk/waste-recycling/bin-collection/ -s -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the entire address without postcode as it appears when you type it on the website. This parser requires a Selenium webdriver.
 
 ---
 
@@ -3066,18 +3081,6 @@ Note: Provide your UPRN and postcode. Find your UPRN using [FindMyAddress](https
 
 ---
 
-### Southampton City Council
-```commandline
-python collect_data.py SouthamptonCityCouncil https://www.southampton.gov.uk -s -u XXXXXXXX
-```
-Additional parameters:
-- `-s` - skip get URL
-- `-u` - UPRN
-
-Note: Pass the UPRN. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search).
-
----
-
 ### South Ayrshire Council
 ```commandline
 python collect_data.py SouthAyrshireCouncil https://www.south-ayrshire.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX"
@@ -3232,6 +3235,18 @@ Additional parameters:
 - `-n` - house number
 
 Note: Provide your house number in the `house_number` parameter and postcode in the `postcode` parameter.
+
+---
+
+### Southampton City Council
+```commandline
+python collect_data.py SouthamptonCityCouncil https://www.southampton.gov.uk -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+Note: Pass the UPRN. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search).
 
 ---
 
