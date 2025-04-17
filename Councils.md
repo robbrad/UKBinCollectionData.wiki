@@ -143,6 +143,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Hertsmere Borough Council](#hertsmere-borough-council)
 - [High Peak Council](#high-peak-council)
 - [Highland Council](#highland-council)
+- [High Peak Council](#high-peak-council)
 - [Hinckley and Bosworth Borough Council](#hinckley-and-bosworth-borough-council)
 - [Hounslow Council](#hounslow-council)
 - [Hull City Council](#hull-city-council)
@@ -1933,6 +1934,20 @@ Additional parameters:
 - `-u` - UPRN
 
 Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
+### High Peak Council
+```commandline
+python collect_data.py Hillingdon https://www.hillingdon.gov.uk/collection-day -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the postcode and the full address as it appears in the address pulldown menu.
 
 ---
 
