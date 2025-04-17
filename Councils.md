@@ -1732,10 +1732,8 @@ Note: Pass the house number, postcode, and UPRN in their respective parameters. 
 
 ### Google Calendar (Public)
 ```commandline
-python collect_data.py GooglePublicCalendarCouncil https://calendar.google.com/calendar/ical/c_bca6c975545213622b3958bddab567e1e7398709c63e377b6fe9a9140bd1caf8%40group.calendar.google.com/public/basic.ics -s
+python collect_data.py GooglePublicCalendarCouncil https://calendar.google.com/calendar/ical/c_bca6c975545213622b3958bddab567e1e7398709c63e377b6fe9a9140bd1caf8%40group.calendar.google.com/public/basic.ics
 ```
-Additional parameters:
-- `-s` - skip get URL
 
 Note: The URL should be the public ics file URL for the public Google calendar. See https://support.google.com/calendar/answer/37083?sjid=7202815583021446882-EU. Councils that currently need this are Trafford.
 
