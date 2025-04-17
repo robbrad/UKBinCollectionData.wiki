@@ -182,6 +182,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Mid Sussex District Council](#mid-sussex-district-council)
 - [Middlesbrough Council](#middlesbrough-council)
 - [Midlothian Council](#midlothian-council)
+- [Mid Ulster District Council](#mid-ulster-district-council)
 - [Milton Keynes City Council](#milton-keynes-city-council)
 - [Mole Valley District Council](#mole-valley-district-council)
 - [Monmouthshire County Council](#monmouthshire-county-council)
@@ -2400,6 +2401,20 @@ Additional parameters:
 - `-n` - house number
 
 Note: Pass the house name/number wrapped in double quotes along with the postcode parameter.
+
+---
+
+### Mid Ulster District Council
+```commandline
+python collect_data.py MidUlsterDistrictCouncil https://www.midulstercouncil.org -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the full address of the house postcode as displayed on the site. This parser requires a Selenium webdriver.
 
 ---
 
