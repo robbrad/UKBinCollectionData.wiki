@@ -128,6 +128,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Gloucester City Council](#gloucester-city-council)
 - [Google Calendar (Public)](#google-calendar-(public))
 - [Gravesham Borough Council](#gravesham-borough-council)
+- [Great Yarmouth Borough Council](#great-yarmouth-borough-council)
 - [Guildford Council](#guildford-council)
 - [Gwynedd Council](#gwynedd-council)
 - [Hackney Council](#hackney-council)
@@ -1748,6 +1749,20 @@ Additional parameters:
 - `-u` - UPRN
 
 Note: Pass the UPRN. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search).
+
+---
+
+### Great Yarmouth Borough Council
+```commandline
+python collect_data.py GreatYarmouthBoroughCouncil https://myaccount.great-yarmouth.gov.uk/article/6456/Find-my-waste-collection-days -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the postcode, and UPRN in their respective parameters. This parser requires a Selenium webdriver.
 
 ---
 
