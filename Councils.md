@@ -145,6 +145,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Highland Council](#highland-council)
 - [High Peak Council](#high-peak-council)
 - [Hinckley and Bosworth Borough Council](#hinckley-and-bosworth-borough-council)
+- [Horsham District Council](#horsham-district-council)
 - [Hull City Council](#hull-city-council)
 - [Huntingdon District Council](#huntingdon-district-council)
 - [Ipswich Borough Council](#ipswich-borough-council)
@@ -320,6 +321,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Wokingham Borough Council](#wokingham-borough-council)
 - [Wolverhampton City Council](#wolverhampton-city-council)
 - [Worcester City Council](#worcester-city-council)
+- [Wrexham County Borough Council](#wrexham-county-borough-council)
 - [Wychavon District Council](#wychavon-district-council)
 - [Wyre Council](#wyre-council)
 - [Wyre Forest District Council](#wyre-forest-district-council)
@@ -391,11 +393,13 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 
 ### Argyll and Bute Council
 ```commandline
-python collect_data.py ArgyllandButeCouncil https://www.argyll-bute.gov.uk -s -u XXXXXXXX
+python collect_data.py ArgyllandButeCouncil https://www.argyll-bute.gov.uk/rubbish-and-recycling/household-waste/bin-collection -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
 ```
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
+- `-p` - postcode
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Pass the UPRN. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search).
 
@@ -1958,6 +1962,20 @@ Additional parameters:
 - `-u` - UPRN
 
 Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
+### Horsham District Council
+```commandline
+python collect_data.py HorshamDistrictCouncil https://www.horsham.gov.uk/waste-recycling-and-bins/household-bin-collections/check-your-bin-collection-day -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search). This parser requires a Selenium webdriver.
 
 ---
 
@@ -4065,6 +4083,21 @@ Additional parameters:
 - `-u` - UPRN
 
 Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
+### Wrexham County Borough Council
+```commandline
+python collect_data.py WrexhamCountyBoroughCouncil https://www.wrexham.gov.uk/service/when-are-my-bins-collected -s -u XXXXXXXX -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+- `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Provide your house number in the `house_number` parameter and postcode in the `postcode` parameter.
 
 ---
 
