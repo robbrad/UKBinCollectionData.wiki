@@ -148,6 +148,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Horsham District Council](#horsham-district-council)
 - [Hull City Council](#hull-city-council)
 - [Huntingdon District Council](#huntingdon-district-council)
+- [Hyndburn](#hyndburn)
 - [Ipswich Borough Council](#ipswich-borough-council)
 - [Islington Council](#islington-council)
 - [Kings Lynn and West Norfolk Borough Council](#kings-lynn-and-west-norfolk-borough-council)
@@ -1997,6 +1998,19 @@ python collect_data.py HuntingdonDistrictCouncil https://www.huntingdonshire.gov
 ```
 
 Note: Replace XXXXXXXX with your UPRN.
+
+---
+
+### Hyndburn
+```commandline
+python collect_data.py HyndburnBoroughCouncil https://iapp.itouchvision.com/iappcollectionday/collection-day/?uuid=FEBA68993831481FD81B2E605364D00A8DC017A4 -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+```
+Additional parameters:
+- `-u` - UPRN
+- `-p` - postcode
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search). This parser requires a Selenium webdriver.
 
 ---
 
