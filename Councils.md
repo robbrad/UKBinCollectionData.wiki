@@ -3682,11 +3682,12 @@ Note: Provide your UPRN and postcode.
 
 ### Torbay
 ```commandline
-python collect_data.py TorbayCouncil https://www.torbay.gov.uk/recycling/bin-collections/ -s -u XXXXXXXX
+python collect_data.py TorbayCouncil https://www.torbay.gov.uk/recycling/bin-collections/ -s -u XXXXXXXX -p "XXXX XXX"
 ```
 Additional parameters:
 - `-s` - skip get URL
 - `-u` - UPRN
+- `-p` - postcode
 
 Note: Provide your UPRN. Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find it.
 
