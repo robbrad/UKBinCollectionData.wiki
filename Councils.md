@@ -3631,10 +3631,11 @@ Note: Provide your UPRN and postcode. Use [FindMyAddress](https://www.findmyaddr
 
 ### Thanet
 ```commandline
-python collect_data.py ThanetDistrictCouncil https://www.thanet.gov.uk -u XXXXXXXX
+python collect_data.py ThanetDistrictCouncil https://www.thanet.gov.uk -u XXXXXXXX -w http://HOST:PORT/
 ```
 Additional parameters:
 - `-u` - UPRN
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find your UPRN.
 
