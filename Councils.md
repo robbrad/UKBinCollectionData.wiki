@@ -217,6 +217,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Oadby and Wigston](#oadby-and-wigston)
 - [Oldham](#oldham)
 - [Oxford](#oxford)
+- [Pembrokeshire](#pembrokeshire)
 - [Peterborough](#peterborough)
 - [Perth and Kinross](#perth-and-kinross)
 - [Plymouth](#plymouth)
@@ -2822,6 +2823,15 @@ Additional parameters:
 - `-p` - postcode
 
 Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
+### Pembrokeshire
+```commandline
+python collect_data.py PembrokeshireCountyCouncil https://nearest.pembrokeshire.gov.uk/property/XXXXXXXXXX
+```
+
+Note: Replace XXXXXXXX with your UPRN. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find it.
 
 ---
 
