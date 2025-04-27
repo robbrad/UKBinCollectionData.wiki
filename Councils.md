@@ -177,6 +177,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Manchester](#manchester)
 - [Mansfield](#mansfield)
 - [Medway](#medway)
+- [Melton](#melton)
 - [Merton](#merton)
 - [Mid and East Antrim](#mid-and-east-antrim)
 - [Mid Devon](#mid-devon)
@@ -2348,6 +2349,17 @@ Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyadd
 
 ---
 
+### Melton
+```commandline
+python collect_data.py MeltonBoroughCouncil https://my.melton.gov.uk/collections -u XXXXXXXX
+```
+Additional parameters:
+- `-u` - UPRN
+
+Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search).
+
+---
+
 ### Merton
 ```commandline
 python collect_data.py MertonCouncil https://myneighbourhood.merton.gov.uk/Wasteservices/WasteServices.aspx?ID=XXXXXXXX
@@ -2411,7 +2423,7 @@ Note: Pass the name of the street with the house number parameter, wrapped in do
 
 ### Middlesbrough
 ```commandline
-python collect_data.py MiddlesbroughCouncil https://www.midsussex.gov.uk/waste-recycling/bin-collection/ -s -n XX -w http://HOST:PORT/
+python collect_data.py MiddlesbroughCouncil https://www.middlesbrough.gov.uk/recycling-and-rubbish/bin-collection-dates/ -s -n XX -w http://HOST:PORT/
 ```
 Additional parameters:
 - `-s` - skip get URL
