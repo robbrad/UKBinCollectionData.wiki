@@ -14,6 +14,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Aberdeenshire](#aberdeenshire)
 - [Adur](#adur)
 - [Amber Valley](#amber-valley)
+- [Angus](#angus)
 - [Antrim and Newtownabbey](#antrim-and-newtownabbey)
 - [Ards and North Down](#ards-and-north-down)
 - [Argyll and Bute](#argyll-and-bute)
@@ -117,6 +118,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Falkirk](#falkirk)
 - [Fareham](#fareham)
 - [Fenland](#fenland)
+- [Fermanagh and Omagh](#fermanagh-and-omagh)
 - [Fife](#fife)
 - [Flintshire](#flintshire)
 - [Folkestone and Hythe](#folkestone-and-hythe)
@@ -246,6 +248,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Sevenoaks](#sevenoaks)
 - [Sheffield](#sheffield)
 - [Shropshire](#shropshire)
+- [Slough](#slough)
 - [Solihull](#solihull)
 - [Somerset](#somerset)
 - [South Ayrshire](#south-ayrshire)
@@ -284,6 +287,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 - [Tandridge](#tandridge)
 - [Teignbridge](#teignbridge)
 - [Telford and Wrekin](#telford-and-wrekin)
+- [Tewkesbury](#tewkesbury)
 - [Tendring](#tendring)
 - [Test Valley](#test-valley)
 - [Thanet](#thanet)
@@ -371,6 +375,20 @@ Additional parameters:
 - `-u` - UPRN
 
 Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+---
+
+### Angus
+```commandline
+python collect_data.py AngusCouncil https://www.angus.gov.uk/bins_litter_and_recycling/bin_collection_days -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+- `-p` - postcode
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN. Requires Selenium
 
 ---
 
@@ -507,7 +525,7 @@ Additional parameters:
 - `-n` - house number
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Use the full address as it appears on the drop-down on the site when you search by postcode.
+Note: Use house number and postcode. Requires Selenium.
 
 ---
 
@@ -785,7 +803,7 @@ Additional parameters:
 - `-n` - house number
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Use the full address as it appears on the drop-down on the site when you search by postcode.
+Note: Use house number and postcode. Requires Selenium
 
 ---
 
@@ -811,7 +829,7 @@ Additional parameters:
 - `-n` - house number
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Use the full address as it appears on the drop-down on the site when you search by postcode.
+Note: Use house number and postcode. Requires Selenium.
 
 ---
 
@@ -1628,6 +1646,19 @@ Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyadd
 
 ---
 
+### Fermanagh and Omagh
+```commandline
+python collect_data.py FermanaghOmaghDistrictCouncil https://www.fermanaghomagh.com/services/environment-and-waste/waste-collection-calendar/ -s -p "XXXX XXX" -n XX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-n` - house number
+
+Note: Pass the house number and postcode in their respective parameters.
+
+---
+
 ### Fife
 ```commandline
 python collect_data.py FifeCouncil https://www.fife.gov.uk -u XXXXXXXX
@@ -2003,9 +2034,10 @@ Note: Replace XXXXXXXX with your UPRN.
 
 ### Hyndburn
 ```commandline
-python collect_data.py HyndburnBoroughCouncil https://iapp.itouchvision.com/iappcollectionday/collection-day/?uuid=FEBA68993831481FD81B2E605364D00A8DC017A4 -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py HyndburnBoroughCouncil https://iapp.itouchvision.com/iappcollectionday/collection-day/?uuid=FEBA68993831481FD81B2E605364D00A8DC017A4 -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
 ```
 Additional parameters:
+- `-s` - skip get URL
 - `-u` - UPRN
 - `-p` - postcode
 - `-w` - remote Selenium web driver URL (required for Home Assistant)
@@ -3168,6 +3200,19 @@ Note: Follow the instructions [here](https://bins.shropshire.gov.uk/) until you 
 
 ---
 
+### Slough
+```commandline
+python collect_data.py SloughBoroughCouncil https://www.slough.gov.uk/bin-collections -s -p "XXXX XXX" -w http://HOST:PORT/
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-p` - postcode
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the UPRN and postcode in their respective parameters. This parser requires a Selenium webdriver.
+
+---
+
 ### Solihull
 ```commandline
 python collect_data.py SolihullCouncil https://digital.solihull.gov.uk/BinCollectionCalendar/Calendar.aspx?UPRN=XXXXXXXX
@@ -3615,6 +3660,18 @@ Note: Provide Google as the URL as the real URL breaks the integration. You will
 ### Telford and Wrekin
 ```commandline
 python collect_data.py TelfordAndWrekinCouncil https://dac.telford.gov.uk/bindayfinder/ -s -u XXXXXXXX
+```
+Additional parameters:
+- `-s` - skip get URL
+- `-u` - UPRN
+
+Note: Provide your UPRN. Find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+
+---
+
+### Tewkesbury
+```commandline
+python collect_data.py TewkesburyBoroughCouncil https://tewkesbury.gov.uk/services/waste-and-recycling/ -s -u XXXXXXXX
 ```
 Additional parameters:
 - `-s` - skip get URL
