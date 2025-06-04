@@ -2740,11 +2740,12 @@ Note: Replace XXXXXXXX with your UPRN.
 
 ### North Hertfordshire
 ```commandline
-python collect_data.py NorthHertfordshireDistrictCouncil https://www.north-herts.gov.uk -p "XXXX XXX" -n XX
+python collect_data.py NorthHertfordshireDistrictCouncil https://www.north-herts.gov.uk -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
 Additional parameters:
 - `-p` - postcode
 - `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Pass the house number and postcode in their respective parameters.
 
@@ -3429,10 +3430,11 @@ Note: Provide your UPRN. Use [FindMyAddress](https://www.findmyaddress.co.uk/sea
 
 ### South Ribble
 ```commandline
-python collect_data.py SouthRibbleCouncil https://www.southribble.gov.uk -u XXXXXXXX
+python collect_data.py SouthRibbleCouncil https://www.southribble.gov.uk -u XXXXXXXX -p "XXXX XXX"
 ```
 Additional parameters:
 - `-u` - UPRN
+- `-p` - postcode
 
 Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find your UPRN.
 
