@@ -3430,7 +3430,7 @@ Note: Provide your UPRN. Use [FindMyAddress](https://www.findmyaddress.co.uk/sea
 
 ### South Ribble
 ```commandline
-python collect_data.py SouthRibbleCouncil https://www.southribble.gov.uk -u XXXXXXXX -p "XXXX XXX"
+python collect_data.py SouthRibbleCouncil https://forms.chorleysouthribble.gov.uk/xfp/form/70 -u XXXXXXXX -p "XXXX XXX"
 ```
 Additional parameters:
 - `-u` - UPRN
