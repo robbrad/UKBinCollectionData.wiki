@@ -2375,12 +2375,13 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 
 ### Maidstone
 ```commandline
-python collect_data.py MaidstoneBoroughCouncil https://my.maidstone.gov.uk/service/Find-your-bin-day -s -p "XXXX XXX" -n XX
+python collect_data.py MaidstoneBoroughCouncil https://my.maidstone.gov.uk/service/Find-your-bin-day -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
 Additional parameters:
 - `-s` - skip get URL
 - `-p` - postcode
 - `-n` - house number
+- `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Pass the house number and postcode in their respective parameters. This parser requires a Selenium webdriver.
 
