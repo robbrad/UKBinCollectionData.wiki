@@ -1699,17 +1699,15 @@ Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyadd
 ### East Herts Council
 
 ```commandline
-python collect_data.py EastHertsCouncil https://www.eastherts.gov.uk -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py EastHertsCouncil https://east-herts.co.uk/api/services/ -s -u XXXXXXXX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
-*   `-p` - postcode
-*   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+*   `-u` - UPRN
 
-Note: Pass the house number and postcode in their respective parameters.
+Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
 
 ***
 
