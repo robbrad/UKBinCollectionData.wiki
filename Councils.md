@@ -86,6 +86,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Cumberland](#cumberland)
 *   [Cumberland](#cumberland)
 *   [Dacorum](#dacorum)
+*   [Darlington Borough Council](#darlington-borough-council)
 *   [Dartford](#dartford)
 *   [Denbighshire](#denbighshire)
 *   [Derby](#derby)
@@ -1472,6 +1473,20 @@ Additional parameters:
 *   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Pass the house number and postcode in their respective parameters. This parser requires a Selenium webdriver.
+
+***
+
+### Darlington Borough Council
+
+```commandline
+python collect_data.py DarlingtonBoroughCouncil https://www.darlington.gov.uk/bins-waste-and-recycling/collection-day-lookup/ -u XXXXXXXX
+```
+
+Additional parameters:
+
+*   `-u` - UPRN
+
+Note: Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find your UPRN.
 
 ***
 
