@@ -517,16 +517,13 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Bournemouth, Christchurch and Poole
 
 ```commandline
-python collect_data.py BCPCouncil https://online.bcpcouncil.gov.uk/bindaylookup/ -s -u XXXXXXXX -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py BCPCouncil https://bcpportal.bcpcouncil.gov.uk/checkyourbincollection -s -u XXXXXXXX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-u` - UPRN
-*   `-p` - postcode
-*   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
@@ -1923,7 +1920,7 @@ Note: Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find your U
 ### Erewash
 
 ```commandline
-python collect_data.py ErewashBoroughCouncil https://map.erewash.gov.uk/isharelive.web/myerewash.aspx -s -u XXXXXXXX
+python collect_data.py ErewashBoroughCouncil https://www.erewash.gov.uk -s -u XXXXXXXX
 ```
 
 Additional parameters:
@@ -2118,7 +2115,7 @@ Note: Use [this site](https://www.gbcbincalendars.co.uk/) to find the collection
 ### Glasgow City
 
 ```commandline
-python collect_data.py GlasgowCityCouncil https://onlineservices.glasgow.gov.uk/forms/RefuseAndRecyclingWebApplication/AddressSearch.aspx -s -u XXXXXXXX
+python collect_data.py GlasgowCityCouncil https://onlineservices.glasgow.gov.uk/forms/refuseandrecyclingcalendar/AddressSearch.aspx -s -u XXXXXXXX
 ```
 
 Additional parameters:
@@ -3463,17 +3460,17 @@ Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyadd
 ### Northumberland
 
 ```commandline
-python collect_data.py NorthumberlandCouncil https://www.northumberland.gov.uk/Waste/Household-waste/Household-bin-collections/Bin-Calendars.aspx -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py NorthumberlandCouncil https://bincollection.northumberland.gov.uk/postcode -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
+*   `-u` - UPRN
 *   `-p` - postcode
-*   `-n` - house number
 *   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the house number and postcode in their respective parameters. This parser requires a Selenium webdriver.
+Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
 
 ***
 
