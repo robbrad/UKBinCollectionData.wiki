@@ -4673,7 +4673,7 @@ Note: Provide your UPRN and postcode.
 ### Torbay
 
 ```commandline
-python collect_data.py TorbayCouncil https://www.torbay.gov.uk/recycling/bin-collections/ -s -u XXXXXXXX -p "XXXX XXX"
+python collect_data.py TorbayCouncil https://www.torbay.gov.uk/recycling/bin-collections/ -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
 ```
 
 Additional parameters:
@@ -4681,6 +4681,7 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 *   `-p` - postcode
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Provide your UPRN. Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find it.
 
