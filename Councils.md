@@ -3428,16 +3428,15 @@ Note: Pass the postcode and UPRN. You can find the UPRN using [FindMyAddress](ht
 ### North Tyneside
 
 ```commandline
-python collect_data.py NorthTynesideCouncil https://my.northtyneside.gov.uk/category/81/bin-collection-dates -s -u XXXXXXXX -p "XXXX XXX"
+python collect_data.py NorthTynesideCouncil https://www.northtyneside.gov.uk/waste-collection-schedule/view/XXXXXXXX -s -u XXXXXXXX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-u` - UPRN
-*   `-p` - postcode
 
-Note: Pass the postcode and UPRN. You can find the UPRN using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Pass only the UPRN (no postcode). You can find the UPRN using [FindMyAddress](https://www.findmyaddress.co.uk/search).
 
 ***
 
