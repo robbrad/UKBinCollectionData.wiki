@@ -1955,14 +1955,17 @@ Note: Add your postcode.
 ### Epsom and Ewell
 
 ```commandline
-python collect_data.py EpsomandEwellBoroughCouncil https://www.epsom-ewell.gov.uk -u XXXXXXXX
+python collect_data.py EpsomandEwellBoroughCouncil https://www.epsom-ewell.gov.uk -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
 ```
 
 Additional parameters:
 
+*   `-s` - skip get URL
 *   `-u` - UPRN
+*   `-p` - postcode
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find your UPRN.
+Note: Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find your UPRN. Requires Selenium.
 
 ***
 
