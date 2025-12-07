@@ -39,6 +39,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Birmingham](#birmingham)
 *   [Blaby](#blaby)
 *   [Blackburn with Darwen](#blackburn-with-darwen)
+*   [Blackpool](#blackpool)
 *   [Blaenau Gwent](#blaenau-gwent)
 *   [Bolsover](#bolsover)
 *   [Bolton](#bolton)
@@ -142,6 +143,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Halton](#halton)
 *   [Harborough](#harborough)
 *   [Haringey](#haringey)
+*   [Harlow](#harlow)
 *   [Harrogate](#harrogate)
 *   [Hart](#hart)
 *   [Hartlepool](#hartlepool)
@@ -157,6 +159,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Huntingdonshire](#huntingdonshire)
 *   [Hyndburn](#hyndburn)
 *   [Ipswich](#ipswich)
+*   [Isle of Anglesey](#isle-of-anglesey)
 *   [Islington](#islington)
 *   [Kings Lynn and West Norfolk](#kings-lynn-and-west-norfolk)
 *   [Kingston upon Thames](#kingston-upon-thames)
@@ -744,6 +747,21 @@ Additional parameters:
 
 *   `-s` - skip get URL
 *   `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+***
+
+### Blackpool
+
+```commandline
+python collect_data.py BlackpoolCouncil https://www.blackpool.gov.uk/ -u XXXXXXXX -p "XXXX XXX"
+```
+
+Additional parameters:
+
+*   `-u` - UPRN
+*   `-p` - postcode
 
 Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
@@ -2040,14 +2058,16 @@ Note: Pass the house number and postcode in their respective parameters.
 ### Fife
 
 ```commandline
-python collect_data.py FifeCouncil https://www.fife.gov.uk -u XXXXXXXX
+python collect_data.py FifeCouncil https://www.fife.gov.uk -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
 
 Additional parameters:
 
-*   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+Note: Pass in the house number and postcode parameters. This parser requires a Selenium webdriver.
 
 ***
 
@@ -2310,6 +2330,20 @@ Note: Pass the UPRN, which can be found at `https://wastecollections.haringey.go
 
 ***
 
+### Harlow
+
+```commandline
+python collect_data.py HarlowCouncil https://harlow.gov.uk -u XXXXXXXX
+```
+
+Additional parameters:
+
+*   `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+***
+
 ### Harrogate
 
 ```commandline
@@ -2537,6 +2571,21 @@ Additional parameters:
 *   `-n` - house number
 
 Note: Provide only the street name (no house number) as the PAON
+
+***
+
+### Isle of Anglesey
+
+```commandline
+python collect_data.py IsleOfAngleseyCouncil https://www.anglesey.gov.wales/en/Residents/Bins-and-recycling/Waste-Collection-Day.aspx -s -u XXXXXXXX
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-u` - UPRN
+
+Note: Pass either UPRN or postcode/house number. URL is not used.
 
 ***
 
@@ -2996,10 +3045,15 @@ Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.
 ### Merton
 
 ```commandline
-python collect_data.py MertonCouncil https://myneighbourhood.merton.gov.uk/Wasteservices/WasteServices.aspx?ID=XXXXXXXX
+python collect_data.py MertonCouncil https://fixmystreet.merton.gov.uk/waste/ -s -u XXXXXXXX
 ```
 
-Note: Follow the instructions [here](https://myneighbourhood.merton.gov.uk/Wasteservices/WasteServicesSearch.aspx) until you get the "Your recycling and rubbish collection days" page, then copy the URL and replace the URL in the command.
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-u` - UPRN
+
+Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search).
 
 ***
 
@@ -3053,7 +3107,7 @@ Note: Use the House Number field to pass the DAY of the week for your NORMAL col
 ### Mid Sussex
 
 ```commandline
-python collect_data.py MidSussexDistrictCouncil https://www.midsussex.gov.uk/waste-recycling/bin-collection/ -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py MidSussexDistrictCouncil https://www.midsussex.gov.uk -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
@@ -3061,9 +3115,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-p` - postcode
 *   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the name of the street with the house number parameter, wrapped in double quotes. This parser requires a Selenium webdriver.
+Note: Pass the name of the street with the house number parameter, wrapped in double quotes.
 
 ***
 
@@ -3342,16 +3395,15 @@ Note: Replace XXXXXXXX with your UPRN.
 ### North Hertfordshire
 
 ```commandline
-python collect_data.py NorthHertfordshireDistrictCouncil https://www.north-herts.gov.uk -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py NorthHertfordshireDistrictCouncil https://apps.cloud9technologies.com/northherts/citizenmobile/mobileapi/XXXXXXXX/ -s -u XXXXXXXX
 ```
 
 Additional parameters:
 
-*   `-p` - postcode
-*   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+*   `-s` - skip get URL
+*   `-u` - UPRN
 
-Note: Pass the house number and postcode in their respective parameters.
+Note: Replace the XXXXXXXX with your UPRN. You can find your UPRN using [FindMyAddress](https://www.findmyaddress.co.uk/search)
 
 ***
 
@@ -3900,10 +3952,14 @@ Note: Provide your UPRN and postcode. Use [FindMyAddress](https://www.findmyaddr
 ### Rushmoor
 
 ```commandline
-python collect_data.py RushmoorCouncil https://www.rushmoor.gov.uk/Umbraco/Api/BinLookUpWorkAround/Get?selectedAddress=XXXXXXXXXX
+python collect_data.py RushmoorCouncil https://www.rushmoor.gov.uk -u XXXXXXXX
 ```
 
-Note: Replace `XXXXXXXXXX` with your UPRN, which you can find using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Additional parameters:
+
+*   `-u` - UPRN
+
+Note: Provide your UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
 
 ***
 
