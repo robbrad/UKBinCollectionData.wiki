@@ -2091,13 +2091,14 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Folkestone and Hythe
 
 ```commandline
-python collect_data.py FolkstoneandHytheDistrictCouncil https://www.folkestone-hythe.gov.uk -s -u XXXXXXXX
+python collect_data.py FolkstoneandHytheDistrictCouncil https://www.folkestone-hythe.gov.uk -s -u XXXXXXXX -w http://HOST:PORT/
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-u` - UPRN
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find your UPRN.
 
@@ -2595,14 +2596,15 @@ Note: Pass either UPRN or postcode/house number. URL is not used.
 ### Islington
 
 ```commandline
-python collect_data.py IslingtonCouncil https://www.islington.gov.uk/your-area?Postcode=unused&Uprn=XXXXXXXX -u XXXXXXXX
+python collect_data.py IslingtonCouncil https://www.islington.gov.uk/your-area -u XXXXXXXX -p "XXXX XXX"
 ```
 
 Additional parameters:
 
 *   `-u` - UPRN
+*   `-p` - postcode
 
-Note: Replace XXXXXXXX with your UPRN.
+Note: Pass your postcode and UPRN as parameters.
 
 ***
 
