@@ -1461,13 +1461,12 @@ Note: Pass the house number and postcode in their respective parameters.
 ### Cumberland
 
 ```commandline
-python collect_data.py CumberlandCouncil https://waste.cumberland.gov.uk/renderform?t=25&k=E43CEB1FB59F859833EF2D52B16F3F4EBE1CAB6A -u XXXXXXXX -p "XXXX XXX"
+python collect_data.py CumberlandCouncil https://www.cumberland.gov.uk/bins-recycling-and-street-cleaning/waste-collections/bin-collection-schedule -u XXXXXXXX
 ```
 
 Additional parameters:
 
 *   `-u` - UPRN
-*   `-p` - postcode
 
 Note: Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find your UPRN.
 
