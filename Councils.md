@@ -175,6 +175,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Liverpool](#liverpool)
 *   [Camden](#camden)
 *   [Ealing](#ealing)
+*   [Hammersmith & Fulham](#hammersmith-&-fulham)
 *   [Harrow](#harrow)
 *   [Havering](#havering)
 *   [Hounslow](#hounslow)
@@ -225,6 +226,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [North West Leicestershire](#north-west-leicestershire)
 *   [North Yorkshire](#north-yorkshire)
 *   [Northumberland](#northumberland)
+*   [North Warwickshire](#north-warwickshire)
 *   [Norwich](#norwich)
 *   [Nottingham](#nottingham)
 *   [Nuneaton and Bedworth](#nuneaton-and-bedworth)
@@ -2685,18 +2687,15 @@ Note: Pass the house number and postcode in their respective parameters.
 ### Leeds
 
 ```commandline
-python collect_data.py LeedsCityCouncil https://www.leeds.gov.uk/residents/bins-and-recycling/check-your-bin-day -s -u XXXXXXXX -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py LeedsCityCouncil https://www.leeds.gov.uk/residents/bins-and-recycling/check-your-bin-day -s -u XXXXXXXX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-u` - UPRN
-*   `-p` - postcode
-*   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the house number, postcode, and UPRN. This parser requires a Selenium webdriver.
+Note: Pass the UPRN.
 
 ***
 
@@ -2817,6 +2816,20 @@ Additional parameters:
 *   `-u` - UPRN
 
 Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+
+***
+
+### Hammersmith & Fulham
+
+```commandline
+python collect_data.py LondonBoroughHammersmithandFulham https://www.lbhf.gov.uk/ -p "XXXX XXX"
+```
+
+Additional parameters:
+
+*   `-p` - postcode
+
+Note: Pass only the property postcode
 
 ***
 
@@ -3567,6 +3580,22 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 *   `-p` - postcode
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+
+***
+
+### North Warwickshire
+
+```commandline
+python collect_data.py NorthWarwickshireBoroughCouncil https://www.northwarks.gov.uk -s -u XXXXXXXX -w http://HOST:PORT/
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-u` - UPRN
 *   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
