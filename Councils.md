@@ -1311,7 +1311,7 @@ Note: Needs the full address and postcode as it appears on [this page](https://w
 ### Chorley
 
 ```commandline
-python collect_data.py ChorleyCouncil https://myaccount.chorley.gov.uk/wastecollections.aspx -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py ChorleyCouncil https://forms.chorleysouthribble.gov.uk/xfp/form/71 -s -u XXXXXXXX -p "XXXX XXX"
 ```
 
 Additional parameters:
@@ -1319,7 +1319,6 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 *   `-p` - postcode
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Chorley needs to be passed both a Postcode & UPRN to work. Find this on [FindMyAddress](https://www.findmyaddress.co.uk/search).
 
