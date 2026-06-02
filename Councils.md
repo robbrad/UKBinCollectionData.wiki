@@ -31,6 +31,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Barnsley](#barnsley)
 *   [Basildon](#basildon)
 *   [Basingstoke and Deane](#basingstoke-and-deane)
+*   [Bassetlaw](#bassetlaw)
 *   [Bath and North East Somerset](#bath-and-north-east-somerset)
 *   [Bedford](#bedford)
 *   [Central Bedfordshire](#central-bedfordshire)
@@ -49,6 +50,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Braintree](#braintree)
 *   [Breckland](#breckland)
 *   [Brent](#brent)
+*   [Bridgend County Borough](#bridgend-county-borough)
 *   [Brighton and Hove](#brighton-and-hove)
 *   [City of Bristol](#city-of-bristol)
 *   [Broadland](#broadland)
@@ -59,6 +61,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Buckinghamshire](#buckinghamshire)
 *   [Burnley](#burnley)
 *   [Bury](#bury)
+*   [Caerphilly County Borough](#caerphilly-county-borough)
 *   [Calderdale](#calderdale)
 *   [Cambridge](#cambridge)
 *   [Cannock Chase](#cannock-chase)
@@ -76,6 +79,8 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Chesterfield](#chesterfield)
 *   [Chichester](#chichester)
 *   [Chorley](#chorley)
+*   [Clackmannanshire](#clackmannanshire)
+*   [Comhairle nan Eilean Siar](#comhairle-nan-eilean-siar)
 *   [Colchester](#colchester)
 *   [Conwy](#conwy)
 *   [Cornwall](#cornwall)
@@ -99,10 +104,10 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [County Durham](#county-durham)
 *   [Ealing](#ealing)
 *   [East Ayrshire](#east-ayrshire)
-*   [Eastbourne](#eastbourne)
 *   [East Cambridgeshire](#east-cambridgeshire)
 *   [East Devon](#east-devon)
 *   [East Dunbartonshire](#east-dunbartonshire)
+*   [East Hampshire](#east-hampshire)
 *   [East Herts Council](#east-herts-council)
 *   [East Lindsey](#east-lindsey)
 *   [East Lothian](#east-lothian)
@@ -110,6 +115,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [East Riding of Yorkshire](#east-riding-of-yorkshire)
 *   [East Staffordshire](#east-staffordshire)
 *   [East Suffolk](#east-suffolk)
+*   [Eastbourne](#eastbourne)
 *   [Eastleigh](#eastleigh)
 *   [Eden District (Westmorland and Furness)](#eden-district-\(westmorland-and-furness\))
 *   [City of Edinburgh](#city-of-edinburgh)
@@ -133,8 +139,8 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Gedling](#gedling)
 *   [Glasgow City](#glasgow-city)
 *   [Gloucester](#gloucester)
-*   [Gosport Borough Council](#gosport-borough-council)
 *   [Google Calendar (Public)](#google-calendar-\(public\))
+*   [Gosport Borough Council](#gosport-borough-council)
 *   [Gravesham](#gravesham)
 *   [Great Yarmouth](#great-yarmouth)
 *   [Guildford](#guildford)
@@ -158,8 +164,10 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Kingston upon Hull](#kingston-upon-hull)
 *   [Huntingdonshire](#huntingdonshire)
 *   [Hyndburn](#hyndburn)
+*   [Inverclyde](#inverclyde)
 *   [Ipswich](#ipswich)
 *   [Isle of Anglesey](#isle-of-anglesey)
+*   [Isle of Wight](#isle-of-wight)
 *   [Islington](#islington)
 *   [Kings Lynn and West Norfolk](#kings-lynn-and-west-norfolk)
 *   [Kingston upon Thames](#kingston-upon-thames)
@@ -192,14 +200,15 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Mansfield](#mansfield)
 *   [Medway](#medway)
 *   [Melton](#melton)
+*   [Merthyr Tydfil County Borough](#merthyr-tydfil-county-borough)
 *   [Merton](#merton)
 *   [Mid and East Antrim](#mid-and-east-antrim)
 *   [Mid Devon](#mid-devon)
 *   [Mid Suffolk](#mid-suffolk)
 *   [Mid Sussex](#mid-sussex)
+*   [Mid Ulster](#mid-ulster)
 *   [Middlesbrough](#middlesbrough)
 *   [Midlothian](#midlothian)
-*   [Mid Ulster](#mid-ulster)
 *   [Milton Keynes](#milton-keynes)
 *   [Mole Valley](#mole-valley)
 *   [Monmouthshire](#monmouthshire)
@@ -223,19 +232,20 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [North Northamptonshire](#north-northamptonshire)
 *   [North Somerset](#north-somerset)
 *   [North Tyneside](#north-tyneside)
+*   [North Warwickshire](#north-warwickshire)
 *   [North West Leicestershire](#north-west-leicestershire)
 *   [North Yorkshire](#north-yorkshire)
 *   [Northumberland](#northumberland)
-*   [North Warwickshire](#north-warwickshire)
 *   [Norwich](#norwich)
 *   [Nottingham](#nottingham)
 *   [Nuneaton and Bedworth](#nuneaton-and-bedworth)
 *   [Oadby and Wigston](#oadby-and-wigston)
 *   [Oldham](#oldham)
+*   [Orkney Islands](#orkney-islands)
 *   [Oxford](#oxford)
 *   [Pembrokeshire](#pembrokeshire)
-*   [Peterborough](#peterborough)
 *   [Perth and Kinross](#perth-and-kinross)
+*   [Peterborough](#peterborough)
 *   [Plymouth](#plymouth)
 *   [Portsmouth](#portsmouth)
 *   [Powys](#powys)
@@ -257,9 +267,11 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Rushmoor](#rushmoor)
 *   [Salford](#salford)
 *   [Sandwell](#sandwell)
+*   [Scottish Borders](#scottish-borders)
 *   [Sefton](#sefton)
 *   [Sevenoaks](#sevenoaks)
 *   [Sheffield](#sheffield)
+*   [Shetland Islands](#shetland-islands)
 *   [Shropshire](#shropshire)
 *   [Slough](#slough)
 *   [Solihull](#solihull)
@@ -278,6 +290,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [South Staffordshire](#south-staffordshire)
 *   [South Tyneside](#south-tyneside)
 *   [Southampton](#southampton)
+*   [Southend-on-Sea City](#southend-on-sea-city)
 *   [Southwark](#southwark)
 *   [Spelthorne](#spelthorne)
 *   [St Albans](#st-albans)
@@ -297,18 +310,21 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Swansea](#swansea)
 *   [Swindon](#swindon)
 *   [Tameside](#tameside)
+*   [Tamworth Borough](#tamworth-borough)
 *   [Tandridge](#tandridge)
 *   [Teignbridge](#teignbridge)
 *   [Telford and Wrekin](#telford-and-wrekin)
-*   [Tewkesbury](#tewkesbury)
 *   [Tendring](#tendring)
 *   [Test Valley](#test-valley)
+*   [Tewkesbury](#tewkesbury)
 *   [Thanet](#thanet)
 *   [Three Rivers](#three-rivers)
 *   [Thurrock](#thurrock)
 *   [Tonbridge and Malling](#tonbridge-and-malling)
 *   [Torbay](#torbay)
+*   [Torfaen](#torfaen)
 *   [Torridge](#torridge)
+*   [Tower Hamlets](#tower-hamlets)
 *   [Tunbridge Wells](#tunbridge-wells)
 *   [Uttlesford](#uttlesford)
 *   [The Vale of Glamorgan](#the-vale-of-glamorgan)
@@ -324,6 +340,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Wealden](#wealden)
 *   [Welwyn Hatfield](#welwyn-hatfield)
 *   [West Berkshire](#west-berkshire)
+*   [West Devon](#west-devon)
 *   [West Dunbartonshire](#west-dunbartonshire)
 *   [West Lancashire](#west-lancashire)
 *   [West Lindsey](#west-lindsey)
@@ -332,6 +349,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [West Northamptonshire](#west-northamptonshire)
 *   [West Oxfordshire](#west-oxfordshire)
 *   [West Suffolk](#west-suffolk)
+*   [Westminster City](#westminster-city)
 *   [Wigan](#wigan)
 *   [Wiltshire](#wiltshire)
 *   [Winchester](#winchester)
@@ -634,6 +652,21 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 
 ***
 
+### Bassetlaw
+
+```commandline
+python collect_data.py BassetlawDistrictCouncil https://www.bassetlaw.gov.uk -s -u XXXXXXXX -p "XXXX XXX" -n XX
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
+
+***
+
 ### Bath and North East Somerset
 
 ```commandline
@@ -759,15 +792,17 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Blackpool
 
 ```commandline
-python collect_data.py BlackpoolCouncil https://www.blackpool.gov.uk/ -u XXXXXXXX -p "XXXX XXX"
+python collect_data.py BlackpoolCouncil https://www.blackpool.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
+*   `-s` - skip get URL
 *   `-u` - UPRN
 *   `-p` - postcode
+*   `-n` - house number
 
-Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+Note: Provide postcode and house number. UPRN also accepted.
 
 ***
 
@@ -910,6 +945,19 @@ Note: Pass the house number and postcode in their respective parameters.
 
 ***
 
+### Bridgend County Borough
+
+```commandline
+python collect_data.py BridgendCountyBoroughCouncil https://www.bridgend.gov.uk -s -p "XXXX XXX"
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
+
+***
+
 ### Brighton and Hove
 
 ```commandline
@@ -1006,7 +1054,7 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Broxtowe
 
 ```commandline
-python collect_data.py BroxtoweBoroughCouncil https://www.broxtowe.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py BroxtoweBoroughCouncil https://www.broxtowe.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
 
 Additional parameters:
@@ -1014,9 +1062,10 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 *   `-p` - postcode
+*   `-n` - house number
 *   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the UPRN and postcode. To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Pass the UPRN and postcode. House number used as fallback if UPRN doesn't match dropdown.
 
 ***
 
@@ -1064,10 +1113,24 @@ Note: Pass the postcode and house number in their respective arguments, both wra
 
 ***
 
+### Caerphilly County Borough
+
+```commandline
+python collect_data.py CaerphillyCountyBoroughCouncil https://www.caerphilly.gov.uk -s -p "XXXX XXX" -n XX
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
+*   `-n` - house number
+
+***
+
 ### Calderdale
 
 ```commandline
-python collect_data.py CalderdaleCouncil https://www.calderdale.gov.uk/environment/waste/household-collections/collectiondayfinder.jsp -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py CalderdaleCouncil https://www.calderdale.gov.uk/environment/waste/household-collections/collectiondayfinder.jsp -s -u XXXXXXXX -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
@@ -1075,9 +1138,9 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 *   `-p` - postcode
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+*   `-n` - house number
 
-Note: Pass the UPRN and postcode. To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Provide your postcode and house number. UPRN is also accepted but no longer required. No Selenium needed.
 
 ***
 
@@ -1324,6 +1387,33 @@ Note: Chorley needs to be passed both a Postcode & UPRN to work. Find this on [F
 
 ***
 
+### Clackmannanshire
+
+```commandline
+python collect_data.py ClackmannanshireCouncil https://www.clacks.gov.uk -s -p "XXXX XXX"
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
+
+***
+
+### Comhairle nan Eilean Siar
+
+```commandline
+python collect_data.py CneSiarCouncil https://www.cne-siar.gov.uk -s -p "XXXX XXX" -n XX
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
+*   `-n` - house number
+
+***
+
 ### Colchester
 
 ```commandline
@@ -1567,15 +1657,16 @@ Note: Pass the UPRN. You will need to use [FindMyAddress](https://www.findmyaddr
 ### Dover
 
 ```commandline
-python collect_data.py DoverDistrictCouncil https://collections.dover.gov.uk/property -s -u XXXXXXXX
+python collect_data.py DoverDistrictCouncil https://portal.waste.dover.gov.uk -s -u XXXXXXXX -p "XXXX XXX"
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-u` - UPRN
+*   `-p` - postcode
 
-Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Pass postcode and/or UPRN. Uses portal.waste.dover.gov.uk API (councilId 39).
 
 ***
 
@@ -1596,15 +1687,17 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Dumfries and Galloway Council
 
 ```commandline
-python collect_data.py DumfriesandGallowayCouncil https://www.dumfriesandgalloway.gov.uk -s -u XXXXXXXX
+python collect_data.py DumfriesandGallowayCouncil https://www.dumfriesandgalloway.gov.uk -s -u XXXXXXXX -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
 
-Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+Note: Provide your postcode and house number/name. UPRN is also accepted but no longer required.
 
 ***
 
@@ -1666,21 +1759,6 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 
 ***
 
-### Eastbourne
-
-```commandline
-python collect_data.py EastbourneBoroughCouncil https://www.lewes-eastbourne.gov.uk/article/1158/When-is-my-bin-collection-day -s -u XXXXXXXX
-```
-
-Additional parameters:
-
-*   `-s` - skip get URL
-*   `-u` - UPRN
-
-Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
-
-***
-
 ### East Cambridgeshire
 
 ```commandline
@@ -1699,15 +1777,17 @@ Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyadd
 ### East Devon
 
 ```commandline
-python collect_data.py EastDevonDC https://eastdevon.gov.uk/recycling-and-waste/recycling-waste-information/when-is-my-bin-collected/ -s -u XXXXXXXX
+python collect_data.py EastDevonDC https://eastdevon.gov.uk/recycling-and-waste/recycling-waste-information/when-is-my-bin-collected/ -s -u XXXXXXXX -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
 
-Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Provide your postcode and house number/name. UPRN is also accepted but no longer required.
 
 ***
 
@@ -1722,6 +1802,20 @@ Additional parameters:
 *   `-u` - UPRN
 
 Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+***
+
+### East Hampshire
+
+```commandline
+python collect_data.py EastHampshireDC https://www.easthants.gov.uk -s -p "XXXX XXX" -n XX
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
+*   `-n` - house number
 
 ***
 
@@ -1834,6 +1928,21 @@ Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.
 
 ***
 
+### Eastbourne
+
+```commandline
+python collect_data.py EastbourneBoroughCouncil https://www.lewes-eastbourne.gov.uk/article/1158/When-is-my-bin-collection-day -s -u XXXXXXXX
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+***
+
 ### Eastleigh
 
 ```commandline
@@ -1917,7 +2026,7 @@ Note: Pass the house number and postcode in their respective parameters. This pa
 python collect_data.py EnvironmentFirst https://environmentfirst.co.uk/house.php?uprn=XXXXXXXXXX
 ```
 
-Note: For properties with collections managed by Environment First, such as Lewes and Eastbourne. Replace the XXXXXXXXXX with the UPRN of your property—you can use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find this.
+Note: For properties with collections managed by Environment First, such as Lewes and Eastbourne. Replace the XXXXXXXXXX with the UPRN of your propertyï¿½you can use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find this.
 
 ***
 
@@ -2184,6 +2293,16 @@ Note: Pass the house number, postcode, and UPRN in their respective parameters. 
 
 ***
 
+### Google Calendar (Public)
+
+```commandline
+python collect_data.py GooglePublicCalendarCouncil https://calendar.google.com/calendar/ical/0d775884b4db6a7bae5204f06dae113c1a36e505b25991ebc27c6bd42edf5b5e%40group.calendar.google.com/public/basic.ics
+```
+
+Note: The URL should be the public ics file URL for the public Google calendar. See https://support.google.com/calendar/answer/37083?sjid=7202815583021446882-EU. Councils that currently need this are Trafford.
+
+***
+
 ### Gosport Borough Council
 
 ```commandline
@@ -2196,16 +2315,6 @@ Additional parameters:
 *   `-p` - postcode
 
 Note: Pass the postcode parameter. This parser uses the Supatrak API.
-
-***
-
-### Google Calendar (Public)
-
-```commandline
-python collect_data.py GooglePublicCalendarCouncil https://calendar.google.com/calendar/ical/0d775884b4db6a7bae5204f06dae113c1a36e505b25991ebc27c6bd42edf5b5e%40group.calendar.google.com/public/basic.ics
-```
-
-Note: The URL should be the public ics file URL for the public Google calendar. See https://support.google.com/calendar/answer/37083?sjid=7202815583021446882-EU. Councils that currently need this are Trafford.
 
 ***
 
@@ -2502,7 +2611,7 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Horsham
 
 ```commandline
-python collect_data.py HorshamDistrictCouncil https://www.horsham.gov.uk/waste-recycling-and-bins/household-bin-collections/check-your-bin-collection-day -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py HorshamDistrictCouncil https://satellite.horsham.gov.uk -s -u XXXXXXXX -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
@@ -2510,9 +2619,9 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 *   `-p` - postcode
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+*   `-n` - house number
 
-Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search). This parser requires a Selenium webdriver.
+Note: Provide postcode and house number. UPRN (12-digit with leading zeros) also accepted. No Selenium needed.
 
 ***
 
@@ -2563,6 +2672,20 @@ Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyadd
 
 ***
 
+### Inverclyde
+
+```commandline
+python collect_data.py InverclydeCouncil https://www.inverclyde.gov.uk -s -p "XXXX XXX" -n XX
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
+*   `-n` - house number
+
+***
+
 ### Ipswich
 
 ```commandline
@@ -2589,6 +2712,20 @@ Additional parameters:
 *   `-u` - UPRN
 
 Note: Pass either UPRN or postcode/house number. URL is not used.
+
+***
+
+### Isle of Wight
+
+```commandline
+python collect_data.py IsleOfWightCouncil https://www.iow.gov.uk -s -u XXXXXXXX -w http://HOST:PORT/
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-u` - UPRN
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 ***
 
@@ -2744,15 +2881,16 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### City of Lincoln
 
 ```commandline
-python collect_data.py LincolnCouncil https://lincoln.gov.uk -u XXXXXXXX -p "XXXX XXX"
+python collect_data.py LincolnCouncil https://lincoln.gov.uk -u XXXXXXXX -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-u` - UPRN
 *   `-p` - postcode
+*   `-n` - house number
 
-Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+Note: Provide your postcode and house number. UPRN is also accepted but no longer required.
 
 ***
 
@@ -2790,7 +2928,7 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Camden
 
 ```commandline
-python collect_data.py LondonBoroughCamdenCouncil https://environmentservices.camden.gov.uk/property -s -u XXXXXXXX -p "XXXX XXX"
+python collect_data.py LondonBoroughCamdenCouncil https://recyclingandrubbishcollections.camden.gov.uk -s -u XXXXXXXX -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
@@ -2798,8 +2936,9 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 *   `-p` - postcode
+*   `-n` - house number
 
-Note: Pass the property ID as UPRN. Find your property at https://www.camden.gov.uk/check-collection-day then use the property ID from the URL (e.g., https://environmentservices.camden.gov.uk/property/5063139).
+Note: Provide your postcode and house number. UPRN is also accepted but no longer required.
 
 ***
 
@@ -2910,16 +3049,16 @@ Note: Pass the UPRN and postcode. To get the UPRN, you can use [FindMyAddress](h
 ### Richmond upon Thames
 
 ```commandline
-python collect_data.py LondonBoroughOfRichmondUponThames https://www.richmond.gov.uk/services/waste_and_recycling/collection_days/ -s -n XX -w http://HOST:PORT/
+python collect_data.py LondonBoroughOfRichmondUponThames https://www.richmond.gov.uk/my_richmond -s -u XXXXXXXX -p "XXXX XXX"
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
-*   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+*   `-u` - UPRN
+*   `-p` - postcode
 
-Note: Pass the name of the street ONLY in the house number parameter, unfortunately post code's are not allowed.
+Note: Pass UPRN (used as PID) or postcode + house number. Street search is automatic.
 
 ***
 
@@ -2942,14 +3081,17 @@ Note: Follow the instructions [here](https://my.redbridge.gov.uk/RecycleRefuse) 
 ### Sutton
 
 ```commandline
-python collect_data.py LondonBoroughSutton https://waste-services.sutton.gov.uk/waste -u XXXXXXXX
+python collect_data.py LondonBoroughSutton https://waste-services.sutton.gov.uk/waste -s -u XXXXXXXX -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
+*   `-s` - skip get URL
 *   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
 
-Note: You will need to find your unique property reference by going to (https://waste-services.sutton.gov.uk/waste), entering your details and then using the 7 digit reference in the URL as your UPRN
+Note: Provide postcode and house number. Sutton-specific UPRN (from URL) also accepted.
 
 ***
 
@@ -3073,18 +3215,33 @@ Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.
 
 ***
 
+### Merthyr Tydfil County Borough
+
+```commandline
+python collect_data.py MerthyrTydfilCountyBoroughCouncil https://www.merthyr.gov.uk -s -p "XXXX XXX"
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
+
+***
+
 ### Merton
 
 ```commandline
-python collect_data.py MertonCouncil https://fixmystreet.merton.gov.uk/waste/ -s -u XXXXXXXX
+python collect_data.py MertonCouncil https://fixmystreet.merton.gov.uk/waste/ -s -u XXXXXXXX -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
 
-Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Provide postcode and house number. Merton-specific UPRN also accepted.
 
 ***
 
@@ -3151,6 +3308,23 @@ Note: Pass the name of the street with the house number parameter, wrapped in do
 
 ***
 
+### Mid Ulster
+
+```commandline
+python collect_data.py MidUlsterDistrictCouncil https://www.midulstercouncil.org -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
+*   `-n` - house number
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the full address of the house postcode as displayed on the site. This parser requires a Selenium webdriver.
+
+***
+
 ### Middlesbrough
 
 ```commandline
@@ -3179,23 +3353,6 @@ Additional parameters:
 *   `-n` - house number
 
 Note: Pass the house name/number wrapped in double quotes along with the postcode parameter.
-
-***
-
-### Mid Ulster
-
-```commandline
-python collect_data.py MidUlsterDistrictCouncil https://www.midulstercouncil.org -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
-```
-
-Additional parameters:
-
-*   `-s` - skip get URL
-*   `-p` - postcode
-*   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
-
-Note: Pass the full address of the house postcode as displayed on the site. This parser requires a Selenium webdriver.
 
 ***
 
@@ -3246,12 +3403,14 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Moray
 
 ```commandline
-python collect_data.py MorayCouncil https://bindayfinder.moray.gov.uk/ -u XXXXXXXX
+python collect_data.py MorayCouncil https://bindayfinder.moray.gov.uk/ -u XXXXXXXX -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
 
 Note: Find your property ID by going to (https://bindayfinder.moray.gov.uk), search for your property and extracting the ID from the URL. i.e. (https://bindayfinder.moray.gov.uk/disp\_bins.php?id=00028841)
 
@@ -3543,6 +3702,22 @@ Note: Pass only the UPRN (no postcode). You can find the UPRN using [FindMyAddre
 
 ***
 
+### North Warwickshire
+
+```commandline
+python collect_data.py NorthWarwickshireBoroughCouncil https://www.northwarks.gov.uk -s -u XXXXXXXX -w http://HOST:PORT/
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-u` - UPRN
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+
+***
+
 ### North West Leicestershire
 
 ```commandline
@@ -3586,22 +3761,6 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 *   `-p` - postcode
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
-
-Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
-
-***
-
-### North Warwickshire
-
-```commandline
-python collect_data.py NorthWarwickshireBoroughCouncil https://www.northwarks.gov.uk -s -u XXXXXXXX -w http://HOST:PORT/
-```
-
-Additional parameters:
-
-*   `-s` - skip get URL
-*   `-u` - UPRN
 *   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
@@ -3677,6 +3836,19 @@ Note: Replace UPRN in URL with your own UPRN.
 
 ***
 
+### Orkney Islands
+
+```commandline
+python collect_data.py OrkneyIslandsCouncil https://www.orkney.gov.uk -s -p "XXXX XXX"
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
+
+***
+
 ### Oxford
 
 ```commandline
@@ -3702,6 +3874,20 @@ Note: Replace XXXXXXXX with your UPRN. You will need to use [FindMyAddress](http
 
 ***
 
+### Perth and Kinross
+
+```commandline
+python collect_data.py PerthAndKinrossCouncil https://www.pkc.gov.uk -u XXXXXXXX
+```
+
+Additional parameters:
+
+*   `-u` - UPRN
+
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+
+***
+
 ### Peterborough
 
 ```commandline
@@ -3716,20 +3902,6 @@ Additional parameters:
 *   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Pass the full address as it appears o nthe Peterborough website and postcode in their respective parameters. This parser requires a Selenium webdriver.
-
-***
-
-### Perth and Kinross
-
-```commandline
-python collect_data.py PerthAndKinrossCouncil https://www.pkc.gov.uk -u XXXXXXXX
-```
-
-Additional parameters:
-
-*   `-u` - UPRN
-
-Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
 
 ***
 
@@ -4046,6 +4218,21 @@ Note: Pass the UPRN. You will need to use [FindMyAddress](https://www.findmyaddr
 
 ***
 
+### Scottish Borders
+
+```commandline
+python collect_data.py ScottishBordersCouncil https://www.scotborders.gov.uk -s -u XXXXXXXX -p "XXXX XXX" -n XX
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
+
+***
+
 ### Sefton
 
 ```commandline
@@ -4081,10 +4268,30 @@ Note: Pass the house name/number in the `house_number` parameter, wrapped in dou
 ### Sheffield
 
 ```commandline
-python collect_data.py SheffieldCityCouncil https://wasteservices.sheffield.gov.uk/property/XXXXXXXXXXX
+python collect_data.py SheffieldCityCouncil https://wasteservices.sheffield.gov.uk -s -u XXXXXXXX -p "XXXX XXX" -n XX
 ```
 
-Note: Follow the instructions [here](https://wasteservices.sheffield.gov.uk/) until you get the 'Your bin collection dates and services' page, then copy the URL and replace the URL in the command.
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
+
+Note: Provide your postcode and house number. UPRN is also accepted but no longer required.
+
+***
+
+### Shetland Islands
+
+```commandline
+python collect_data.py ShetlandIslandsCouncil https://www.shetland.gov.uk -s -p "XXXX XXX"
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
 
 ***
 
@@ -4176,14 +4383,17 @@ Note: Provide your house number in the `house_number` parameter and postcode in 
 ### South Derbyshire
 
 ```commandline
-python collect_data.py SouthDerbyshireDistrictCouncil https://maps.southderbyshire.gov.uk/iShareLIVE.web//getdata.aspx?RequestType=LocalInfo&ms=mapsources/MyHouse&format=JSONP&group=Recycling%20Bins%20and%20Waste|Next%20Bin%20Collections&uid=XXXXXXXX -u XXXXXXXX
+python collect_data.py SouthDerbyshireDistrictCouncil https://maps.southderbyshire.gov.uk/iShareLIVE.web//getdata.aspx -s -u XXXXXXXX -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
+*   `-s` - skip get URL
 *   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
 
-Note: Replace `XXXXXXXX` with your UPRN. You can find your UPRN using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Provide your postcode and house number. UPRN is also accepted but no longer required.
 
 ***
 
@@ -4346,6 +4556,19 @@ Additional parameters:
 *   `-u` - UPRN
 
 Note: Pass the UPRN. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search).
+
+***
+
+### Southend-on-Sea City
+
+```commandline
+python collect_data.py SouthendOnSeaCityCouncil https://www.southend.gov.uk -s -u XXXXXXXX
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-u` - UPRN
 
 ***
 
@@ -4631,6 +4854,22 @@ Note: Provide your UPRN. You can find it using [FindMyAddress](https://www.findm
 
 ***
 
+### Tamworth Borough
+
+```commandline
+python collect_data.py TamworthBoroughCouncil https://www.tamworth.gov.uk -s -u XXXXXXXX -p "XXXX XXX"
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-u` - UPRN
+*   `-p` - postcode
+
+Note: Uses the Lichfield District Council shared portal. Provide your UPRN.
+
+***
+
 ### Tandridge
 
 ```commandline
@@ -4676,21 +4915,6 @@ Note: Provide your UPRN. Find it using [FindMyAddress](https://www.findmyaddress
 
 ***
 
-### Tewkesbury
-
-```commandline
-python collect_data.py TewkesburyBoroughCouncil https://tewkesbury.gov.uk/services/waste-and-recycling/ -s -u XXXXXXXX
-```
-
-Additional parameters:
-
-*   `-s` - skip get URL
-*   `-u` - UPRN
-
-Note: Provide your UPRN. Find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
-
-***
-
 ### Tendring
 
 ```commandline
@@ -4722,6 +4946,21 @@ Additional parameters:
 *   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Provide your house number and postcode
+
+***
+
+### Tewkesbury
+
+```commandline
+python collect_data.py TewkesburyBoroughCouncil https://tewkesbury.gov.uk/services/waste-and-recycling/ -s -u XXXXXXXX
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-u` - UPRN
+
+Note: Provide your UPRN. Find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
 
 ***
 
@@ -4806,6 +5045,21 @@ Note: Provide your UPRN. Use [FindMyAddress](https://www.findmyaddress.co.uk/sea
 
 ***
 
+### Torfaen
+
+```commandline
+python collect_data.py TorfaenCouncil https://www.torfaen.gov.uk -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
+*   `-n` - house number
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+***
+
 ### Torridge
 
 ```commandline
@@ -4818,6 +5072,21 @@ Additional parameters:
 *   `-u` - UPRN
 
 Note: Provide your UPRN.
+
+***
+
+### Tower Hamlets
+
+```commandline
+python collect_data.py TowerHamletsCouncil https://www.towerhamlets.gov.uk -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-u` - UPRN
+*   `-p` - postcode
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 ***
 
@@ -4856,15 +5125,17 @@ Note: Provide your full address in the `house_number` parameter and your postcod
 ### The Vale of Glamorgan
 
 ```commandline
-python collect_data.py ValeofGlamorganCouncil https://www.valeofglamorgan.gov.uk/en/living/Recycling-and-Waste/ -s -u XXXXXXXX
+python collect_data.py ValeofGlamorganCouncil https://www.valeofglamorgan.gov.uk/en/living/Recycling-and-Waste/ -s -u XXXXXXXX -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
 
-Note: Provide your UPRN. Find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Provide your postcode and house number. UPRN is also accepted but no longer required.
 
 ***
 
@@ -5045,6 +5316,23 @@ Note: Provide your house number in the `house_number` parameter and postcode in 
 
 ***
 
+### West Devon
+
+```commandline
+python collect_data.py WestDevonBoroughCouncil https://westdevon.fccenvironment.co.uk -u XXXXXXXX -p "XXXX XXX" -n XX -w http://HOST:PORT/
+```
+
+Additional parameters:
+
+*   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Provide postcode and house number, or UPRN.
+
+***
+
 ### West Dunbartonshire
 
 ```commandline
@@ -5110,14 +5398,16 @@ Note: Provide your house name/number in the `house_number` parameter (wrapped in
 ### Westmorland and Furness
 
 ```commandline
-python collect_data.py WestMorlandAndFurness https://www.westmorlandandfurness.gov.uk/ -u XXXXXXXX
+python collect_data.py WestMorlandAndFurness https://www.westmorlandandfurness.gov.uk/ -u XXXXXXXX -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
 
-Note: Provide your UPRN. You can find your UPRN using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Provide your postcode and house number. UPRN is also accepted but no longer required.
 
 ***
 
@@ -5166,6 +5456,19 @@ Additional parameters:
 *   `-p` - postcode
 
 Note: Provide your UPRN and postcode. You can find your UPRN using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+
+***
+
+### Westminster City
+
+```commandline
+python collect_data.py WestminsterCityCouncil https://transact.westminster.gov.uk/env/streetsearch.aspx -s -u XXXXXXXX
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-u` - UPRN
 
 ***
 
@@ -5286,15 +5589,16 @@ Note: Provide your house number in the `house_number` parameter and postcode in 
 ### Wolverhampton
 
 ```commandline
-python collect_data.py WolverhamptonCityCouncil https://www.wolverhampton.gov.uk -u XXXXXXXX -p "XXXX XXX"
+python collect_data.py WolverhamptonCityCouncil https://www.wolverhampton.gov.uk -u XXXXXXXX -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-u` - UPRN
 *   `-p` - postcode
+*   `-n` - house number
 
-Note: Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find your UPRN.
+Note: Provide your postcode and house number. UPRN is also accepted but no longer required.
 
 ***
 
@@ -5365,15 +5669,16 @@ Note: Provide your UPRN. Find your UPRN using [FindMyAddress](https://www.findmy
 ### Wyre Forest
 
 ```commandline
-python collect_data.py WyreForestDistrictCouncil https://www.wyreforestdc.gov.uk -s -n XX
+python collect_data.py WyreForestDistrictCouncil http://www.wyreforest.gov.uk/querybin.asp -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
+*   `-p` - postcode
 *   `-n` - house number
 
-Note: Use the House Number field to pass the DAY of the week for your collections. \[Monday/Tuesday/Wednesday/Thursday/Friday/Saturday/Sunday].
+Note: Use the House Number field to pass the STREET NAME (e.g. Lea Street). Postcode is also required.
 
 ***
 
