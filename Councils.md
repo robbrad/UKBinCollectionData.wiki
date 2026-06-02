@@ -1985,7 +1985,7 @@ Additional parameters:
 *   `-p` - postcode
 *   `-n` - house number
 
-Note: Use the House Number field to pass the DAY of the week for your collections. Monday/Tuesday/Wednesday/Thursday/Friday. Use the 'postcode' field to pass the WEEK for your collection. \[Week 1/Week 2]
+Note: Provide your postcode and house number (or street name). The scraper resolves your collection schedule automatically via the Edinburgh directory.
 
 ***
 
@@ -3343,7 +3343,7 @@ Note: Pass the entire address without postcode as it appears when you type it on
 ### Midlothian
 
 ```commandline
-python collect_data.py MidlothianCouncil https://www.midlothian.gov.uk/info/1054/bins_and_recycling/343/bin_collection_days -s -p "XXXX XXX" -n XX
+python collect_data.py MidlothianCouncil https://www.midlothian.gov.uk/info/1054/bins_and_recycling/343/bin_collection_days -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
 
 Additional parameters:
@@ -3351,6 +3351,7 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-p` - postcode
 *   `-n` - house number
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Pass the house name/number wrapped in double quotes along with the postcode parameter.
 
@@ -5008,7 +5009,7 @@ Additional parameters:
 *   `-p` - postcode
 *   `-n` - house number
 
-Note: Use the House Number field to pass the DAY of the week for your collections. \[Monday/Tuesday/Wednesday/Thursday/Friday]. Use the 'postcode' field to pass the ROUND (wrapped in quotes) for your collections. \[Round A/Round B].
+Note: Provide your postcode and house number (or street name). The scraper resolves your collection schedule automatically via the Thurrock directory.
 
 ***
 
