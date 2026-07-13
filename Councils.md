@@ -748,11 +748,12 @@ Note: Provide your UPRN. Use [FindMyAddress](https://www.findmyaddress.co.uk/sea
 ### Birmingham
 
 ```commandline
-python collect_data.py BirminghamCityCouncil https://www.birmingham.gov.uk/xfp/form/619 -u XXXXXXXX -p "XXXX XXX"
+python collect_data.py BirminghamCityCouncil https://www.birmingham.gov.uk/info/50388/check_your_collection_day -s -u XXXXXXXX -p "XXXX XXX"
 ```
 
 Additional parameters:
 
+*   `-s` - skip get URL
 *   `-u` - UPRN
 *   `-p` - postcode
 
@@ -1748,14 +1749,16 @@ Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyadd
 ### East Ayrshire
 
 ```commandline
-python collect_data.py EastAyrshireCouncil https://www.east-ayrshire.gov.uk -u XXXXXXXX
+python collect_data.py EastAyrshireCouncil https://www.east-ayrshire.gov.uk -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
-*   `-u` - UPRN
+*   `-s` - skip get URL
+*   `-p` - postcode
+*   `-n` - house number
 
-Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+Note: Pass postcode and house number or full address. Uses the ReCollect API.
 
 ***
 
@@ -2132,7 +2135,7 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 
-Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Fenland's API only understands its own numeric PremiseID, not a national UPRN. Look up your PremiseID at https://bins.azurewebsites.net/api/getaddress?postcode={your postcode} and pass it in the uprn parameter, or pass postcode (and optionally house\_number/paon) instead.
 
 ***
 
@@ -2549,7 +2552,7 @@ Note: Provide your house number in the `house_number` parameter and postcode in 
 ### High Peak
 
 ```commandline
-python collect_data.py HighPeakCouncil https://www.highpeak.gov.uk/findyourbinday -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py HighPeakCouncil https://bins.highpeak.gov.uk/PublicDashboard -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
 
 Additional parameters:
@@ -3032,17 +3035,15 @@ Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyadd
 ### Lewisham
 
 ```commandline
-python collect_data.py LondonBoroughLewisham https://www.lewisham.gov.uk -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py LondonBoroughLewisham https://www.lewisham.gov.uk -s -u XXXXXXXX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-u` - UPRN
-*   `-p` - postcode
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the UPRN and postcode. To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Pass the UPRN. To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.uk/search).
 
 ***
 
@@ -3469,10 +3470,16 @@ Note: Replace XXXXXXXX with your UPRN.
 ### Newcastle upon Tyne
 
 ```commandline
-python collect_data.py NewcastleCityCouncil https://community.newcastle.gov.uk/my-neighbourhood/ajax/getBinsNew.php?uprn=XXXXXXXX
+python collect_data.py NewcastleCityCouncil https://new.newcastle.gov.uk/recycling-waste/check-your-bin-collection-day -s -p "XXXX XXX" -n XX
 ```
 
-Note: Replace XXXXXXXX with your UPRN. UPRNs need to be 12 digits long so please pad the left hand side with 0s if your UPRN is not long enough
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
+*   `-n` - house number
+
+Note: Pass postcode and house number or full address. Uses the ReCollect API.
 
 ***
 
@@ -4448,15 +4455,17 @@ Note: Pass the UPRN and postcode in their respective parameters. This parser req
 ### South Kesteven District Council
 
 ```commandline
-python collect_data.py SouthKestevenDistrictCouncil https://pre.southkesteven.gov.uk/skdcNext/tempforms/checkmybin.aspx -s -p "XXXX XXX"
+python collect_data.py SouthKestevenDistrictCouncil https://www.southkesteven.gov.uk/binday -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-p` - postcode
+*   `-n` - house number
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Provide your postcode in the `postcode` parameter. The scraper uses requests-based form submission and OCR to parse calendar images for accurate bin type determination and green bin collection patterns.
+Note: Provide your house number or house name in the `house_number` parameter and your postcode in the `postcode` parameter. The parser navigates the postcode bin day checker on the council's `binday` page using Selenium and parses the resulting "Your Collections" tables. The returned bin types are normalized to `Grey Bin`, `Food Bin`, `Black Bin`, and `Purple Bin` for Home Assistant compatibility.
 
 ***
 
@@ -4763,7 +4772,7 @@ Note: Provide your UPRN and postcode. Replace the UPRN and postcode in the URL w
 ### Sunderland
 
 ```commandline
-python collect_data.py SunderlandCityCouncil https://webapps.sunderland.gov.uk/WEBAPPS/WSS/Sunderland_Portal/Forms/bindaychecker.aspx -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py SunderlandCityCouncil https://www.sunderland.gov.uk/article/12142/Find-your-bin-collection-day -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
@@ -4771,9 +4780,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-p` - postcode
 *   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Provide your house number (without quotes) and postcode (wrapped in double quotes with a space).
+Note: Provide your house number and postcode. The council's site is behind Cloudflare bot management, so this parser needs a real local, non-headless Chrome (via undetected-chromedriver) rather than a remote Selenium grid - it will not work with the usual web\_driver/headless config.
 
 ***
 
@@ -5064,7 +5072,7 @@ Additional parameters:
 ### Torridge
 
 ```commandline
-python collect_data.py TorridgeDistrictCouncil https://collections-torridge.azurewebsites.net/WebService2.asmx -s -u XXXXXXXX
+python collect_data.py TorridgeDistrictCouncil https://torridgedc-self.achieveservice.com -s -u XXXXXXXX
 ```
 
 Additional parameters:
