@@ -3279,7 +3279,7 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Mid Suffolk
 
 ```commandline
-python collect_data.py MidSuffolkDistrictCouncil https://www.midsuffolk.gov.uk -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py MidSuffolkDistrictCouncil https://www.midsuffolk.gov.uk/check-your-collection-day -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
 
 Additional parameters:
