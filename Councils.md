@@ -2467,15 +2467,16 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Haringey
 
 ```commandline
-python collect_data.py HaringeyCouncil https://wastecollections.haringey.gov.uk/property -s -u XXXXXXXX
+python collect_data.py HaringeyCouncil https://wastecollections.haringey.gov.uk/property -s -u XXXXXXXX -p "XXXX XXX"
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-u` - UPRN
+*   `-p` - postcode
 
-Note: Pass the UPRN, which can be found at `https://wastecollections.haringey.gov.uk/property/{uprn}`.
+Note: Pass the postcode, and either the UPRN or the house number to disambiguate. Find your UPRN by searching your postcode at `https://wastecollections.haringey.gov.uk`.
 
 ***
 
@@ -4381,16 +4382,16 @@ Note: Follow the instructions [here](https://bins.shropshire.gov.uk/) until you 
 ### Slough
 
 ```commandline
-python collect_data.py SloughBoroughCouncil https://www.slough.gov.uk/bin-collections -s -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py SloughBoroughCouncil https://waste.slough.gov.uk/PublicDashboard -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-p` - postcode
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+*   `-n` - house number
 
-Note: Pass the UPRN and postcode in their respective parameters. This parser requires a Selenium webdriver.
+Note: Pass the postcode, and either the UPRN or the house number to disambiguate.
 
 ***
 
@@ -4851,7 +4852,7 @@ Additional parameters:
 *   `-p` - postcode
 *   `-n` - house number
 
-Note: Provide your house number and postcode. The council's site is behind Cloudflare bot management, so this parser needs a real local, non-headless Chrome (via undetected-chromedriver) rather than a remote Selenium grid - it will not work with the usual web\_driver/headless config.
+Note: Provide your house number and postcode.
 
 ***
 
