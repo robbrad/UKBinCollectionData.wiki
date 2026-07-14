@@ -3786,17 +3786,16 @@ Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyadd
 ### North West Leicestershire
 
 ```commandline
-python collect_data.py NorthWestLeicestershire https://www.nwleics.gov.uk/pages/collection_information -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py NorthWestLeicestershire https://www.nwleics.gov.uk/pages/collection_information -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
-*   `-u` - UPRN
 *   `-p` - postcode
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+*   `-n` - house number
 
-Note: Pass the postcode and UPRN. This parser requires a Selenium webdriver.
+Note: Pass the postcode and house number. No UPRN or Selenium webdriver needed.
 
 ***
 
