@@ -102,7 +102,7 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Dumfries and Galloway Council](#dumfries-and-galloway-council)
 *   [Dundee City](#dundee-city)
 *   [County Durham](#county-durham)
-*   [Ealing](#ealing)
+*   [Ealing (deprecated, use LondonBoroughEaling)](#ealing-\(deprecated,-use-londonboroughealing\))
 *   [East Ayrshire](#east-ayrshire)
 *   [East Cambridgeshire](#east-cambridgeshire)
 *   [East Devon](#east-devon)
@@ -1752,7 +1752,7 @@ Note: Pass the UPRN. You will need to use [FindMyAddress](https://www.findmyaddr
 
 ***
 
-### Ealing
+### Ealing (deprecated, use LondonBoroughEaling)
 
 ```commandline
 python collect_data.py EalingCouncil https://www.ealing.gov.uk/site/custom_scripts/WasteCollectionWS/home/FindCollection -s -u XXXXXXXX
@@ -1763,7 +1763,7 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 
-Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Deprecated duplicate of LondonBoroughEaling (#1884) - kept only for existing users' saved config. New setups should pick "Ealing" (LondonBoroughEaling) instead.
 
 ***
 
