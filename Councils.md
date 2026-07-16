@@ -4009,7 +4009,7 @@ Note: Pass the postcode and UPRN. This parser requires a Selenium webdriver.
 ### Powys
 
 ```commandline
-python collect_data.py PowysCouncil https://www.powys.gov.uk -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py PowysCouncil https://en.powys.gov.uk/binday -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
@@ -4017,7 +4017,6 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-p` - postcode
 *   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 ***
 
