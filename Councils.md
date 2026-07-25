@@ -783,7 +783,7 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Blackburn with Darwen
 
 ```commandline
-python collect_data.py BlackburnCouncil https://www.blaby.gov.uk -s -u XXXXXXXX
+python collect_data.py BlackburnCouncil https://www.blackburn.gov.uk -s -u XXXXXXXX
 ```
 
 Additional parameters:
@@ -1205,7 +1205,7 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Cardiff
 
 ```commandline
-python collect_data.py CardiffCouncil https://www.gov.uk -s -u XXXXXXXX
+python collect_data.py CardiffCouncil https://www.cardiff.gov.uk -s -u XXXXXXXX
 ```
 
 Additional parameters:
@@ -2152,15 +2152,16 @@ Note: Pass the UPRN in the uprn parameter.
 ### Fenland
 
 ```commandline
-python collect_data.py FenlandDistrictCouncil https://www.fenland.gov.uk/article/13114/ -s -u XXXXXXXX
+python collect_data.py FenlandDistrictCouncil https://www.fenland.gov.uk/article/13114/ -s -u XXXXXXXX -p "XXXX XXX"
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-u` - UPRN
+*   `-p` - postcode
 
-Note: Fenland's API only understands its own numeric PremiseID, not a national UPRN. Look up your PremiseID at https://bins.azurewebsites.net/api/getaddress?postcode={your postcode} and pass it in the uprn parameter, or pass postcode (and optionally house\_number/paon) instead.
+Note: Fenland's API only understands its own numeric PremiseID, not a national UPRN. Provide your postcode and this integration will resolve it to the PremiseID automatically. The uprn field is only used as a direct PremiseID override when no postcode is set.
 
 ***
 
