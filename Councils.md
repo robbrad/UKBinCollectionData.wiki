@@ -139,9 +139,9 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Gedling](#gedling)
 *   [Glasgow City](#glasgow-city)
 *   [Gloucester](#gloucester)
+*   [Gravesham](#gravesham)
 *   [Google Calendar (Public)](#google-calendar-\(public\))
 *   [Gosport Borough Council](#gosport-borough-council)
-*   [Gravesham](#gravesham)
 *   [Great Yarmouth](#great-yarmouth)
 *   [Guildford](#guildford)
 *   [Gwynedd](#gwynedd)
@@ -2262,7 +2262,7 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Gateshead
 
 ```commandline
-python collect_data.py GatesheadCouncil https://www.gateshead.gov.uk/ -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py GatesheadCouncil https://www.gateshead.gov.uk/article/3150/Bin-collection-day-checker -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
@@ -2270,9 +2270,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-p` - postcode
 *   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the house name/number and postcode in their respective parameters. This parser requires a Selenium webdriver.
+Note: Pass the house name/number and postcode in their respective parameters.
 
 ***
 
@@ -2324,6 +2323,22 @@ Note: Pass the house number, postcode, and UPRN in their respective parameters. 
 
 ***
 
+### Gravesham
+
+```commandline
+python collect_data.py GraveshamBoroughCouncil https://my.gravesham.gov.uk -s -p "XXXX XXX" -n XX
+```
+
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
+*   `-n` - house number
+
+Note: Pass your postcode and house number in their respective parameters, or alternatively a UPRN found via [FindMyAddress](https://www.findmyaddress.co.uk/search).
+
+***
+
 ### Google Calendar (Public)
 
 ```commandline
@@ -2350,21 +2365,6 @@ Additional parameters:
 *   `-p` - postcode
 
 Note: Pass the postcode parameter. This parser uses the Supatrak API.
-
-***
-
-### Gravesham
-
-```commandline
-python collect_data.py GraveshamBoroughCouncil https://www.gravesham.gov.uk -s -u XXXXXXXX
-```
-
-Additional parameters:
-
-*   `-s` - skip get URL
-*   `-u` - UPRN
-
-Note: Pass the UPRN. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search).
 
 ***
 
@@ -2640,15 +2640,16 @@ Note: Pass the postcode and the full address as it appears in the address pulldo
 ### Hinckley and Bosworth
 
 ```commandline
-python collect_data.py HinckleyandBosworthBoroughCouncil https://www.hinckley-bosworth.gov.uk -s -u XXXXXXXX
+python collect_data.py HinckleyandBosworthBoroughCouncil https://www.hinckley-bosworth.gov.uk -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
-*   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
 
-Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+Note: Pass your postcode and house number/name.
 
 ***
 
@@ -3519,7 +3520,7 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 
-Note: Replace XXXXXXXX with your UPRN.
+Note: Pass your property's PID (labelled UPRN here) on its own, or a postcode and house number to search instead.
 
 ***
 
