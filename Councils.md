@@ -2764,14 +2764,17 @@ Note: Pass either UPRN or postcode/house number. URL is not used.
 ### Isle of Wight
 
 ```commandline
-python collect_data.py IsleOfWightCouncil https://www.iow.gov.uk -s -u XXXXXXXX -w http://HOST:PORT/
+python collect_data.py IsleOfWightCouncil https://digitalservices.iow.gov.uk/wasteday -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
-*   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
 *   `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass your postcode and house number/name in their respective parameters.
 
 ***
 
@@ -3908,13 +3911,15 @@ Note: Replace UPRN in URL with your own UPRN.
 ### Orkney Islands
 
 ```commandline
-python collect_data.py OrkneyIslandsCouncil https://www.orkney.gov.uk -s -p "XXXX XXX"
+python collect_data.py OrkneyIslandsCouncil https://www.orkney.gov.uk -s -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
-*   `-p` - postcode
+*   `-n` - house number
+
+Note: Pass a street, area, or island name (e.g. 'Kirkwall') in the house number parameter. Search at https://www.orkney.gov.uk/mybins to find your area.
 
 ***
 
