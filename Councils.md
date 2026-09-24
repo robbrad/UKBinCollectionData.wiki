@@ -4545,10 +4545,15 @@ Note: Provide your house number or house name in the `house_number` parameter an
 ### South Lanarkshire
 
 ```commandline
-python collect_data.py SouthLanarkshireCouncil https://www.southlanarkshire.gov.uk/directory_record/XXXXX/XXXXX
+python collect_data.py SouthLanarkshireCouncil https://www.southlanarkshire.gov.uk/xfp/form/831 -s -p "XXXX XXX"
 ```
 
-Note: Follow the instructions [here](https://www.southlanarkshire.gov.uk/info/200156/bins_and_recycling/1670/bin_collections_and_calendar) until you get the page that shows the weekly collections for your street, then copy the URL and replace the URL in the command.
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
+
+Note: Pass your postcode. If your postcode has more than one address, also pass the house name/number as paon.
 
 ***
 
