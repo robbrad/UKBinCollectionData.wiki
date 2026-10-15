@@ -1497,10 +1497,10 @@ Note: Pass the full address in the house number and postcode in
 ### Coventry
 
 ```commandline
-python collect_data.py CoventryCityCouncil https://www.coventry.gov.uk/directory_record/XXXXXX/XXXXXX
+python collect_data.py CoventryCityCouncil https://www.coventry.gov.uk/XXXXXX
 ```
 
-Note: Follow the instructions [here](https://www.coventry.gov.uk/bin-collection-calendar) until you get the page that shows the weekly collections for your address then copy the URL and replace the URL in the command.
+Note: Use 'Find your collection day by postcode' at https://www.coventry.gov.uk/bin-collection-calendar, then follow the link to your full bin collection calendar and use that page's URL.
 
 ***
 
@@ -4150,10 +4150,16 @@ Note: Provide your UPRN and postcode. You can find your UPRN using [FindMyAddres
 ### Rochford
 
 ```commandline
-python collect_data.py RochfordCouncil https://www.rochford.gov.uk/online-bin-collections-calendar
+python collect_data.py RochfordCouncil https://www.rochford.gov.uk/bins-and-collections -s -p "XXXX XXX" -n XX
 ```
 
-Note: No extra parameters are required. Dates presented should be read as 'week commencing'.
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
+*   `-n` - house number
+
+Note: Provide your postcode and house number/name to get exact collection dates (UPRN can be used instead of house number to select the address). If no postcode is supplied, the district-wide calendar at https://www.rochford.gov.uk/online-bin-collections-calendar is used instead, and dates should be read as 'week commencing'.
 
 ***
 
@@ -5170,7 +5176,7 @@ Note: Provide your UPRN.
 ### Tower Hamlets
 
 ```commandline
-python collect_data.py TowerHamletsCouncil https://www.towerhamlets.gov.uk -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py TowerHamletsCouncil https://www.towerhamlets.gov.uk -s -u XXXXXXXX -p "XXXX XXX"
 ```
 
 Additional parameters:
@@ -5178,7 +5184,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 *   `-p` - postcode
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Provide your UPRN, or your postcode and house number or name (-n). No web driver is needed.
 
 ***
 
