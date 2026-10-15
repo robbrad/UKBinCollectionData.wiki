@@ -134,7 +134,6 @@ This document is still a work in progress, don't worry if your council isn't lis
 *   [Flintshire](#flintshire)
 *   [Folkestone and Hythe](#folkestone-and-hythe)
 *   [Forest of Dean](#forest-of-dean)
-*   [Fylde](#fylde)
 *   [Gateshead](#gateshead)
 *   [Gedling](#gedling)
 *   [Glasgow City](#glasgow-city)
@@ -1647,15 +1646,17 @@ Note: Pass the UPRN and postcode. To get the UPRN, you can use [FindMyAddress](h
 ### Doncaster
 
 ```commandline
-python collect_data.py DoncasterCouncil https://www.doncaster.gov.uk/Compass/Entity/Launch/D3/ -s -u XXXXXXXX
+python collect_data.py DoncasterCouncil https://doncaster-wasterecycling.oncreate.app/w/webpage/bin-query -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
-*   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the UPRN. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Pass the house number (or house name) in the `house_number` parameter, wrapped in double quotes, and the postcode in the `postcode` parameter. The council's new waste app searches by postcode and property, so a UPRN is no longer accepted.
 
 ***
 
@@ -2244,21 +2245,6 @@ Note: Pass the full address in the house number and postcode parameters. This pa
 
 ***
 
-### Fylde
-
-```commandline
-python collect_data.py FyldeCouncil https://www.fylde.gov.uk -s -u XXXXXXXX
-```
-
-Additional parameters:
-
-*   `-s` - skip get URL
-*   `-u` - UPRN
-
-Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
-
-***
-
 ### Gateshead
 
 ```commandline
@@ -2507,7 +2493,7 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 
-Note: Pass the UPRN, which can be found at [this site](https://secure.harrogate.gov.uk/inmyarea). URL doesn't need to be passed.
+Note: Pass the UPRN, which can be found at [this site](https://secure.harrogate.gov.uk/inmyarea). URL doesn't need to be passed. Harrogate Borough Council was absorbed into North Yorkshire Council in 2023; this lookup still works, but if it stops, try the NorthYorkshire council instead.
 
 ***
 
@@ -2772,7 +2758,7 @@ Additional parameters:
 *   `-n` - house number
 *   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass your postcode and house number/name in their respective parameters.
+Note: Pass your postcode and house number/name in their respective parameters. The council only holds collection details for properties on a domestic round, so a non-domestic address returns no data. Dates come from the council's own round calendar PDF, which covers May to the following April and shows no collection on the two bank holidays that fall on a collection day (Christmas Day and New Year's Day in 2026/27).
 
 ***
 
@@ -3622,17 +3608,15 @@ Note: Pass the house number and postcode in their respective parameters. This pa
 ### North East Derbyshire
 
 ```commandline
-python collect_data.py NorthEastDerbyshireDistrictCouncil https://myselfservice.ne-derbyshire.gov.uk/service/Check_your_Bin_Day -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py NorthEastDerbyshireDistrictCouncil https://www.ne-derbyshire.gov.uk/bins-and-recycling/bin-collection-dates -s -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
-*   `-u` - UPRN
-*   `-p` - postcode
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+*   `-n` - house number
 
-Note: Pass the postcode and UPRN. This parser requires a Selenium webdriver.
+Note: BREAKING CHANGE: this council no longer uses a UPRN, a postcode or a Selenium webdriver - existing users must reconfigure. The council withdrew its per-address bin-day lookup, so collections are now read from the published North and South area calendars. Pass your collection area and your normal collection weekday in the house number field, separated by a comma, e.g. 'North, Monday' or 'Clay Cross, Friday'. The area is 'North' (Calendar A) or 'South' (Calendar B), or any settlement listed under 'Which calendar do I use?' on the council page; Sutton and Temple Normanton are on both calendars, so those residents must pass 'North' or 'South' explicitly. The calendars give one entry per week, so your weekday decides the dates; bank-holiday weeks are shifted a day later automatically, but the Christmas catch-up collections are not covered.
 
 ***
 
@@ -4663,6 +4647,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 
+Note: Provide your UPRN. If you don't know it, enter your postcode at `https://apps.cloud9technologies.com/southend/citizenmobile/openapi/addresses?postcode=SS1+1AA` and read it from the JSON.
+
 ***
 
 ### Southwark
@@ -4951,16 +4937,15 @@ Note: Provide your UPRN. You can find it using [FindMyAddress](https://www.findm
 ### Tamworth Borough
 
 ```commandline
-python collect_data.py TamworthBoroughCouncil https://www.tamworth.gov.uk -s -u XXXXXXXX -p "XXXX XXX"
+python collect_data.py TamworthBoroughCouncil https://www.tamworth.gov.uk -s -u XXXXXXXX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-u` - UPRN
-*   `-p` - postcode
 
-Note: Uses the Lichfield District Council shared portal. Provide your UPRN.
+Note: Uses the Lichfield District Council shared portal, which identifies properties by its own 9-digit reference rather than a national UPRN - FindMyAddress will not give you the right number. Enter your postcode on the [bin collection dates page](https://www.lichfielddc.gov.uk/homepage/6/bin-collection-dates), select your address, and take the `uprn=` value from the resulting page's address bar.
 
 ***
 
@@ -4982,15 +4967,15 @@ Note: Provide your UPRN. Use [FindMyAddress](https://www.findmyaddress.co.uk/sea
 ### Teignbridge
 
 ```commandline
-python collect_data.py TeignbridgeCouncil https://www.google.co.uk -u XXXXXXXX -w http://HOST:PORT/
+python collect_data.py TeignbridgeCouncil https://www.teignbridge.gov.uk/recycling-and-waste/bin-and-box-collections/when-are-my-bins-and-boxes-collected/ -s -u XXXXXXXX
 ```
 
 Additional parameters:
 
+*   `-s` - skip get URL
 *   `-u` - UPRN
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Provide Google as the URL as the real URL breaks the integration. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+Note: Provide the UPRN. You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find it. URL doesn't need to be passed.
 
 ***
 
