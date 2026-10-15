@@ -1382,7 +1382,7 @@ Additional parameters:
 *   `-n` - house number
 *   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Needs the full address and postcode as it appears on [this page](https://www.chichester.gov.uk/checkyourbinday).
+Note: Needs the full address and postcode as it appears on [this page](https://www.chichester.gov.uk/checkyourbinday). This council is behind Cloudflare Turnstile, which a headless browser cannot get past. It needs a real, visible Chrome window on the same machine, so it works from the CLI or API server on a desktop (or a Linux server with Xvfb and DISPLAY set) but NOT via a remote/headless Selenium grid, which is what the Home Assistant Selenium add-on provides.
 
 ***
 
@@ -1873,7 +1873,7 @@ Additional parameters:
 *   `-n` - house number
 *   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the house name/number and postcode in their respective parameters. This parser requires a Selenium webdriver.
+Note: Pass the house name/number and postcode in their respective parameters. This council is behind Cloudflare Turnstile, which a headless browser cannot get past. It needs a real, visible Chrome window on the same machine, so it works from the CLI or API server on a desktop (or a Linux server with Xvfb and DISPLAY set) but NOT via a remote/headless Selenium grid, which is what the Home Assistant Selenium add-on provides.
 
 ***
 
@@ -1906,7 +1906,7 @@ Additional parameters:
 *   `-n` - house number
 *   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the house name/number and postcode in their respective parameters. This parser requires a Selenium webdriver.
+Note: Pass the house name/number and postcode in their respective parameters. This council is behind Cloudflare Turnstile, which a headless browser cannot get past. It needs a real, visible Chrome window on the same machine, so it works from the CLI or API server on a desktop (or a Linux server with Xvfb and DISPLAY set) but NOT via a remote/headless Selenium grid, which is what the Home Assistant Selenium add-on provides.
 
 ***
 
@@ -3395,7 +3395,7 @@ Additional parameters:
 *   `-n` - house number
 *   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the house name/number wrapped in double quotes along with the postcode parameter.
+Note: Pass the house name/number wrapped in double quotes along with the postcode parameter. This council is behind Cloudflare Turnstile, which a headless browser cannot get past. It needs a real, visible Chrome window on the same machine, so it works from the CLI or API server on a desktop (or a Linux server with Xvfb and DISPLAY set) but NOT via a remote/headless Selenium grid, which is what the Home Assistant Selenium add-on provides.
 
 ***
 
@@ -4796,6 +4796,8 @@ Additional parameters:
 *   `-p` - postcode
 *   `-n` - house number
 *   `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Pass the house name/number and postcode in their respective parameters. This council is behind Cloudflare Turnstile, which a headless browser cannot get past. It needs a real, visible Chrome window on the same machine, so it works from the CLI or API server on a desktop (or a Linux server with Xvfb and DISPLAY set) but NOT via a remote/headless Selenium grid, which is what the Home Assistant Selenium add-on provides.
 
 ***
 
