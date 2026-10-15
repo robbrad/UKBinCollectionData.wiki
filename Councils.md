@@ -2591,7 +2591,7 @@ Note: Provide your house number in the `house_number` parameter and postcode in 
 ### High Peak
 
 ```commandline
-python collect_data.py HighPeakCouncil https://bins.highpeak.gov.uk/PublicDashboard -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py HighPeakCouncil https://bins.highpeak.gov.uk/PublicDashboard -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
@@ -2599,9 +2599,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-p` - postcode
 *   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the name of the street with the house number parameter, wrapped in double quotes. This parser requires a Selenium webdriver.
+Note: Pass the postcode and the house number (or the start of the address, e.g. "9 Ellison Street"), or the UPRN.
 
 ***
 
@@ -2623,7 +2622,7 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Hillingdon
 
 ```commandline
-python collect_data.py Hillingdon https://www.hillingdon.gov.uk/collection-day -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py Hillingdon https://www.hillingdon.gov.uk/collection-day -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
@@ -2631,9 +2630,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-p` - postcode
 *   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the postcode and the full address as it appears in the address pulldown menu.
+Note: Pass the postcode and either the house number/name (e.g. "2a" or the start of the address) or the UPRN.
 
 ***
 
@@ -3911,7 +3909,7 @@ Note: Replace UPRN in URL with your own UPRN.
 ### Orkney Islands
 
 ```commandline
-python collect_data.py OrkneyIslandsCouncil https://www.orkney.gov.uk -s -n XX
+python collect_data.py OrkneyIslandsCouncil https://www.orkney.gov.uk/bin-collections -s -n XX
 ```
 
 Additional parameters:
@@ -3919,7 +3917,7 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-n` - house number
 
-Note: Pass a street, area, or island name (e.g. 'Kirkwall') in the house number parameter. Search at https://www.orkney.gov.uk/mybins to find your area.
+Note: Pass your address or street (e.g. '1 Albert Street, Kirkwall') in the house number parameter, or your UPRN. Collections are per area, so a street name in your area is enough.
 
 ***
 
@@ -3999,7 +3997,7 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Portsmouth
 
 ```commandline
-python collect_data.py PortsmouthCityCouncil https://my.portsmouth.gov.uk/en/AchieveForms/?form_uri=sandbox-publish://AF-Process-26e27e70-f771-47b1-a34d-af276075cede/AF-Stage-cd7cc291-2e59-42cc-8c3f-1f93e132a2c9/definition.json&redirectlink=%2F&cancelRedirectLink=%2F -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py PortsmouthCityCouncil https://recyclingandrubbish.portsmouth.gov.uk/PublicDashboard -s -u XXXXXXXX -p "XXXX XXX"
 ```
 
 Additional parameters:
@@ -4007,9 +4005,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 *   `-p` - postcode
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the postcode and UPRN. This parser requires a Selenium webdriver.
+Note: Pass the postcode, and either the UPRN or the house number to disambiguate.
 
 ***
 
@@ -4746,7 +4743,7 @@ Note: The URL needs to be `https://www.staffordbc.gov.uk/address/<Your_UPRN>`. R
 ### Staffordshire Moorlands
 
 ```commandline
-python collect_data.py StaffordshireMoorlandsDistrictCouncil https://www.staffsmoorlands.gov.uk/ -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py StaffordshireMoorlandsDistrictCouncil https://bins.staffsmoorlands.gov.uk/PublicDashboard -s -u XXXXXXXX -p "XXXX XXX"
 ```
 
 Additional parameters:
@@ -4754,9 +4751,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 *   `-p` - postcode
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Provide your UPRN and postcode. Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find your UPRN.
+Note: Pass the postcode and either the UPRN or the house number. Use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find your UPRN.
 
 ***
 
