@@ -4100,7 +4100,7 @@ Note: To get the UPRN, you can use [FindMyAddress](https://www.findmyaddress.co.
 ### Rhondda Cynon Taff
 
 ```commandline
-python collect_data.py RhonddaCynonTaffCouncil https://www.rctcbc.gov.uk/EN/Resident/RecyclingandWaste/RecyclingandWasteCollectionDays.aspx -s -u XXXXXXXX
+python collect_data.py RhonddaCynonTaffCouncil https://www.rctcbc.gov.uk/EN/Resident/RecyclingandWasteServices/Findyourrecyclingandwastecollectionday.aspx -s -u XXXXXXXX
 ```
 
 Additional parameters:
