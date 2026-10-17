@@ -4893,16 +4893,16 @@ Note: Provide your house number in the `house_number` parameter and postcode in 
 ### Swansea
 
 ```commandline
-python collect_data.py SwanseaCouncil https://www1.swansea.gov.uk/recyclingsearch/ -s -u XXXXXXXX -p "XXXX XXX"
+python collect_data.py SwanseaCouncil https://www.swansea.gov.uk/recyclingsearch -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
-*   `-u` - UPRN
 *   `-p` - postcode
+*   `-n` - house number
 
-Note: Provide your UPRN and postcode. Find your UPRN using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Provide your house name/number and postcode. Swansea's collection search looks addresses up by postcode, so a UPRN is no longer needed.
 
 ***
 
