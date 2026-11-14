@@ -2264,15 +2264,16 @@ Note: Pass the house name/number and postcode in their respective parameters.
 ### Gedling
 
 ```commandline
-python collect_data.py GedlingBoroughCouncil https://www.gedling.gov.uk/ -s -n XX
+python collect_data.py GedlingBoroughCouncil https://waste.digital.gedling.gov.uk/w/webpage/bin-collections -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
+*   `-p` - postcode
 *   `-n` - house number
 
-Note: Use [this site](https://www.gbcbincalendars.co.uk/) to find the collections for your address. Use the `-n` parameter to add them in a comma-separated list inside quotes, such as: 'Friday G4, Friday J'.
+Note: Pass the house number or name in the `house_number` parameter, wrapped in double quotes, and the postcode in the `postcode` parameter. The address is matched by its start, so a house number and street ("11 Arnot Hill Park") also works.
 
 ***
 
