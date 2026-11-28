@@ -514,16 +514,15 @@ Note: Pass the house name/number and postcode in their respective parameters, bo
 ### Ashfield
 
 ```commandline
-python collect_data.py AshfieldDistrictCouncil https://www.ashfield.gov.uk -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py AshfieldDistrictCouncil https://www.ashfield.gov.uk -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-p` - postcode
 *   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the house name/number and postcode in their respective parameters, both wrapped in double quotes. This parser requires a Selenium webdriver
+Note: Pass the house name/number and postcode in their respective parameters, both wrapped in double quotes.
 
 ***
 
@@ -861,7 +860,7 @@ Note: To get the UPRN, you will need to use [FindMyAddress](https://www.findmyad
 ### Boston
 
 ```commandline
-python collect_data.py BostonBoroughCouncil https://www.boston.gov.uk/findwastecollections -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py BostonBoroughCouncil https://www.boston.gov.uk/findwastecollections -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
@@ -869,7 +868,6 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-p` - postcode
 *   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
 Note: Provide your house number in the `house_number` parameter and postcode in the `postcode` parameter.
 
@@ -1280,16 +1278,15 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Chelmsford
 
 ```commandline
-python collect_data.py ChelmsfordCityCouncil https://www.chelmsford.gov.uk/myhome/ -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py ChelmsfordCityCouncil https://www.chelmsford.gov.uk/bins-and-recycling/check-your-collection-day/ -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-p` - postcode
 *   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Follow the instructions [here](https://www.chelmsford.gov.uk/myhome/) until you get the page listing your address, then copy the entire address text and use that in the house number field.
+Note: Enter your postcode and the start of your address as it appears on the [council's collection day search](https://www.chelmsford.gov.uk/bins-and-recycling/check-your-collection-day/), e.g. `1` or `1 Celeborn Street`. The house number must match the beginning of exactly one address in the results (so `1` will not match `11` or `1A`); if it matches none or several, the error lists the addresses found.
 
 ***
 
@@ -1372,7 +1369,7 @@ Note: Pass the UPRN. You will need to use [FindMyAddress](https://www.findmyaddr
 ### Chichester
 
 ```commandline
-python collect_data.py ChichesterDistrictCouncil https://www.chichester.gov.uk/checkyourbinday -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py ChichesterDistrictCouncil https://www.chichester.gov.uk/checkyourbinday -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
@@ -1380,9 +1377,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-p` - postcode
 *   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Needs the full address and postcode as it appears on [this page](https://www.chichester.gov.uk/checkyourbinday). This council is behind Cloudflare Turnstile, which a headless browser cannot get past. It needs a real, visible Chrome window on the same machine, so it works from the CLI or API server on a desktop (or a Linux server with Xvfb and DISPLAY set) but NOT via a remote/headless Selenium grid, which is what the Home Assistant Selenium add-on provides.
+Note: Needs the full address and postcode as it appears on [this page](https://www.chichester.gov.uk/checkyourbinday).
 
 ***
 
@@ -1863,7 +1859,7 @@ Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyadd
 ### East Lindsey
 
 ```commandline
-python collect_data.py EastLindseyDistrictCouncil https://www.e-lindsey.gov.uk/ -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py EastLindseyDistrictCouncil https://www.e-lindsey.gov.uk/ -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
@@ -1871,9 +1867,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-p` - postcode
 *   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the house name/number and postcode in their respective parameters. This council is behind Cloudflare Turnstile, which a headless browser cannot get past. It needs a real, visible Chrome window on the same machine, so it works from the CLI or API server on a desktop (or a Linux server with Xvfb and DISPLAY set) but NOT via a remote/headless Selenium grid, which is what the Home Assistant Selenium add-on provides.
+Note: Pass the house name/number and postcode in their respective parameters.
 
 ***
 
@@ -1896,7 +1891,7 @@ Note: Pass the house number and postcode in their respective parameters
 ### East Renfrewshire
 
 ```commandline
-python collect_data.py EastRenfrewshireCouncil https://eastrenfrewshire.gov.uk/ -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py EastRenfrewshireCouncil https://eastrenfrewshire.gov.uk/ -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
@@ -1904,9 +1899,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-p` - postcode
 *   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the house name/number and postcode in their respective parameters. This council is behind Cloudflare Turnstile, which a headless browser cannot get past. It needs a real, visible Chrome window on the same machine, so it works from the CLI or API server on a desktop (or a Linux server with Xvfb and DISPLAY set) but NOT via a remote/headless Selenium grid, which is what the Home Assistant Selenium add-on provides.
+Note: Pass the house name/number and postcode in their respective parameters.
 
 ***
 
@@ -2060,16 +2054,15 @@ Note: For properties with collections managed by Environment First, such as Lewe
 ### Epping Forest
 
 ```commandline
-python collect_data.py EppingForestDistrictCouncil https://eppingforestdc.maps.arcgis.com/apps/instant/lookup/index.html?appid=bfca32b46e2a47cd9c0a84f2d8cdde17&find=IG9%206EP -s -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py EppingForestDistrictCouncil https://eppingforestdc-self.achieveservice.com/en/service/Check_your_collection_day -s -u XXXXXXXX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
-*   `-p` - postcode
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+*   `-u` - UPRN
 
-Note: Add your postcode.
+Note: Add your property UPRN. Uses the current council AchieveService lookup; Selenium is not required.
 
 ***
 
@@ -2358,7 +2351,7 @@ Note: Pass the postcode parameter. This parser uses the Supatrak API.
 ### Great Yarmouth
 
 ```commandline
-python collect_data.py GreatYarmouthBoroughCouncil https://myaccount.great-yarmouth.gov.uk/article/6456/Find-my-waste-collection-days -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py GreatYarmouthBoroughCouncil https://myaccount.great-yarmouth.gov.uk/article/6456/Find-my-waste-collection-days -s -u XXXXXXXX -p "XXXX XXX"
 ```
 
 Additional parameters:
@@ -2366,9 +2359,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 *   `-p` - postcode
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the postcode, and UPRN in their respective parameters. This parser requires a Selenium webdriver.
+Note: Pass the postcode, and UPRN in their respective parameters.
 
 ***
 
@@ -4788,7 +4780,7 @@ Note: Replace `XXXXXXXX` with your UPRN.
 ### Stockton-on-Tees
 
 ```commandline
-python collect_data.py StocktonOnTeesCouncil https://www.stockton.gov.uk/bin-collection-days -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py StocktonOnTeesCouncil https://www.stockton.gov.uk/bin-collection-days -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
@@ -4796,9 +4788,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-p` - postcode
 *   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the house name/number and postcode in their respective parameters. This council is behind Cloudflare Turnstile, which a headless browser cannot get past. It needs a real, visible Chrome window on the same machine, so it works from the CLI or API server on a desktop (or a Linux server with Xvfb and DISPLAY set) but NOT via a remote/headless Selenium grid, which is what the Home Assistant Selenium add-on provides.
+Note: Pass the house name/number and postcode in their respective parameters.
 
 ***
 
