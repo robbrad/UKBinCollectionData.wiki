@@ -3844,7 +3844,7 @@ Additional parameters:
 *   `-p` - postcode
 *   `-n` - house number
 
-Note: Pass your postcode and your house number with the street name (for example "2 Downing Street"). It must match the start of your address as the council lists it. There is no UPRN option any more. If none or several addresses match, the error lists them.
+Note: Pass your postcode, and put your house number AND street name together in the house number box (for example "2 Downing Street"), not just the number: the council's address search ignores the postcode, so it cannot pick your street. It must match the start of your address as the council lists it. There is no UPRN option any more. If none or several addresses match, the error lists them.
 
 ***
 
