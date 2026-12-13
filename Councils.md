@@ -443,22 +443,23 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 python collect_data.py AntrimAndNewtonabbeyCouncil https://antrimandnewtownabbey.gov.uk/residents/bins-recycling/bins-schedule/?Id=XXXX
 ```
 
-Note: Navigate to \[https://antrimandnewtownabbey.gov.uk/residents/bins-recycling/bins-schedule] and search for your street name. Use the URL with the ID to replace XXXXXXXX with your specific ID.
+Note: Navigate to \[https://antrimandnewtownabbey.gov.uk/residents/bins-recycling/bins-schedule] and search for your street name, then use the URL with your own ID in place of XXXX. If you pass a postcode and house number as well, the scraper looks the ID up instead; the house number must match the start of the address, and several matches raise an error listing them.
 
 ***
 
 ### Ards and North Down
 
 ```commandline
-python collect_data.py ArdsAndNorthDownCouncil https://www.ardsandnorthdown.gov.uk -s -u XXXXXXXX
+python collect_data.py ArdsAndNorthDownCouncil https://www.ardsandnorthdown.gov.uk -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
-*   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
 
-Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+Note: Pass the postcode and house number (or name), which must match the start of your address as the council lists it. If none or several addresses match, the error lists them. A UPRN is still accepted for existing setups.
 
 ***
 
@@ -482,15 +483,16 @@ Note: Pass the UPRN. You will need to use [FindMyAddress](https://www.findmyaddr
 ### Armagh City, Banbridge and Craigavon
 
 ```commandline
-python collect_data.py ArmaghBanbridgeCraigavonCouncil https://www.armaghbanbridgecraigavon.gov.uk/ -s -u XXXXXXXX
+python collect_data.py ArmaghBanbridgeCraigavonCouncil https://www.armaghbanbridgecraigavon.gov.uk/ -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
-*   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
 
-Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+Note: Pass the postcode and house number (or name), which must match the start of your address as the council lists it. If none or several addresses match, the error lists them. A UPRN is still accepted for existing setups.
 
 ***
 
@@ -2336,15 +2338,17 @@ Note: The URL should be the public ics file URL for the public Google calendar. 
 ### Gosport Borough Council
 
 ```commandline
-python collect_data.py GosportBoroughCouncil https://www.gosport.gov.uk/refuserecyclingdays -s -p "XXXX XXX"
+python collect_data.py GosportBoroughCouncil https://www.gosport.gov.uk/refuserecyclingdays -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-p` - postcode
+*   `-n` - house number
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the postcode parameter. This parser uses the Supatrak API.
+Note: Pass the postcode and your house number or name, which must match the start of your address. This parser requires a Selenium webdriver.
 
 ***
 
@@ -2478,7 +2482,7 @@ Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/searc
 ### Harrogate
 
 ```commandline
-python collect_data.py HarrogateBoroughCouncil https://secure.harrogate.gov.uk/inmyarea -s -u XXXXXXXX
+python collect_data.py HarrogateBoroughCouncil https://www.northyorks.gov.uk/bin-calendar/lookup -s -u XXXXXXXX
 ```
 
 Additional parameters:
@@ -2486,7 +2490,7 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 
-Note: Pass the UPRN, which can be found at [this site](https://secure.harrogate.gov.uk/inmyarea). URL doesn't need to be passed. Harrogate Borough Council was absorbed into North Yorkshire Council in 2023; this lookup still works, but if it stops, try the NorthYorkshire council instead.
+Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search). URL doesn't need to be passed. Harrogate is part of North Yorkshire Council, and this reads North Yorkshire's bin calendar for Harrogate addresses.
 
 ***
 
@@ -2680,7 +2684,7 @@ Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyadd
 ### Hyndburn
 
 ```commandline
-python collect_data.py HyndburnBoroughCouncil https://iapp.itouchvision.com/iappcollectionday/collection-day/?uuid=FEBA68993831481FD81B2E605364D00A8DC017A4 -s -u XXXXXXXX -p "XXXX XXX" -w http://HOST:PORT/
+python collect_data.py HyndburnBoroughCouncil https://iapp.itouchvision.com/iappcollectionday/collection-day/?uuid=FEBA68993831481FD81B2E605364D00A8DC017A4 -s -u XXXXXXXX -p "XXXX XXX"
 ```
 
 Additional parameters:
@@ -2688,9 +2692,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 *   `-p` - postcode
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search). This parser requires a Selenium webdriver.
+Note: Pass the UPRN, or your postcode and house number. You can find the UPRN using [FindMyAddress](https://www.findmyaddress.co.uk/search).
 
 ***
 
@@ -3051,15 +3054,16 @@ Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyadd
 ### Lambeth
 
 ```commandline
-python collect_data.py LondonBoroughLambeth https://wasteservice.lambeth.gov.uk/WhitespaceComms/GetServicesByUprn -s -u XXXXXXXX
+python collect_data.py LondonBoroughLambeth https://wasteservice.lambeth.gov.uk/WhitespaceComms/GetServicesByUprn -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
-*   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
 
-Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Pass the postcode and house number (or name), which must match the start of your address as the council lists it. If none or several addresses match, the error lists them. A UPRN is still accepted for existing setups.
 
 ***
 
@@ -3831,15 +3835,16 @@ Note: Pass the house number and postcode in their respective parameters.
 ### Nottingham
 
 ```commandline
-python collect_data.py NottinghamCityCouncil https://geoserver.nottinghamcity.gov.uk/bincollections2/api/collection/100031540180 -s -u XXXXXXXX
+python collect_data.py NottinghamCityCouncil https://www.nottinghamcity.gov.uk/information-for-residents/bin-and-rubbish-collections/check-my-bin-collection-day/ -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
-*   `-u` - UPRN
+*   `-p` - postcode
+*   `-n` - house number
 
-Note: Pass the UPRN. You can find it using [FindMyAddress](https://www.findmyaddress.co.uk/search).
+Note: Pass your postcode and your house number with the street name (for example "2 Downing Street"). It must match the start of your address as the council lists it. There is no UPRN option any more. If none or several addresses match, the error lists them.
 
 ***
 
@@ -4055,7 +4060,7 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 
-Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN.
+Note: You will need to use [FindMyAddress](https://www.findmyaddress.co.uk/search) to find the UPRN. A postcode and house number also work (the scraper looks the UPRN up), if you pass them without a UPRN.
 
 ***
 
@@ -4358,10 +4363,17 @@ Additional parameters:
 ### Shropshire
 
 ```commandline
-python collect_data.py ShropshireCouncil https://bins.shropshire.gov.uk/property/XXXXXXXXXXX
+python collect_data.py ShropshireCouncil https://bins.shropshire.gov.uk/ -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
 ```
 
-Note: Follow the instructions [here](https://bins.shropshire.gov.uk/) until you get the page showing your bin collection dates, then copy the URL and replace the URL in the command.
+Additional parameters:
+
+*   `-s` - skip get URL
+*   `-p` - postcode
+*   `-n` - house number
+*   `-w` - remote Selenium web driver URL (required for Home Assistant)
+
+Note: Provide your postcode and house number (or name). Add your UPRN if the house number matches several properties. Alternatively use the new your-collection-days link from bins.shropshire.gov.uk as the URL. The old /property/<UPRN> links no longer work. This parser requires a Selenium webdriver.
 
 ***
 
@@ -4525,15 +4537,16 @@ Note: Provide your house number or house name in the `house_number` parameter an
 ### South Lanarkshire
 
 ```commandline
-python collect_data.py SouthLanarkshireCouncil https://www.southlanarkshire.gov.uk/xfp/form/831 -s -p "XXXX XXX"
+python collect_data.py SouthLanarkshireCouncil https://www.southlanarkshire.gov.uk/xfp/form/831 -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
 
 *   `-s` - skip get URL
 *   `-p` - postcode
+*   `-n` - house number
 
-Note: Pass your postcode. If your postcode has more than one address, also pass the house name/number as paon.
+Note: Pass your postcode and the house number or name, which must match the start of your address as the council lists it (so 15 will not match 150). If your postcode has only one address the house number can be left out. If none or several addresses match, the error lists them.
 
 ***
 
