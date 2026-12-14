@@ -4363,7 +4363,7 @@ Additional parameters:
 ### Shropshire
 
 ```commandline
-python collect_data.py ShropshireCouncil https://bins.shropshire.gov.uk/ -s -p "XXXX XXX" -n XX -w http://HOST:PORT/
+python collect_data.py ShropshireCouncil https://bins.shropshire.gov.uk/ -s -p "XXXX XXX" -n XX
 ```
 
 Additional parameters:
@@ -4371,9 +4371,8 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-p` - postcode
 *   `-n` - house number
-*   `-w` - remote Selenium web driver URL (required for Home Assistant)
 
-Note: Provide your postcode and house number (or name). Add your UPRN if the house number matches several properties. Alternatively use the new your-collection-days link from bins.shropshire.gov.uk as the URL. The old /property/<UPRN> links no longer work. This parser requires a Selenium webdriver.
+Note: Provide your postcode and house number (or name). Add your UPRN if the house number matches several properties. Alternatively use the new your-collection-days link from bins.shropshire.gov.uk as the URL. The old /property/<UPRN> links no longer work. No Selenium webdriver is needed.
 
 ***
 
