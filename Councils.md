@@ -3652,7 +3652,7 @@ Note: Pass a postcode (with space) and house\_number/name. The scraper performs 
 ### North Kesteven
 
 ```commandline
-python collect_data.py NorthKestevenDistrictCouncil https://www.n-kesteven.org.uk/bins/display -s -u XXXXXXXX
+python collect_data.py NorthKestevenDistrictCouncil https://www.n-kesteven.org.uk/bins/details -s -u XXXXXXXX
 ```
 
 Additional parameters:
@@ -3660,7 +3660,7 @@ Additional parameters:
 *   `-s` - skip get URL
 *   `-u` - UPRN
 
-Note: Pass the UPRN in the uprn parameter.
+Note: Pass the UPRN in the uprn parameter. Reports the nearest two collections for each bin.
 
 ***
 
